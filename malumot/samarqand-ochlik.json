@@ -1,0 +1,559 @@
+{
+ "id": "samarqand-ochlik",
+ "bob": "samarqand",
+ "joylar": [],
+ "nom": {
+  "uz": "Och shahar podshohi",
+  "en": "King of a hungry city"
+ },
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {
+   "nom": "A. S. Beveridge. The Bābur-nāma in English, 1922",
+   "havola": "https://www.gutenberg.org/ebooks/44608",
+   "litsenziya": "Jamoat mulki (AQSH)"
+  }
+ },
+ "tasvirlar": {
+  "xarita": {
+   "tur": "xarita",
+   "fayl": "xarita-samarqand",
+   "olcham": 0.75,
+   "yollar": [
+    {
+     "id": "ketish",
+     "rang": "#f0603a",
+     "qalin": 8,
+     "d": "M190 780C230 760 290 705 336 690C410 705 480 760 548 755C600 745 630 710 662 680C760 610 940 570 1088 535"
+    }
+   ],
+   "izlar": {},
+   "chiziq": {}
+  },
+  "sxema": {
+   "tur": "sxema",
+   "shahar": "samarqand",
+   "izoh": {
+    "uz": "Shartli sxema: Feruza darvozasi, Xon Yurti va daryo tomoni kitobdan, qolgan joylar taxminiy.",
+    "en": "Simplified plan. The Turquoise Gate, Khan Yurti and the river side follow the book; other places are approximate."
+   },
+   "yollar": [],
+   "izlar": {
+    "kel": "M264 243C280 290 285 340 284 408",
+    "talon": "M284 408C300 470 380 520 470 512",
+    "odam": "M284 408C360 350 520 385 648 398L1000 404",
+    "ulash": "M284 408C330 330 400 310 470 326"
+   },
+   "chiziq": {
+    "bor": "M284 408C360 350 520 385 648 398L1000 404"
+   }
+  },
+  "boston": {
+   "tur": "rasm",
+   "fayl": "rasm/boston-1598.webp",
+   "eni": 1000,
+   "boyi": 1601,
+   "izoh": {
+    "uz": "Bobur Samarqandda. “Boburnoma” qo'lyozmasi, 1598. Milliy muzey, Dehli.",
+    "en": "Babur at Samarkand. Baburnama manuscript, 1598. National Museum, New Delhi."
+   }
+  },
+  "tanga": {
+   "tur": "rasm",
+   "fayl": "rasm/tanga-903.webp",
+   "eni": 1100,
+   "boyi": 1100,
+   "izoh": {
+    "uz": "Bobur tangasi, hijriy 903-yil (1497–98). Surat: Classical Numismatic Group; foni va rangi o'zgartirilgan.",
+    "en": "Coin of Babur, AH 903 (1497–98). Photo: Classical Numismatic Group; background and colour changed."
+   },
+   "havolalar": [
+    [
+     "cngcoins.com",
+     "http://www.cngcoins.com"
+    ],
+    [
+     "CC BY-SA 2.5",
+     "https://creativecommons.org/licenses/by-sa/2.5/"
+    ]
+   ]
+  }
+ },
+ "lugat": {
+  "ruler": {
+   "uz": "hukmdor",
+   "izoh": "a person who controls a country"
+  },
+  "wall": {
+   "uz": "devor",
+   "izoh": "a high side around a city"
+  },
+  "observatory": {
+   "uz": "rasadxona",
+   "izoh": "a building for looking at the stars"
+  },
+  "seed": {
+   "uz": "urug'",
+   "izoh": "a small thing that a plant grows from"
+  },
+  "loot": {
+   "uz": "o'lja",
+   "izoh": "things that soldiers take in a war"
+  },
+  "desert": {
+   "uz": "qochib ketmoq",
+   "izoh": "to leave an army without permission"
+  },
+  "punish": {
+   "uz": "jazolamoq",
+   "izoh": "to do something bad to a person who broke a rule"
+  },
+  "coin": {
+   "uz": "tanga",
+   "izoh": "a piece of metal money"
+  },
+  "mint": {
+   "uz": "zarb qilmoq",
+   "izoh": "to make coins"
+  },
+  "demand": {
+   "uz": "talab qilmoq",
+   "izoh": "to ask for something very strongly"
+  },
+  "loyal": {
+   "uz": "sodiq",
+   "izoh": "always on your side"
+  }
+ },
+ "kadrlar": [
+  {
+   "id": "boshi",
+   "tur": "matn",
+   "tasvir": "boston",
+   "kamera": [
+    60,
+    560,
+    880,
+    720
+   ],
+   "sarlavha": {
+    "uz": "14 yoshda Temur taxtida",
+    "en": "At 14, on Timur's throne"
+   },
+   "matn": {
+    "uz": "1497-yil noyabr oxiri. Yo'lda sizni shahar kattalari kutib oldi. Arkka kirib, Bo'ston saroyda otdan tushdingiz. Yetti oy kutgan kuningiz keldi.",
+    "a2": "It is the end of November 1497. Important people from the city meet you on the road. You ride to the palace. You waited seven months for this day. You are the [[ruler]] of Samarkand.",
+    "b1": "It is the end of November 1497. Nobles meet you on the road, and you dismount at the Bustan palace in the citadel. After seven months of waiting, you are the [[ruler]] of Samarkand."
+   },
+   "iqtibos": {
+    "asl": "Thus, by God's favour, were the town and the country of Samarkand taken and occupied.",
+    "uz": "Shunday qilib, Allohning inoyati bilan Samarqand shahri va viloyati olindi (mazmuni)"
+   },
+   "manba": "f. 44b",
+   "tugma": {
+    "uz": "Voqeani boshlash",
+    "en": "Start the story"
+   }
+  },
+  {
+   "id": "shahar",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    170,
+    110,
+    640,
+    540
+   ],
+   "sarlavha": {
+    "uz": "Devor bo'ylab 10 000 qadam",
+    "en": "10,000 steps around the wall"
+   },
+   "matn": {
+    "uz": "Shaharga qiziqib qaradingiz. Odam yuborib, devorni qadamlab o'lchatdingiz: 10 000 qadam chiqdi. Temur masjidi, Ulug'bek madrasasi, uch qavatli rasadxona. Har hunarning o'z bozori bor.",
+    "a2": "You want to know everything about your city. Your men walk around the [[wall]] and count: 10,000 steps! You see Timur's mosque, Ulugh Beg's college and his [[observatory]], three floors high.",
+    "b1": "You study your new city closely. You have the [[wall]] paced out, and it measures 10,000 steps. You admire Timur's mosque, Ulugh Beg's college and his three-storey [[observatory]]. Every trade has its own bazaar."
+   },
+   "iqtibos": {
+    "asl": "it came out at 10,000 steps",
+    "uz": "O'n ming qadam chiqdi (mazmuni)"
+   },
+   "manba": "f. 44b–47b",
+   "nishon": [
+    "masjid",
+    "madrasa",
+    "rasad"
+   ]
+  },
+  {
+   "id": "ochlik",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    180,
+    170,
+    500,
+    470
+   ],
+   "sarlavha": {
+    "uz": "Olinadigan hech narsa yo'q",
+    "en": "There is nothing to take"
+   },
+   "matn": {
+    "uz": "Askarlar o'lja kutgan edi. Lekin qamaldan chiqqan shaharning o'zi yordamga muhtoj: ekishga urug' ham, pul ham yo'q. Siz ham ularga hech narsa bera olmaysiz.",
+    "a2": "Your soldiers want [[loot]]. But the city is poor after the siege. People need [[seed|seeds]] and money from you. You cannot give your soldiers anything.",
+    "b1": "Your soldiers expected [[loot]], but after the siege the city itself needs help: it lacks even [[seed]] for the fields. You have nothing to give your men either."
+   },
+   "iqtibos": {
+    "asl": "what place was this to take anything from?",
+    "uz": "Bunday joydan nima olib bo'lardi? (mazmuni)"
+   },
+   "manba": "f. 51",
+   "nishon": [
+    "ark"
+   ]
+  },
+  {
+   "id": "tanlov",
+   "tur": "tanlov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Askarlar qochyapti. Nima qilasiz?",
+    "en": "Your men are leaving. What do you do?"
+   },
+   "matn": {
+    "uz": "Odamlar uyini sog'indi. Avval bittadan, keyin ikkitadan ketishdi. Mo'g'ullarning hammasi, oxiri Sulton Ahmad Tanbal ham ketdi. Unga siz eng katta mukofotni bergan edingiz.",
+    "a2": "Your men miss their homes. They [[desert]] one by one. All the Mughals go. Then Ahmad Tambal goes too, and you gave him more than anybody else!",
+    "b1": "Homesick men begin to [[desert]] in ones and twos. All the Mughals leave. Then Ahmad Tambal goes too, the very man who received your largest rewards."
+   },
+   "manba": "f. 51",
+   "nishon": [
+    "ark",
+    "feruza"
+   ],
+   "otliq": true,
+   "boshlanish": [
+    [
+     "kel",
+     0,
+     1500
+    ]
+   ],
+   "variantlar": [
+    {
+     "id": "talon",
+     "nom": {
+      "uz": "Shaharni talashga ruxsat beraman",
+      "en": "Let them take from the city"
+     },
+     "natija": {
+      "uz": "Askarlar bir necha kun xursand bo'ladi. Lekin och odamlardan oxirgi nonini olasiz. Shahar sizdan yuz o'giradi.",
+      "a2": "Your soldiers are happy for some days. But you take the last bread from hungry people. The city will hate you.",
+      "b1": "The soldiers would be satisfied for a few days. But you would be taking the last bread of starving people, and the city would turn against you."
+     }
+    },
+    {
+     "id": "odam",
+     "nom": {
+      "uz": "Orqasidan odam yuboraman",
+      "en": "Send a man after them"
+     },
+     "natija": {
+      "uz": "Hurmatli odam qochganlarni qaytarishi yoki jazolashi mumkin. Lekin Andijondagi beklar o'zi kim tomonda ekani noma'lum.",
+      "a2": "A respected man can bring them back or [[punish]] them. But are your lords in Andijan [[loyal]]? You do not know.",
+      "b1": "A respected man might bring them back, or [[punish]] the worst of them. But it all depends on the lords in Andijan, and you cannot be sure that they are [[loyal]]."
+     }
+    },
+    {
+     "id": "ulash",
+     "nom": {
+      "uz": "Borimni bo'lishaman, sabr so'rayman",
+      "en": "Share what I have and ask them to wait"
+     },
+     "natija": {
+      "uz": "Yoningizda chin do'stlar qoladi. Lekin xazina bo'sh, bo'lishadigan narsa kam. Va'da qorinni to'ydirmaydi.",
+      "a2": "Your true friends stay. But you have very little to share. A promise is not food.",
+      "b1": "Your truest friends would stay. But the treasury is empty, and promises do not feed anyone."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tarix",
+   "tur": "tarix",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Bobur nima qilgan",
+    "en": "What Babur did"
+   },
+   "matn": {
+    "uz": "U ustozi Xo'ja Qozini Andijonga, Uzun Hasanga yubordi: qochganlarning bir qismini jazolab, qolganini qaytarishsin. Keyin bilsa, ularni qochishga undagan odam Uzun Hasanning o'zi bo'lishi mumkin ekan.",
+    "a2": "He sent his teacher, Khwaja Qazi, to Uzun Hasan in Andijan. They had to [[punish]] some men and send the others back. But later Babur thought: maybe Uzun Hasan himself told the men to leave!",
+    "b1": "He sent his teacher, Khwaja Qazi, to Uzun Hasan in Andijan, so that together they could [[punish]] some deserters and return the rest. Later he suspected that Uzun Hasan himself had been behind the trouble."
+   },
+   "iqtibos": {
+    "asl": "may have been the stirrer-up of the whole trouble",
+    "uz": "Balki butun fitnani shu odam qo'zg'atgandir (mazmuni)"
+   },
+   "manba": "f. 51–51b",
+   "nishon": [
+    "ark",
+    "feruza"
+   ],
+   "otliq": true,
+   "yurish": [
+    [
+     "kel",
+     0,
+     0
+    ]
+   ],
+   "qizil": [
+    "bor"
+   ]
+  },
+  {
+   "id": "tanga",
+   "tur": "matn",
+   "tasvir": "tanga",
+   "kamera": [
+    0,
+    250,
+    1100,
+    600
+   ],
+   "sarlavha": {
+    "uz": "Cho'ntakdagi dalil",
+    "en": "Proof that you can hold"
+   },
+   "matn": {
+    "uz": "Bu kumush tanga Bobur nomidan zarb qilingan. Chap tomonida kalima yozilgan. Tavsifida hijriy 903-yil ko'rsatilgan, bu aynan o'sha qish. Demak, voqeani faqat kitob emas, buyum ham tasdiqlaydi.",
+    "a2": "This silver [[coin]] has Babur's name. On the left you can see words of the Muslim faith. The experts say that it is from the Islamic year 903, the same winter. So we have two kinds of proof: a book and a [[coin]].",
+    "b1": "This silver [[coin]] was [[mint|minted]] in Babur's name. The Muslim declaration of faith is on the left side. Experts date it to AH 903, that very winter. So the event is supported not only by a book but also by an object."
+   },
+   "tarixchi": {
+    "uz": "Tanganing yili va egasini auksion uyi aniqlagan, biz o'zimiz tekshirmaganmiz. Tarixchi bunday paytda tangani muzeydagi boshqa nusxalar bilan solishtiradi.",
+    "a2": "An auction house gave us the year and the name. We did not check them. A historian would look at other coins in museums too.",
+    "b1": "The date and the name come from an auction house, and we have not checked them ourselves. A historian would compare the coin with examples in museums."
+   }
+  },
+  {
+   "id": "talab",
+   "tur": "matn",
+   "tasvir": "xarita",
+   "kamera": [
+    90,
+    360,
+    1190,
+    520
+   ],
+   "sarlavha": {
+    "uz": "Endi Andijonni so'rashyapti",
+    "en": "Now they want Andijan"
+   },
+   "matn": {
+    "uz": "Toshkentdagi tog'angiz Mahmudxon Andijonni so'radi. Uzun Hasan bilan Tanbal ham uni ukangiz Jahongir Mirzoga talab qildi. Yoningizda esa yaxshi-yomon bo'lib mingtacha odam qoldi.",
+    "a2": "Your uncle, the Khan in Tashkent, wants Andijan. Uzun Hasan and Tambal [[demand]] it too, for your brother Jahangir. And you have only about 1,000 men now.",
+    "b1": "Your uncle, the Khan in Tashkent, asks for Andijan. Uzun Hasan and Tambal [[demand]] it for your brother Jahangir. In Samarkand you have about a thousand men left."
+   },
+   "manba": "f. 51b–52",
+   "nishon": [
+    "samarqand",
+    "toshkent",
+    "andijon"
+   ],
+   "zarba": "andijon"
+  },
+  {
+   "id": "sinov",
+   "tur": "sinov",
+   "tasvir": "boston",
+   "kamera": [
+    60,
+    560,
+    880,
+    720
+   ],
+   "sarlavha": {
+    "uz": "Nima esda qoldi?",
+    "en": "What do you remember?"
+   },
+   "savollar": [
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "Nega askarlar ketib qoldi?",
+      "en": "Why did the soldiers leave?"
+     },
+     "javob": 1,
+     "variant": [
+      {
+       "uz": "Bobur ularni haydadi",
+       "en": "Babur sent them away"
+      },
+      {
+       "uz": "O'lja yo'q edi, uyini sog'indi",
+       "en": "There was no loot, and they missed home"
+      },
+      {
+       "uz": "Shaharda kasallik tarqaldi",
+       "en": "People were ill in the city"
+      }
+     ],
+     "izoh": {
+      "uz": "Qamaldan chiqqan shaharda olinadigan narsa qolmagan edi.",
+      "en": "After the siege there was nothing to take in the city."
+     }
+    },
+    {
+     "tur": "tartib",
+     "savol": {
+      "uz": "Voqealarni tartib bilan bosing",
+      "en": "Tap the events in the right order"
+     },
+     "variant": [
+      {
+       "uz": "Bobur Samarqandga kirdi",
+       "en": "Babur entered Samarkand"
+      },
+      {
+       "uz": "Askarlar qocha boshladi",
+       "en": "Soldiers started to leave"
+      },
+      {
+       "uz": "Xo'ja Qozi Andijonga yuborildi",
+       "en": "Khwaja Qazi was sent to Andijan"
+      },
+      {
+       "uz": "Beklar Andijonni talab qildi",
+       "en": "The lords demanded Andijan"
+      }
+     ],
+     "aralash": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "izoh": {
+      "uz": "G'alabadan talabgacha 100 kun ham o'tmadi.",
+      "en": "All this happened in less than 100 days."
+     }
+    },
+    {
+     "tur": "saralash",
+     "savol": {
+      "uz": "Bu tarixiy manbada bormi yoki o'yindami?",
+      "en": "Is it in the source, or only in the game?"
+     },
+     "yorliq": [
+      {
+       "uz": "Manbada bor",
+       "en": "In the source"
+      },
+      {
+       "uz": "Faqat o'yinda",
+       "en": "Only in the game"
+      }
+     ],
+     "variant": [
+      {
+       "uz": "Devor 10 000 qadam chiqdi",
+       "en": "The wall was 10,000 steps long",
+       "j": 0
+      },
+      {
+       "uz": "Bobur shaharni talashga ruxsat berdi",
+       "en": "Babur let his men rob the city",
+       "j": 1
+      },
+      {
+       "uz": "Yonida mingtacha odam qoldi",
+       "en": "About 1,000 men stayed with him",
+       "j": 0
+      }
+     ],
+     "izoh": {
+      "uz": "Talashga ruxsat berish bizning taxminimiz edi.",
+      "en": "Robbing the city was only our idea."
+     }
+    },
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "“Loyal” so'zining ma'nosi qaysi?",
+      "en": "What does “loyal” mean?"
+     },
+     "javob": 0,
+     "variant": [
+      {
+       "uz": "sodiq",
+       "en": "always on your side"
+      },
+      {
+       "uz": "och",
+       "en": "without food"
+      },
+      {
+       "uz": "boy",
+       "en": "with a lot of money"
+      }
+     ],
+     "izoh": {
+      "uz": "Loyal: sodiq. Uzun Hasan sodiq bo'lib chiqmadi.",
+      "en": "Uzun Hasan was not loyal to Babur."
+     }
+    }
+   ]
+  },
+  {
+   "id": "yakun",
+   "tur": "yakun",
+   "tasvir": "xarita",
+   "kamera": [
+    90,
+    330,
+    1130,
+    540
+   ],
+   "sarlavha": {
+    "uz": "100 kunlik podshoh",
+    "en": "King for 100 days"
+   },
+   "matn": {
+    "uz": "1498-yil qish oxirida siz Samarqanddan chiqasiz. Hammasi bo'lib 100 kun hukm surdingiz. Nega ketganingiz va yo'lda nima eshitganingiz keyingi sahnada.",
+    "a2": "At the end of winter, 1498, you leave Samarkand. You were its [[ruler]] for 100 days. Why do you leave? What news do you hear on the road? You will see in the next scene.",
+    "b1": "In late winter 1498 you leave Samarkand after ruling it for exactly 100 days. The next scene shows why you left, and what news was waiting on the road."
+   },
+   "iqtibos": {
+    "asl": "when I had ruled 100 days in the town",
+    "uz": "Shaharda 100 kun hukmronlik qilganimda (mazmuni)"
+   },
+   "manba": "f. 53–53b",
+   "nishon": [
+    "samarqand",
+    "xojand",
+    "andijon"
+   ],
+   "yol": [
+    "ketish"
+   ],
+   "bahs": {
+    "uz": "Bahs uchun: g'olib askarlarga va'da qilingan narsani bera olmasa, kim aybdor? Shaharni olish qiyinmi yoki uni ushlab turish?",
+    "en": "Discuss: if a leader cannot pay his soldiers after a victory, who is wrong? What is harder: to take a city or to keep it?"
+   }
+  }
+ ]
+}

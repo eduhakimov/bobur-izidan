@@ -1,0 +1,646 @@
+{
+ "id": "samarqand-qamal",
+ "bob": "samarqand",
+ "joylar": [],
+ "nom": {
+  "uz": "Yetti oylik qamal",
+  "en": "Seven months of siege"
+ },
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {
+   "nom": "A. S. Beveridge. The Bābur-nāma in English, 1922",
+   "havola": "https://www.gutenberg.org/ebooks/44608",
+   "litsenziya": "Jamoat mulki (AQSH)"
+  }
+ },
+ "tasvirlar": {
+  "xarita": {
+   "tur": "xarita",
+   "fayl": "xarita-samarqand",
+   "olcham": 0.75,
+   "yollar": [
+    {
+     "id": "yurish",
+     "rang": "#e9b44c",
+     "qalin": 8,
+     "d": "M1154 516C940 570 760 610 662 680C630 710 600 745 548 755C480 760 410 705 336 690C290 705 230 755 188 780"
+    }
+   ],
+   "izlar": {},
+   "chiziq": {}
+  },
+  "sxema": {
+   "tur": "sxema",
+   "shahar": "samarqand",
+   "izoh": {
+    "uz": "Shartli sxema: Feruza darvozasi, Xon Yurti va daryo tomoni kitobdan, qolgan joylar taxminiy.",
+    "en": "Simplified plan. The Turquoise Gate, Khan Yurti and the river side follow the book; other places are approximate."
+   },
+   "yollar": [
+    {
+     "id": "aldov",
+     "rang": "#f0603a",
+     "d": "M890 478C850 430 800 406 752 404C730 440 710 475 690 492"
+    }
+   ],
+   "izlar": {
+    "kel": "M880 470C820 330 720 235 640 165C570 130 490 132 430 142",
+    "qol": "M430 142C500 110 590 140 612 200C560 165 480 160 430 142",
+    "qala": "M430 142C340 120 250 170 172 222",
+    "uy": "M430 142C540 110 640 180 700 270C780 350 880 400 1000 404"
+   },
+   "chiziq": {
+    "bor": "M430 142C340 120 250 170 172 222"
+   }
+  },
+  "jang": {
+   "tur": "rasm",
+   "fayl": "rasm/jang-1590.webp",
+   "eni": 580,
+   "boyi": 988,
+   "izoh": {
+    "uz": "Samarqand devori oldidagi jang, 1497-yil. “Boburnoma” miniatyurasi, taxminan 1590-yil.",
+    "en": "The fight under the walls of Samarkand, 1497. Baburnama miniature, about 1590."
+   }
+  },
+  "diydor": {
+   "tur": "rasm",
+   "fayl": "rasm/diydor-1590.webp",
+   "eni": 900,
+   "boyi": 1580,
+   "izoh": {
+    "uz": "Bobur Xo'ja Diydor qal'asidan chiqyapti. Rassom Basavan, taxminan 1590-yil. Britaniya muzeyi.",
+    "en": "Babur rides out of the Khwaja Didar fort. By Basawan, about 1590. British Museum."
+   }
+  }
+ },
+ "lugat": {
+  "siege": {
+   "uz": "qamal",
+   "izoh": "when an army stays around a city to take it"
+  },
+  "cousin": {
+   "uz": "amakivachcha",
+   "izoh": "the child of your uncle or aunt"
+  },
+  "camp": {
+   "uz": "qarorgoh",
+   "izoh": "a place where soldiers live in tents"
+  },
+  "trader": {
+   "uz": "savdogar",
+   "izoh": "a person who buys and sells things"
+  },
+  "needle": {
+   "uz": "igna",
+   "izoh": "a thin metal thing for sewing"
+  },
+  "trap": {
+   "uz": "tuzoq",
+   "izoh": "a plan to catch a person"
+  },
+  "cave": {
+   "uz": "g'or",
+   "izoh": "a big hole in a hill or rock"
+  },
+  "shelter": {
+   "uz": "boshpana",
+   "izoh": "a place that keeps you safe from cold"
+  },
+  "fort": {
+   "uz": "qal'a",
+   "izoh": "a strong building for soldiers"
+  },
+  "ditch": {
+   "uz": "xandaq",
+   "izoh": "a long deep hole around a wall"
+  },
+  "armour": {
+   "uz": "sovut",
+   "izoh": "metal clothes for a fight"
+  },
+  "drum": {
+   "uz": "nog'ora",
+   "izoh": "a round instrument that you hit"
+  }
+ },
+ "kadrlar": [
+  {
+   "id": "boshi",
+   "tur": "matn",
+   "tasvir": "xarita",
+   "kamera": [
+    90,
+    330,
+    1130,
+    540
+   ],
+   "sarlavha": {
+    "uz": "Siz 14 yoshdasiz. Maqsad: Samarqand",
+    "en": "You are 14. You want Samarkand"
+   },
+   "matn": {
+    "uz": "1497-yil, may. Andijondan qo'shin bilan chiqdingiz. Samarqandni amakivachchangiz Boysung'ur Mirzo boshqaryapti. Bu shahar bobokaloningiz Temurning poytaxti bo'lgan.",
+    "a2": "It is May 1497. You leave Andijan with an army. Your [[cousin]], Baysunghur, is the king of Samarkand. It was the capital of Timur, the great man of your family.",
+    "b1": "It is May 1497. You lead an army out of Andijan towards Samarkand, once the capital of your ancestor Timur. Your [[cousin]] Baysunghur rules it now, and you want the throne for yourself."
+   },
+   "manba": "f. 39",
+   "nishon": [
+    "samarqand",
+    "xojand",
+    "andijon"
+   ],
+   "zarba": "samarqand",
+   "yol": [
+    "yurish"
+   ],
+   "tugma": {
+    "uz": "Voqeani boshlash",
+    "en": "Start the story"
+   }
+  },
+  {
+   "id": "bozor",
+   "tur": "matn",
+   "tasvir": "xarita",
+   "kamera": [
+    60,
+    590,
+    520,
+    330
+   ],
+   "sarlavha": {
+    "uz": "Qarorgoh bozorga aylandi",
+    "en": "The camp becomes a market"
+   },
+   "matn": {
+    "uz": "Samarqand yaqinidagi Yom degan joyda to'xtadingiz. Odamlar savdo qilgani lagerga kelaverdi. Bir kuni askarlar ularni talab ketdi. Siz “hammasi qaytarilsin” deb buyurdingiz. Ertasi kuni ertalabgacha bitta singan igna ham qolmay egasiga qaytdi.",
+    "a2": "You stop at Yam, near Samarkand. People come to buy and sell in your [[camp]]. One day your soldiers take things from the [[trader|traders]]. You say: “Give it all back!” By the next morning everything is back, even a broken [[needle]].",
+    "b1": "At Yam, near Samarkand, crowds pour into your [[camp]] to trade. One afternoon your soldiers rob them all. You order everything returned, and by the next morning not even a broken [[needle]] is missing."
+   },
+   "iqtibos": {
+    "asl": "not a broken needle's point, remained in the possession of any man of the force",
+    "uz": "Qo'shindagi hech kimda singan ignaning uchi ham qolmadi (mazmuni)"
+   },
+   "manba": "f. 40",
+   "nishon": [
+    "samarqand",
+    "jizzax"
+   ]
+  },
+  {
+   "id": "aldov",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    600,
+    300,
+    400,
+    320
+   ],
+   "sarlavha": {
+    "uz": "“Kechasi keling, shaharni beramiz”",
+    "en": "“Come at night. We will give you the city”"
+   },
+   "matn": {
+    "uz": "Shahar yonidagi Xon Yurtiga ko'chdingiz. Ichkaridan xabar keldi: tunda G'ori Oshiqon tomonga kelsangiz, qal'ani topshiramiz. Odam yubordingiz. Oldinda ketgan to'rt-besh navkar o'ldirildi. Biri sizga bolaligingizdan xizmat qilgan Hoji edi.",
+    "a2": "A message comes from the city: “Come tonight to the Lovers' [[cave|Cave]]. We will open the city.” You send men. It is a [[trap]]. Four or five men die. One of them, Haji, was with you when you were a child.",
+    "b1": "A message comes from inside: come to the Lovers' [[cave|Cave]] tonight and the fort is yours. You send a party, but it is a [[trap]]. The four or five men in front are killed, among them Haji, who had served you since childhood."
+   },
+   "iqtibos": {
+    "asl": "Come you to-night to the Lovers' Cave side and we will give you the fort.",
+    "uz": "Bu kecha G'ori Oshiqon tomonga keling, qal'ani beramiz (mazmuni)"
+   },
+   "manba": "f. 40b",
+   "nishon": [
+    "yurt",
+    "gor",
+    "feruza"
+   ],
+   "zarba": "gor",
+   "yol": [
+    "aldov"
+   ],
+   "tarixchi": {
+    "uz": "Bu rostdan tuzoqmidi? Boshqa tarixchi Xondamir boshqacha yozadi: chaqirganlar chin dildan chaqirgan, reja bilinib qolib, navkarlarni boshqalar o'ldirgan.",
+    "a2": "Was it really a trap? Another historian, Khwandamir, tells it in another way. The people who sent the message were honest, but other people learned the plan and killed the men.",
+    "b1": "Was it really a trap? The historian Khwandamir gives another version: the invitation was sincere, but the plan became known and other people killed the men."
+   }
+  },
+  {
+   "id": "jang",
+   "tur": "matn",
+   "tasvir": "jang",
+   "kamera": [
+    20,
+    300,
+    540,
+    560
+   ],
+   "sarlavha": {
+    "uz": "Shahar tashqariga chiqdi",
+    "en": "The city comes out to fight"
+   },
+   "matn": {
+    "uz": "Siz boshqa joyga ko'chdingiz. Shaharliklar buni chekinish deb o'yladi va ikki tomondan hujum qildi. Bu safar tayyor edingiz: ular yengildi va boshqa devordan chiqmadi.",
+    "a2": "You move your [[camp]]. The people of Samarkand think that you are leaving. They come out and attack from two sides. But you are ready. They lose, and after that day they stay behind the wall.",
+    "b1": "When you move your [[camp]], the Samarkandis think that you have given up and attack from two sides. This time your men are ready. The defeat is so complete that nobody comes out again, even when your men reach the edge of the [[ditch]]."
+   },
+   "iqtibos": {
+    "asl": "He has given it up",
+    "uz": "U niyatidan qaytibdi (mazmuni)"
+   },
+   "manba": "f. 43–43b"
+  },
+  {
+   "id": "tanlov",
+   "tur": "tanlov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Qish keldi. Nima qilasiz?",
+    "en": "Winter is coming. What do you do?"
+   },
+   "matn": {
+    "uz": "Kuz sovug'i boshlandi. Shahar holdan toygan, balki ertaga, balki indinga taslim bo'lar. Lekin askarlaringiz ochiq dalada yotibdi. Beklarni maslahatga chaqirdingiz.",
+    "a2": "It is autumn, and it is getting cold. The city is weak. Maybe it will open tomorrow, maybe later. But your men sleep outside. You ask your lords for advice.",
+    "b1": "Autumn brings the cold. The city is exhausted and could fall any day, but your men are sleeping in open fields. You call your lords to a council."
+   },
+   "manba": "f. 43b",
+   "nishon": [
+    "qulba",
+    "diydor",
+    "yurt"
+   ],
+   "otliq": true,
+   "boshlanish": [
+    [
+     "kel",
+     0,
+     1800
+    ]
+   ],
+   "variantlar": [
+    {
+     "id": "qol",
+     "nom": {
+      "uz": "Devor tagida qolaman",
+      "en": "Stay under the wall"
+     },
+     "natija": {
+      "uz": "Shahar bir kunda taslim bo'lsa, darrov kirasiz. Lekin sovuqda odam ham, ot ham kasal bo'ladi. Qor yog'sa, qamal o'zi tarqab ketishi mumkin.",
+      "a2": "If the city opens, you are there. But men and horses get ill in the cold. When the snow comes, your army may go home.",
+      "b1": "If the city surrenders, you are at the gate. But the cold will make men and horses ill, and one snowfall could end the [[siege]] for you."
+     }
+    },
+    {
+     "id": "qala",
+     "nom": {
+      "uz": "Yaqin qal'ada qishlayman",
+      "en": "Spend winter in a fort nearby"
+     },
+     "natija": {
+      "uz": "Askarlar issiqda bo'ladi, shahar ham yaqin. Lekin devor atrofi bo'shab qoladi: shaharga yordam kirib qolishi mumkin.",
+      "a2": "Your men are warm, and the city is near. But now nobody watches the wall. Help may come to your enemy.",
+      "b1": "Your men will have [[shelter]] and the city stays within reach. The danger is that nobody guards the walls, so help could slip in."
+     }
+    },
+    {
+     "id": "uy",
+     "nom": {
+      "uz": "Andijonga qaytaman",
+      "en": "Go home to Andijan"
+     },
+     "natija": {
+      "uz": "Hamma tirik va sog' uyga qaytadi. Lekin besh oylik mehnat bekor ketadi, shahar esa bahorgacha o'ziga kelib oladi.",
+      "a2": "Everybody goes home safely. But five months of work are lost, and the city can rest until spring.",
+      "b1": "Everyone gets home alive. But five months of effort are wasted, and by spring the city will have recovered."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tarix",
+   "tur": "tarix",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Bobur nima qilgan",
+    "en": "What Babur did"
+   },
+   "matn": {
+    "uz": "Kengash qaror qildi: Xo'ja Diydor qal'asida qishlaymiz. Avval o'tloqda chodir tikib, qal'a ichida qishki uylar qurdirdi. Kerak bo'lsa, u yerdan chiqish ham oson edi.",
+    "a2": "They decided together to spend the winter in the Khwaja Didar [[fort]]. First they built winter houses there. It was easy to leave the [[fort]] again if they needed to.",
+    "b1": "The council chose winter quarters in the Khwaja Didar [[fort]]. Workers prepared houses and covered [[shelter|shelters]] there while the army camped in the meadow outside."
+   },
+   "iqtibos": {
+    "asl": "it might be to-day, it might be to-morrow",
+    "uz": "Bugun bo'lmasa, ertaga (mazmuni)"
+   },
+   "manba": "f. 43b",
+   "nishon": [
+    "qulba",
+    "diydor"
+   ],
+   "otliq": true,
+   "yurish": [
+    [
+     "kel",
+     0,
+     0
+    ],
+    [
+     "bor",
+     0,
+     2600
+    ]
+   ],
+   "qizil": [
+    "bor"
+   ]
+  },
+  {
+   "id": "rasm",
+   "tur": "nuqtalar",
+   "tasvir": "diydor",
+   "kamera": [
+    0,
+    60,
+    900,
+    1500
+   ],
+   "sarlavha": {
+    "uz": "O'sha kuni dushman keldi",
+    "en": "The enemy came that same day"
+   },
+   "matn": {
+    "uz": "Qal'aga kirgan kunning ertalabi Shayboniyxon yordamga yetib keldi. Askarlarning bir qismi tarqalgan edi, borini saflab chiqdingiz. Uchta belgini oching.",
+    "a2": "On the morning when you moved into the [[fort]], Shaybani Khan came to help your enemy. Many of your men were away. You went out with the others. Tap the three marks.",
+    "b1": "On the very morning you moved in, Shaybani Khan arrived to help Baysunghur. Part of your army was away, but you formed up the rest and rode out. Tap the three marks."
+   },
+   "manba": "f. 43b–44",
+   "butun": true,
+   "nuqtalar": [
+    {
+     "joy": [
+      590,
+      700
+     ],
+     "kamera": [
+      360,
+      600,
+      480,
+      520
+     ],
+     "nom": {
+      "uz": "Bobur",
+      "en": "Babur"
+     },
+     "matn": {
+      "uz": "Qalqon tutgan yosh otliq Bobur. Otiga ham sovut kiydirilgan. Bu paytda u 14 yoshda edi, rassom uni kattaroq chizgan.",
+      "a2": "The young rider with the shield is Babur. His horse wears [[armour]] too. He was 14 then, but the artist made him look older.",
+      "b1": "The young rider with the shield is Babur, on a horse in full [[armour]]. He was only fourteen, although the artist made him look older."
+     }
+    },
+    {
+     "joy": [
+      560,
+      470
+     ],
+     "kamera": [
+      300,
+      360,
+      460,
+      420
+     ],
+     "nom": {
+      "uz": "Soyabon",
+      "en": "The parasol"
+     },
+     "matn": {
+      "uz": "Boshi uzra tutilgan soyabon podshohlik belgisi. Boburni odamlar orasidan shu orqali tanish mumkin.",
+      "a2": "A man holds a parasol for Babur. It means “this is the king”. It helps us to find him in the picture.",
+      "b1": "The parasol held over him is a sign of royalty. It is how a viewer finds the king in a crowded picture."
+     }
+    },
+    {
+     "joy": [
+      190,
+      930
+     ],
+     "kamera": [
+      20,
+      780,
+      460,
+      460
+     ],
+     "nom": {
+      "uz": "Nog'orachi",
+      "en": "The drummer"
+     },
+     "matn": {
+      "uz": "Tuya ustida nog'ora. Jang oldidan u bilan askarlarga ishora berilgan. Kitobda bu kuni nog'ora chalingani aytilmagan: uni rassom qo'shgan bo'lishi mumkin.",
+      "a2": "There are [[drum|drums]] on the camel. Armies used them to give signals. The book does not talk about [[drum|drums]] on this day. Maybe the artist added them.",
+      "b1": "The camel carries war [[drum|drums]], used to give signals. The book does not mention them on this day, so the artist may have added them."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sinov",
+   "tur": "sinov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Nima esda qoldi?",
+    "en": "What do you remember?"
+   },
+   "savollar": [
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "Bobur qishda nima qildi?",
+      "en": "What did Babur do in winter?"
+     },
+     "javob": 1,
+     "variant": [
+      {
+       "uz": "Devor tagida chodirda qoldi",
+       "en": "He stayed in tents under the wall"
+      },
+      {
+       "uz": "Yaqin qal'aga ko'chdi",
+       "en": "He moved to a fort nearby"
+      },
+      {
+       "uz": "Andijonga qaytdi",
+       "en": "He went home to Andijan"
+      }
+     ],
+     "izoh": {
+      "uz": "Beklar bilan maslahatlashib, Xo'ja Diydorni tanladi.",
+      "en": "He talked to his lords and chose Khwaja Didar."
+     }
+    },
+    {
+     "tur": "tartib",
+     "savol": {
+      "uz": "Voqealarni tartib bilan bosing",
+      "en": "Tap the events in the right order"
+     },
+     "variant": [
+      {
+       "uz": "Andijondan yo'lga chiqdi",
+       "en": "Babur left Andijan"
+      },
+      {
+       "uz": "Talangan mollar qaytarildi",
+       "en": "The traders got their things back"
+      },
+      {
+       "uz": "Navkarlar G'ori Oshiqonda o'ldi",
+       "en": "Men died at the Lovers' Cave"
+      },
+      {
+       "uz": "Xo'ja Diydorga ko'chdi",
+       "en": "The army moved to Khwaja Didar"
+      },
+      {
+       "uz": "Shayboniyxon qaytib ketdi",
+       "en": "Shaybani Khan went away"
+      }
+     ],
+     "aralash": [
+      2,
+      4,
+      0,
+      3,
+      1
+     ],
+     "izoh": {
+      "uz": "Yetti oyning voqealari shu tartibda bo'lgan.",
+      "en": "This is the order of the seven months."
+     }
+    },
+    {
+     "tur": "saralash",
+     "savol": {
+      "uz": "Bu tarixiy manbada bormi yoki o'yindami?",
+      "en": "Is it in the source, or only in the game?"
+     },
+     "yorliq": [
+      {
+       "uz": "Manbada bor",
+       "en": "In the source"
+      },
+      {
+       "uz": "Faqat o'yinda",
+       "en": "Only in the game"
+      }
+     ],
+     "variant": [
+      {
+       "uz": "Singan ignagacha egasiga qaytarildi",
+       "en": "Even a broken needle was given back",
+       "j": 0
+      },
+      {
+       "uz": "Askarlar qorda, devor tagida qoldi",
+       "en": "The army stayed in the snow under the wall",
+       "j": 1
+      },
+      {
+       "uz": "Shayboniyxon jang qilmay qaytdi",
+       "en": "Shaybani Khan went back without a big fight",
+       "j": 0
+      }
+     ],
+     "izoh": {
+      "uz": "Devor tagida qolish bizning taxminimiz edi.",
+      "en": "Staying under the wall was only our idea."
+     }
+    },
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "“Siege” so'zining ma'nosi qaysi?",
+      "en": "What does “siege” mean?"
+     },
+     "javob": 1,
+     "variant": [
+      {
+       "uz": "bozor",
+       "en": "a place to buy and sell"
+      },
+      {
+       "uz": "qamal",
+       "en": "when an army stays around a city to take it"
+      },
+      {
+       "uz": "sovg'a",
+       "en": "something that you give a friend"
+      }
+     ],
+     "izoh": {
+      "uz": "Siege: qamal. Bu qamal yetti oy davom etdi.",
+      "en": "This siege was seven months long."
+     }
+    }
+   ],
+   "nishon": [
+    "diydor",
+    "yurt"
+   ]
+  },
+  {
+   "id": "yakun",
+   "tur": "yakun",
+   "tasvir": "sxema",
+   "kamera": [
+    60,
+    120,
+    640,
+    520
+   ],
+   "sarlavha": {
+    "uz": "Darvoza ochildi",
+    "en": "The gates open"
+   },
+   "matn": {
+    "uz": "Shayboniyxon qaytib ketdi. Umidi uzilgan Boysung'ur Mirzo 200–300 och odami bilan shaharni tashlab chiqdi. 1497-yil noyabr oxirida siz Samarqandga kirdingiz. Endi shahar sizniki, lekin u och.",
+    "a2": "Shaybani Khan went back. Baysunghur had no hope now. He left the city with 200 or 300 hungry men. At the end of November 1497 you entered Samarkand. The city is yours after a [[siege]] of seven months. But it is hungry.",
+    "b1": "Shaybani Khan withdrew, and with him went Baysunghur's last hope. He slipped away with two or three hundred hungry men. At the end of November 1497, after a seven-month [[siege]], you entered Samarkand. The city is yours, and it is starving."
+   },
+   "iqtibos": {
+    "asl": "Few towns in the whole habitable world are so pleasant as Samarkand.",
+    "uz": "Dunyoda Samarqandchalik yoqimli shahar kam (mazmuni)"
+   },
+   "manba": "f. 44–44b",
+   "nishon": [
+    "ark",
+    "shayxzoda"
+   ],
+   "zarba": "ark",
+   "bahs": {
+    "uz": "Bahs uchun: Bobur talangan mollarni nega qaytartirdi? Rahm qilganmi yoki shaharliklar ishonchini qozonmoqchimidi?",
+    "en": "Discuss: why did Babur give the traders their things back? Was he kind, or did he want the people of the city to trust him?"
+   }
+  }
+ ]
+}

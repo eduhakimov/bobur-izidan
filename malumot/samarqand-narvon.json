@@ -1,0 +1,601 @@
+{
+ "id": "samarqand-narvon",
+ "bob": "samarqand",
+ "joylar": [],
+ "nom": {
+  "uz": "Tungi narvonlar",
+  "en": "Ladders at night"
+ },
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {
+   "nom": "A. S. Beveridge. The Bābur-nāma in English, 1922",
+   "havola": "https://www.gutenberg.org/ebooks/44608",
+   "litsenziya": "Jamoat mulki (AQSH)"
+  }
+ },
+ "tasvirlar": {
+  "xarita": {
+   "tur": "xarita",
+   "fayl": "xarita-samarqand",
+   "olcham": 0.75,
+   "yollar": [],
+   "izlar": {},
+   "chiziq": {}
+  },
+  "sxema": {
+   "tur": "sxema",
+   "shahar": "samarqand",
+   "izoh": {
+    "uz": "Shartli sxema: Feruza darvozasi, Xon Yurti va daryo tomoni kitobdan, qolgan joylar taxminiy.",
+    "en": "Simplified plan. The Turquoise Gate, Khan Yurti and the river side follow the book; other places are approximate."
+   },
+   "yollar": [
+    {
+     "id": "birinchi",
+     "rang": "#e9b44c",
+     "d": "M1000 700C985 620 950 560 890 478"
+    },
+    {
+     "id": "iron",
+     "rang": "#f0603a",
+     "d": "M900 60C780 90 660 140 590 212"
+    }
+   ],
+   "izlar": {
+    "kel": "M1000 700C985 620 950 560 890 478",
+    "hujum": "M890 478C850 430 810 404 752 404",
+    "kut": "M890 478C930 540 965 600 1000 700",
+    "xon": "M890 478C930 380 960 220 1000 60"
+   },
+   "chiziq": {
+    "bor": "M890 478C850 430 810 404 752 404",
+    "narvon": "M752 404C735 440 715 470 690 494C660 505 640 500 618 480C620 440 630 420 646 402",
+    "kir": "M752 404C720 404 680 402 646 402C560 400 500 430 440 440"
+   }
+  },
+  "xon": {
+   "tur": "rasm",
+   "fayl": "rasm/fathnoma-xon.webp",
+   "eni": 900,
+   "boyi": 1245,
+   "izoh": {
+    "uz": "Shayboniyxon o'z o'tovi oldida. “Fathnoma” qo'lyozmasi, taxminan 1507-yil. Beruniy nomidagi institut, Toshkent.",
+    "en": "Shaybani Khan in front of his yurt. Fathnama manuscript, about 1507. Biruni Institute, Tashkent."
+   }
+  }
+ },
+ "lugat": {
+  "army": {
+   "uz": "qo'shin",
+   "izoh": "a large group of soldiers"
+  },
+  "surprise": {
+   "uz": "kutilmagan hujum",
+   "izoh": "something that nobody expects"
+  },
+  "dream": {
+   "uz": "tush",
+   "izoh": "things that you see when you sleep"
+  },
+  "ladder": {
+   "uz": "narvon",
+   "izoh": "a thing that you climb to go up a wall"
+  },
+  "guard": {
+   "uz": "soqchi",
+   "izoh": "a person who watches a gate"
+  },
+  "axe": {
+   "uz": "bolta",
+   "izoh": "a tool for cutting wood"
+  },
+  "lock": {
+   "uz": "qulf",
+   "izoh": "a thing that keeps a door closed"
+  },
+  "poet": {
+   "uz": "shoir",
+   "izoh": "a person who writes poems"
+  },
+  "compare": {
+   "uz": "solishtirmoq",
+   "izoh": "to look at how two things are different"
+  },
+  "boast": {
+   "uz": "maqtanmoq",
+   "izoh": "to talk too proudly about yourself"
+  },
+  "ally": {
+   "uz": "ittifoqchi",
+   "izoh": "a friend who helps you in a war"
+  }
+ },
+ "kadrlar": [
+  {
+   "id": "boshi",
+   "tur": "matn",
+   "tasvir": "xarita",
+   "kamera": [
+    60,
+    560,
+    680,
+    340
+   ],
+   "sarlavha": {
+    "uz": "Siz 17 yoshdasiz. 240 kishingiz bor",
+    "en": "You are 17. You have 240 men"
+   },
+   "matn": {
+    "uz": "1500-yil kuzi. Andijon yana qo'ldan ketgan. Samarqandni esa Shayboniyxon oldi. Siz tog'lar oshib, tor dovonlardan o'tib keldingiz. Yoningizda yaxshi-yomon bo'lib 240 kishi.",
+    "a2": "It is autumn 1500. You lost Andijan again. Now Shaybani Khan has Samarkand. You came over high mountains on dangerous paths. You have only 240 men.",
+    "b1": "It is autumn 1500. Andijan is lost again, and Shaybani Khan has just taken Samarkand. You have crossed high mountains by narrow, dangerous passes, and you have 240 men, good and bad."
+   },
+   "manba": "f. 81b–83",
+   "nishon": [
+    "samarqand",
+    "jizzax",
+    "oratepa"
+   ],
+   "zarba": "samarqand",
+   "tugma": {
+    "uz": "Voqeani boshlash",
+    "en": "Start the story"
+   }
+  },
+  {
+   "id": "raqib",
+   "tur": "matn",
+   "tasvir": "xon",
+   "kamera": [
+    130,
+    110,
+    640,
+    600
+   ],
+   "sarlavha": {
+    "uz": "Raqibingiz: Shayboniyxon",
+    "en": "Your enemy: Shaybani Khan"
+   },
+   "matn": {
+    "uz": "U tajribali sarkarda. Xo'ja Diydor yaqinida 3–4 ming askari, yana shuncha mahalliy odami bor. Shahar ichida 500–600 kishi. Bu rasm uning tarafidan yozilgan kitobdan olingan.",
+    "a2": "He is an old and clever leader. He has 3,000 or 4,000 men near the city, and the same number of local soldiers. There are 500 or 600 men inside. This picture is from a book by his own [[poet]].",
+    "b1": "He is an experienced commander with three or four thousand men near Khwaja Didar, as many local troops, and five or six hundred inside the city. This picture comes from a book written on his side, by a [[poet]] named Shadi."
+   },
+   "manba": "f. 82b",
+   "tarixchi": {
+    "uz": "Bobur uning odamlarini “o'zbek” deb ataydi. Bu so'z o'sha paytda Dashti Qipchoqdan kelgan ko'chmanchi elni bildirgan. Uni bugungi o'zbek xalqi bilan bir xil deb tushunmang.",
+    "a2": "Babur calls these men “Uzbeks”. In 1500 this was the name of nomads who came from the northern steppe. It does not mean the same as the Uzbek people today.",
+    "b1": "Babur calls these men “Uzbeks”. At that time the word meant the nomads who had come from the northern steppe. It should not be confused with the modern Uzbek nation."
+   }
+  },
+  {
+   "id": "birinchi",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    560,
+    250,
+    440,
+    480
+   ],
+   "sarlavha": {
+    "uz": "Birinchi urinish: bizni bilib qolishdi",
+    "en": "The first try: they know about us"
+   },
+   "matn": {
+    "uz": "Peshindan keyin yo'lga chiqib, yarim tunda Xon Yurtiga yetdingiz. Shu yerda xabar oldingiz: shahar kelayotganingizni biladi. Yaqinlashmasdan, tong otguncha orqaga qaytdingiz.",
+    "a2": "You leave after midday and ride in the dark. At midnight you are at Khan Yurti. Then you hear bad news: the city knows that you are coming. You turn back before morning.",
+    "b1": "You ride out after midday and reach Khan Yurti at midnight. There you learn that the city knows you are coming. You go no nearer, and by dawn you are back where you started."
+   },
+   "manba": "f. 83",
+   "nishon": [
+    "yurt",
+    "feruza"
+   ],
+   "yol": [
+    "birinchi"
+   ]
+  },
+  {
+   "id": "bahs14",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    60,
+    20,
+    900,
+    700
+   ],
+   "sarlavha": {
+    "uz": "“Samarqandni qachon olamiz?”",
+    "en": "“When shall we take Samarkand?”"
+   },
+   "matn": {
+    "uz": "Bir kuni navkarlaringizdan so'radingiz. Kimdir “yozda”, kimdir “qirq kunda”, “yigirma kunda” dedi. Nuyon Ko'kaldosh esa “o'n to'rt kunda” dedi. O'sha kunlari tushingizda Xo'ja Ahror sizni qo'ltig'ingizdan ko'tardi.",
+    "a2": "One day you ask your friends: “When shall we take Samarkand?” They say: “In summer”, “In forty days”, “In twenty days”. Nuyan says: “In fourteen.” Then you have a [[dream]]. A holy man, Khwaja Ahrar, lifts you up.",
+    "b1": "One day you ask your companions when you will take Samarkand. “In summer,” says one; “in forty days,” “in twenty,” say others. Nuyan says fourteen. Around that time you have a [[dream]] in which the holy man Khwaja Ahrar lifts you off the ground."
+   },
+   "iqtibos": {
+    "asl": "We shall take it in 14.",
+    "uz": "O'n to'rt kunda olamiz (mazmuni)"
+   },
+   "manba": "f. 83–83b",
+   "nishon": [
+    "feruza",
+    "ark",
+    "yurt"
+   ]
+  },
+  {
+   "id": "tanlov",
+   "tur": "tanlov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Yana urinasizmi?",
+    "en": "Do you try again?"
+   },
+   "matn": {
+    "uz": "Rejangiz bir marta fosh bo'lgan, dushman hushyor. Lekin Shayboniyxon shaharni yaqinda oldi, samarqandliklar unga hali o'rganmagan. Vaqt o'tsa, u kuchayadi.",
+    "a2": "Your enemy knows your plan now. But Shaybani Khan is new in the city, and the people do not like him yet. If you wait, he will be stronger.",
+    "b1": "Your plan has been discovered once, so the enemy is alert. On the other hand, Shaybani Khan has only just taken the city, and its people are not yet attached to him. Time is on his side."
+   },
+   "manba": "f. 83–84",
+   "nishon": [
+    "yurt",
+    "feruza"
+   ],
+   "otliq": true,
+   "boshlanish": [
+    [
+     "kel",
+     0,
+     1500
+    ]
+   ],
+   "variantlar": [
+    {
+     "id": "hujum",
+     "nom": {
+      "uz": "Tunda narvon bilan hujum",
+      "en": "Attack at night with ladders"
+     },
+     "natija": {
+      "uz": "Kutilmagan hujum ozchilikka kuch beradi. Lekin soqchilar uyg'oq bo'lsa, 240 kishi minglab askar orasida qoladi.",
+      "a2": "A [[surprise]] helps a small group. But if the [[guard|guards]] are awake, 240 men are alone against thousands.",
+      "b1": "A [[surprise]] attack gives a small force its best chance. But if the [[guard|guards]] are awake, 240 men will be caught between thousands."
+     }
+    },
+    {
+     "id": "kut",
+     "nom": {
+      "uz": "Bahorgacha kutaman",
+      "en": "Wait until spring"
+     },
+     "natija": {
+      "uz": "Odam yig'ib, kuchayishingiz mumkin. Lekin Shayboniyxon ham kuchayadi, qishda 240 kishini boqish ham oson emas.",
+      "a2": "Maybe you can find more men. But Shaybani Khan will be stronger too. And how will you feed 240 men in winter?",
+      "b1": "You could gather more men by spring. But Shaybani Khan would also grow stronger, and feeding 240 men through the winter is not easy."
+     }
+    },
+    {
+     "id": "xon",
+     "nom": {
+      "uz": "Tog'am Mahmudxondan yordam so'rayman",
+      "en": "Ask my uncle, the Khan, for help"
+     },
+     "natija": {
+      "uz": "Katta qo'shin kelsa, ochiq jang qilish mumkin. Lekin u oldin ham yordam bermagan, kelsa ham evaziga nimadir so'raydi.",
+      "a2": "With a big [[army]] you can fight in the open. But he did not help you before. And he will want something for his help.",
+      "b1": "With a strong [[ally]] you could fight openly. But your uncle never helped you with Samarkand before, and he would certainly ask for something in return."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tarix",
+   "tur": "tarix",
+   "tasvir": "sxema",
+   "kamera": [
+    380,
+    180,
+    620,
+    480
+   ],
+   "sarlavha": {
+    "uz": "Bobur nima qilgan",
+    "en": "What Babur did"
+   },
+   "matn": {
+    "uz": "Yarim tunda Mag'oq ko'prigiga keldi. 70–80 yigit G'ori Oshiqon ro'parasidan narvon qo'yib, sezdirmay devordan oshdi. Darvozadagi soqchilarni yengib, qulfni bolta bilan sindirdi. Bobur o'sha paytda yetib kelib, ichkariga kirdi.",
+    "a2": "At midnight he came to the bridge. He sent 70 or 80 good men with [[ladder|ladders]]. They climbed the wall near the Lovers' Cave, and nobody heard them. They fought the [[guard|guards]], broke the [[lock]] with an [[axe]] and opened the gate. Babur went in.",
+    "b1": "At midnight he reached the Deep Fosse Bridge and sent ahead seventy or eighty picked men. They set their [[ladder|ladders]] opposite the Lovers' Cave, climbed in unnoticed, overcame the [[guard|guards]] at the Turquoise Gate and broke the [[lock]] with an [[axe]]. Babur came up at that moment and rode in."
+   },
+   "iqtibos": {
+    "asl": "broke the lock with an axe and opened the Gate",
+    "uz": "Qulfni bolta bilan sindirib, darvozani ochishdi (mazmuni)"
+   },
+   "manba": "f. 84",
+   "nishon": [
+    "kuprik",
+    "gor",
+    "feruza"
+   ],
+   "otliq": true,
+   "yurish": [
+    [
+     "kel",
+     0,
+     0
+    ],
+    [
+     "bor",
+     0,
+     2000
+    ],
+    [
+     "kir",
+     0,
+     2200
+    ]
+   ],
+   "qizil": [
+    "bor",
+    "narvon",
+    "kir"
+   ]
+  },
+  {
+   "id": "tong",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    230,
+    0,
+    760,
+    600
+   ],
+   "sarlavha": {
+    "uz": "Shahar uyg'ondi",
+    "en": "The city wakes up"
+   },
+   "matn": {
+    "uz": "Do'konidan qaragan savdogarlar sizni tanib, duo qildi. Xabar tarqalgach, shaharliklar ko'chada Shayboniyxon askarlariga hujum qildi, to'rt-besh yuz kishi o'ldi. Tongda xonning o'zi Ohanin darvozaga yetib keldi, lekin kech edi.",
+    "a2": "Some traders look out of their shops. They know you, and they are happy. Then the people attack Shaybani's soldiers in the streets, and 400 or 500 men die. In the morning the Khan comes to the Iron Gate. He is too late.",
+    "b1": "A few traders peer out, recognise you and say prayers. As the news spreads, townspeople turn on Shaybani's soldiers in the lanes, and four or five hundred are killed. At sunrise the Khan himself hurries to the Iron Gate, sees that he can do nothing, and rides away."
+   },
+   "manba": "f. 84b–85",
+   "nishon": [
+    "ohanin"
+   ],
+   "yol": [
+    "iron"
+   ],
+   "zarba": "ohanin"
+  },
+  {
+   "id": "taqqos",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    180,
+    170,
+    500,
+    470
+   ],
+   "sarlavha": {
+    "uz": "“Maqtanish uchun yozmayapman”",
+    "en": "“I do not write this to boast”"
+   },
+   "matn": {
+    "uz": "Keyin u o'z g'alabasini Sulton Husayn Boyqaroning Hirotni olishi bilan solishtiradi: “Men yosh edim, raqibim tajribali va hushyor edi”. Oxirida esa maqtanish niyati yo'qligini aytadi.",
+    "a2": "Later Babur [[compare|compares]] himself with Sultan Husayn, who took Herat in the same way. “I was young, and my enemy was strong and careful,” he says. But he adds that he does not want to [[boast]]. Do you believe him?",
+    "b1": "Later Babur [[compare|compares]] his success with Sultan Husayn's capture of Herat: he himself was young, and his enemy was experienced and on his guard. He adds that he has no wish to [[boast]]. Do you believe him?"
+   },
+   "iqtibos": {
+    "asl": "the truth is set down",
+    "uz": "Haqiqat yozildi, xolos (mazmuni)"
+   },
+   "manba": "f. 85–86",
+   "nishon": [
+    "madrasa"
+   ],
+   "tarixchi": {
+    "uz": "U “19 yoshda edim” deydi. Tug'ilgan sanasi bo'yicha (1483-yil fevral) quyosh yili hisobida 17 yosh chiqadi. Oy yili qisqaroq, yana boshlangan yil ham sanalgan bo'lishi mumkin. Shuning uchun biz 17 deb oldik.",
+    "a2": "Babur says that he was 19. But he was born in February 1483, so he was 17 by our calendar. Islamic years are shorter, and maybe he also counted the year that had just started.",
+    "b1": "Babur says that he was nineteen. Born in February 1483, he was seventeen by our calendar. Lunar years are shorter, and he may also have counted the year in progress, so we use seventeen here."
+   }
+  },
+  {
+   "id": "sinov",
+   "tur": "sinov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Nima esda qoldi?",
+    "en": "What do you remember?"
+   },
+   "savollar": [
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "Yigitlar shaharga qanday kirdi?",
+      "en": "How did the men get into the city?"
+     },
+     "javob": 1,
+     "variant": [
+      {
+       "uz": "Darvozani ichkaridan ochib berishdi",
+       "en": "A friend inside opened the gate"
+      },
+      {
+       "uz": "Narvon bilan devordan oshdi",
+       "en": "They climbed the wall with ladders"
+      },
+      {
+       "uz": "Daryo orqali suzib o'tdi",
+       "en": "They swam across the river"
+      }
+     ],
+     "izoh": {
+      "uz": "Keyin ular darvozani ichkaridan o'zlari ochdi.",
+      "en": "Then they opened the gate from the inside."
+     }
+    },
+    {
+     "tur": "tartib",
+     "savol": {
+      "uz": "Voqealarni tartib bilan bosing",
+      "en": "Tap the events in the right order"
+     },
+     "variant": [
+      {
+       "uz": "Birinchi urinishdan qaytildi",
+       "en": "Babur turned back the first time"
+      },
+      {
+       "uz": "Nuyon “14 kunda” dedi",
+       "en": "Nuyan said “in fourteen days”"
+      },
+      {
+       "uz": "Yigitlar devordan oshdi",
+       "en": "The men climbed the wall"
+      },
+      {
+       "uz": "Feruza darvozasi ochildi",
+       "en": "The Turquoise Gate opened"
+      },
+      {
+       "uz": "Shayboniyxon tongda keldi",
+       "en": "Shaybani Khan came in the morning"
+      }
+     ],
+     "aralash": [
+      3,
+      0,
+      4,
+      2,
+      1
+     ],
+     "izoh": {
+      "uz": "Bobur yozishicha, shahar rostdan 14 kunda olingan.",
+      "en": "Babur writes that they really took the city in 14 days."
+     }
+    },
+    {
+     "tur": "saralash",
+     "savol": {
+      "uz": "Bu tarixiy manbada bormi yoki o'yindami?",
+      "en": "Is it in the source, or only in the game?"
+     },
+     "yorliq": [
+      {
+       "uz": "Manbada bor",
+       "en": "In the source"
+      },
+      {
+       "uz": "Faqat o'yinda",
+       "en": "Only in the game"
+      }
+     ],
+     "variant": [
+      {
+       "uz": "Qulf bolta bilan sindirildi",
+       "en": "The lock was broken with an axe",
+       "j": 0
+      },
+      {
+       "uz": "Mahmudxon katta qo'shin yubordi",
+       "en": "The Khan sent a big army",
+       "j": 1
+      },
+      {
+       "uz": "Savdogarlar Boburni tanib qoldi",
+       "en": "Traders recognised Babur",
+       "j": 0
+      }
+     ],
+     "izoh": {
+      "uz": "Xondan yordam bizning taxminimiz edi.",
+      "en": "Help from the Khan was only our idea."
+     }
+    },
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "“Ladder” so'zining ma'nosi qaysi?",
+      "en": "What does “ladder” mean?"
+     },
+     "javob": 2,
+     "variant": [
+      {
+       "uz": "bolta",
+       "en": "a tool for cutting wood"
+      },
+      {
+       "uz": "qulf",
+       "en": "a thing that keeps a door closed"
+      },
+      {
+       "uz": "narvon",
+       "en": "a thing that you climb to go up a wall"
+      }
+     ],
+     "izoh": {
+      "uz": "Ladder: narvon. Bir necha oydan keyin dushman ham narvon ko'taradi.",
+      "en": "A few months later the enemy will bring ladders too."
+     }
+    }
+   ],
+   "nishon": [
+    "feruza",
+    "yurt"
+   ]
+  },
+  {
+   "id": "yakun",
+   "tur": "yakun",
+   "tasvir": "sxema",
+   "kamera": [
+    60,
+    100,
+    760,
+    600
+   ],
+   "sarlavha": {
+    "uz": "Shahar yana sizniki. Qancha vaqtga?",
+    "en": "The city is yours again. For how long?"
+   },
+   "matn": {
+    "uz": "Atrofdagi qal'alar birin-ketin sizga qaytdi. Onangiz va oilangiz Samarqandga yetib keldi. Shoirlar g'alabaga she'r yozdi. Lekin Shayboniyxon tirik va u Buxoro tomonda kuch yig'yapti.",
+    "a2": "The forts around the city come back to you one by one. Your mother and your family arrive. [[poet|Poets]] write about your victory. But Shaybani Khan is alive, and he has an [[army]] near Bukhara.",
+    "b1": "One after another the surrounding forts return to you. Your mother and family arrive, and [[poet|poets]] celebrate the victory. But Shaybani Khan is alive, and he has withdrawn towards Bukhara with his [[army]]."
+   },
+   "iqtibos": {
+    "asl": "plundered and ravaged, our own returned to us",
+    "uz": "Talangan, vayron bo'lgan mulkimiz o'zimizga qaytdi (mazmuni)"
+   },
+   "manba": "f. 86–86b",
+   "nishon": [
+    "ark",
+    "feruza"
+   ],
+   "zarba": "ark",
+   "bahs": {
+    "uz": "Bahs uchun: 240 kishi bilan hujum qilish jasoratmi yoki tavakkalmi? Bobur yengilganida, biz uni qanday eslagan bo'lardik?",
+    "en": "Discuss: was it brave or crazy to attack with 240 men? What would we say about Babur if he had lost?"
+   }
+  }
+ ]
+}

@@ -69,6 +69,36 @@
       '<path d="M802 470h108v-62h-108z" fill="#b99b6b"/><path d="M910 470v-74h-14v74z" fill="#e6c98f"/><path d="M896 450v-22q-13 -12 -13 11v11z" fill="#3f7f86"/>' +
       '' + izlar({ kel: 'M707 580C700 510 735 440 708 372', qala: 'M708 372C680 365 600 390 545 435S470 520 432 528', tog: 'M708 372C760 390 800 390 830 360S850 270 885 228', kut: 'M708 372C725 385 735 400 730 425' }, { bor: 'M708 372C740 395 760 420 792 432' }) + '</svg>';
   }
+  /* Samarqand sxemasi (4 sahna uchun): shimol tepada. t: {chodir, izlar, chiziq, yollar} */
+  var SAM = { ohanin: ['Ohanin darvoza', 'Iron Gate', 575, 225], shayxzoda: ['Shayxzoda darvozasi', 'Shaykhzada\'s Gate', 262, 236, 'chap'], feruza: ['Feruza darvozasi', 'Turquoise Gate', 662, 372], igna: ['Igna yasovchilar darvozasi', 'Needle-makers\' Gate', 246, 548, 'chap'], gozur: ['Gozuriston darvozasi', 'Bleaching-ground Gate', 372, 624, 'ost'], gor: ['G\'ori Oshiqon', 'Lovers\' Cave', 682, 506, 'ost'], yurt: ['Xon Yurti', 'Khan Yurti', 900, 520, 'ost'], kuprik: ['Mag\'oq ko\'prigi', 'Deep Fosse Bridge', 752, 426, 'ost'], diydor: ['Xo\'ja Diydor', 'Khwaja Didar', 128, 262, 'ost'], ark: ['Ark', 'Citadel', 282, 440, 'ost'], madrasa: ['Ulug\'bek madrasasi', 'Ulugh Beg\'s College', 430, 446, 'ost'], masjid: ['Temur masjidi', 'Timur\'s mosque', 490, 326, 'ost'], qulba: ['Qulba o\'tloqi', 'Qulba meadow', 448, 146], daryo: ['Ko\'hak daryosi', 'Kohik river', 90, 74], rasad: ['Rasadxona', 'Observatory', 722, 208] };
+  function samarqand(t) {
+    var dv = 'M300 215L420 180L530 200L620 270L650 400L620 520L540 600L420 625L300 590L215 500L190 370L230 270Z', h = '', x, y;
+    function uy(x, y) { return '<path d="M' + x + ' ' + y + 'h30v18h-30z" fill="#8a6a5c"/><path d="M' + (x - 2) + ' ' + y + 'l6 -8h22l6 8z" fill="#c29a78"/><path d="M' + (x + 12) + ' ' + (y + 8) + 'h6v10h-6z" fill="#3b2740"/>'; }
+    function bor(x, y) { return (x > 215 && x < 350 && y > 335 && y < 465) || (x > 350 && x < 485 && y > 345 && y < 470) || (x > 425 && x < 545 && y > 225 && y < 345); }
+    for (y = 235; y < 590; y += 42) { for (x = 235 + (y % 4) * 9; x < 600; x += 52) { var a = (x + 15 - 420) / 200, b = (y + 9 - 402) / 192; if (a * a + b * b < 1 && !bor(x, y)) { h += uy(x, y); } } }
+    function terak(x, y) { return '<ellipse cx="' + x + '" cy="' + (y + 15) + '" rx="8" ry="3" fill="#0004"/><path d="M' + x + ' ' + (y - 22) + 'q13 22 0 37q-13 -15 0 -37z" fill="url(#s-barg)"/>'; }
+    var xiyobon = ''; for (x = 690; x < 990; x += 34) { if (Math.abs(x - 752) > 22) { xiyobon += terak(x, 378) + terak(x + 8, 426); } }
+    function minora(x, y, w, b) { return '<path d="M' + (x - w / 2) + ' ' + (y - b) + 'h' + w + 'v' + b + 'h-' + w + 'z" fill="url(#s-devor)"/><path d="M' + (x - w / 2 - 2) + ' ' + (y - b - 7) + 'h6v6h' + (w - 8) / 2 + 'v-6h6v6h' + (w - 8) / 2 + 'v-6h0v11h-' + (w + 4) + 'z" fill="#b79ad0"/>'; }
+    var bur = '', P = [[300, 215], [420, 180], [530, 200], [620, 270], [650, 400], [620, 520], [540, 600], [420, 625], [300, 590], [215, 500], [190, 370], [230, 270]];
+    P.forEach(function (p) { bur += minora(p[0], p[1] + 14, 24, 34); });
+    [[264, 243], [576, 235], [648, 384], [256, 545], [362, 608]].forEach(function (p) { bur += minora(p[0], p[1] + 20, 38, 42) + '<path d="M' + (p[0] - 10) + ' ' + (p[1] + 20) + 'v-20q10 -16 20 0v20z" fill="#e9b44c"/><path d="M' + (p[0] - 6) + ' ' + (p[1] + 20) + 'v-17q6 -10 12 0v17z" fill="#1a1230"/>'; });
+    function chodir(x, y, r, c) { return '<ellipse cx="' + x + '" cy="' + (y + 3) + '" rx="' + r * 1.2 + '" ry="' + r * .3 + '" fill="#0005"/><path d="M' + (x - r) + ' ' + y + 'L' + x + ' ' + (y - r * 1.15) + 'L' + (x + r) + ' ' + y + 'Z" fill="' + c + '"/><path d="M' + (x - r * .25) + ' ' + y + 'L' + x + ' ' + (y - r * .6) + 'L' + (x + r * .25) + ' ' + y + 'Z" fill="#2e1a30"/>'; }
+    function peshtoq(x, y, w, b, g) { return '<path d="M' + (x - w / 2) + ' ' + (y - b) + 'h' + w + 'v' + b + 'h-' + w + 'z" fill="#c9774a"/><path d="M' + (x - w * .32) + ' ' + y + 'v-' + b * .5 + 'q' + w * .32 + ' -' + b * .55 + ' ' + w * .64 + ' 0v' + b * .5 + 'z" fill="' + g + '"/><path d="M' + (x - w * .2) + ' ' + y + 'v-' + b * .42 + 'q' + w * .2 + ' -' + b * .38 + ' ' + w * .4 + ' 0v' + b * .42 + 'z" fill="#2e1a30"/>'; }
+    var yurt = ''; [[868, 490, 20], [905, 478, 24], [942, 494, 20], [886, 512, 17], [926, 514, 17]].forEach(function (p, i) { yurt += chodir(p[0], p[1], p[2], i % 2 ? '#e6c98f' : '#d9845a'); });
+    return '<svg viewBox="0 0 1000 800" style="overflow:visible"><defs><linearGradient id="s-yer" x2="1" y2="1"><stop stop-color="#26343a"/><stop offset=".5" stop-color="#39452f"/><stop offset="1" stop-color="#5d5630"/></linearGradient><linearGradient id="s-devor"><stop stop-color="#8d70ad"/><stop offset="1" stop-color="#4d3a70"/></linearGradient><linearGradient id="s-barg" x2="0" y2="1"><stop stop-color="#9db866"/><stop offset="1" stop-color="#3d5e35"/></linearGradient><linearGradient id="s-tepa" x2="0" y2="1"><stop stop-color="#8a7a52"/><stop offset="1" stop-color="#3b4430"/></linearGradient><linearGradient id="s-gumbaz"><stop stop-color="#7fd0cf"/><stop offset="1" stop-color="#2d7f8c"/></linearGradient></defs>' +
+      '<rect x="-1500" y="-1500" width="4000" height="4000" fill="#26343a"/><path d="M-1500 -300H2500V2500H-1500Z" fill="url(#s-yer)"/>' +
+      '<g fill="none" stroke-linecap="round"><path d="M-1500 150C-600 60 -200 130 60 100S420 20 640 66S900 40 1100 20S2000 40 2500 0" stroke="#20566c" stroke-width="44"/><path d="M-1500 150C-600 60 -200 130 60 100S420 20 640 66S900 40 1100 20S2000 40 2500 0" stroke="#4aa3bd" stroke-width="30"/><path d="M-1500 760C-400 800 100 730 420 742S900 700 2500 740" stroke="#3f90a8" stroke-width="13"/></g>' +
+      '<path d="M640 232Q700 140 790 128T960 232Z" fill="url(#s-tepa)"/><path d="M692 214v-30h46v30z" fill="#c9774a"/><path d="M692 184h46v-8h-46z" fill="#4fa3a6"/><path d="M704 214v-14q5 -8 10 0v14zM720 214v-14q5 -8 10 0v14z" fill="#2e1a30"/>' +
+      '<path d="M666 404H2500" stroke="#b99b6b" stroke-width="20" fill="none"/>' + xiyobon + '<path d="M752 330C740 380 762 430 748 490" stroke="#1d2a30" stroke-width="30" fill="none" stroke-linecap="round"/><path d="M728 390h48v28h-48z" fill="#c4aa7e"/><path d="M728 390h48M728 418h48" stroke="#8a6a5c" stroke-width="5"/>' +
+      '<path d="' + dv + '" fill="#9a7d62" stroke="#c4aa7e" stroke-width="58" stroke-linejoin="round"/><path d="' + dv + '" fill="#6d5a4f" stroke="#2c5a72" stroke-width="30" stroke-linejoin="round"/>' + h +
+      '<path d="M228 372L322 348L346 440L300 464L232 452Z" fill="#7b4a3c" stroke="#d99a5b" stroke-width="6" stroke-linejoin="round"/>' + minora(284, 426, 42, 62) + '<path d="M278 426v-16q6 -9 12 0v16z" fill="#1a1230"/>' +
+      '<path d="M448 254q0 -10 12 -10h58q12 0 12 10v60h-82z" fill="#a8683f"/><path d="M462 256q-8 -40 27 -52q35 12 27 52z" fill="url(#s-gumbaz)"/>' + peshtoq(489, 314, 44, 60, '#4fa3a6') +
+      '<path d="M372 366h116v62h-116z" fill="#a8683f"/><path d="M372 366h116l-12 -14h-92z" fill="#d9a878"/><path d="M364 436v-88h12v88zM484 436v-88h12v88z" fill="#c9774a"/><path d="M362 348h16v-7h-16zM482 348h16v-7h-16z" fill="#4fa3a6"/>' + peshtoq(430, 436, 58, 78, '#4fa3a6') + (t.chodir ? chodir(396, 364, 13, '#f0e2bd') + chodir(466, 364, 13, '#f0e2bd') : '') +
+      '<path d="' + dv + '" fill="none" stroke="#6a5290" stroke-width="13" stroke-linejoin="round"/>' + bur +
+      '<path d="M662 506q14 -34 34 -6q12 4 10 14h-46z" fill="#6b5a4a"/><path d="M676 513q8 -22 17 0z" fill="#130f24"/>' + yurt +
+      '<path d="M88 206h80v48h-80z" fill="#6d5a4f" stroke="#8d70ad" stroke-width="7"/>' + minora(88, 226, 20, 30) + minora(168, 226, 20, 30) + minora(88, 264, 20, 30) + minora(168, 264, 20, 30) + '<path d="M120 254v-14q8 -11 16 0v14z" fill="#e9b44c"/>' +
+      (t.yollar || []).map(function (y) { return '<path class="yol" data-yol="' + y.id + '" stroke="' + y.rang + '" style="stroke-width:' + (y.qalin || 5) + '" d="' + y.d + '"/>'; }).join('') + izlar(t.izlar, t.chiziq) + '</svg>';
+  }
   function kamHolat(q, k, butun) {
     var m = $('#manzara'), sw = m.clientWidth, toliq = m.clientHeight, sh = toliq - (butun || q.erkin ? $('#rasm-izoh').offsetHeight * .75 : 0), bal = q.boyi + 2 * q.z, s = Math.min(sw / k[2], sh / k[3]);
     if (!butun && !q.erkin) { s = Math.max(s, sw / q.eni, sh / bal); }
@@ -88,11 +118,20 @@
     q.el.style.transform = 'translate(' + h.x + 'px,' + h.y + 'px) scale(' + h.s + ')';
     if (yangi) { void q.el.offsetWidth; setTimeout(function () { q.el.style.transition = ''; }, 750); }
     [].forEach.call($('#belgilar').children, function (b) {
-      b.style.transform = 'translate(' + (h.x + b._x * h.s) + 'px,' + (h.y + b._y * h.s) + 'px)';
+      var x = h.x + b._x * h.s, sp = b.classList.contains('joy') && b.querySelector('span');
+      b.style.transform = 'translate(' + x + 'px,' + (h.y + b._y * h.s) + 'px)';
+      if (sp) {   // yozuv chetda kesilmasin: avval nuqtaning boshqa tomoniga o'tadi, sig'masa ichkariga suriladi
+        var sw = $('#manzara').clientWidth - 6, w = sp.offsetWidth, ost = b._ost, chap = b._chap, l;
+        if (!ost) { if (!chap && x + 14 + w > sw) { chap = true; } else if (chap && x - 14 - w < 6) { chap = false; } b.classList.toggle('chap', chap); }
+        l = ost ? x - w / 2 : chap ? x - 14 - w : x + 14;
+        sp.style.visibility = x < 0 || x > sw ? 'hidden' : '';
+        sp.style.marginLeft = sp.style.marginRight = ''; var dx = l < 6 ? 6 - l : l + w > sw ? sw - l - w : 0;
+        if (dx && x > -10 && x < sw + 10) { sp.style[chap && !ost ? 'marginRight' : 'marginLeft'] = (chap && !ost ? -dx : dx) + 'px'; }
+      }
     });
   }
   function belgi(tag, cls, x, y, ich) {
-    var b = document.createElement(tag); b.className = cls; b._x = x; b._y = y; b.innerHTML = ich; $('#belgilar').appendChild(b); return b;
+    var b = document.createElement(tag); b.className = cls; b._x = x; b._y = y; b._ost = / ost\b/.test(cls); b._chap = / chap\b/.test(cls); b.innerHTML = ich; $('#belgilar').appendChild(b); return b;
   }
   /* otliq: sxema ustida yo'l bo'ylab yuradi */
   var NS = 'http://www.w3.org/2000/svg', otliq, OL = 1;   // OL: otliq va yo'l kattaligi, yaqin xaritada kichikroq
@@ -134,10 +173,12 @@
         var p = X.joy[n], el = belgi('div', 'joy' + (n === 'andijon' ? ' asosiy' : '') + ((k.chap || []).indexOf(n) >= 0 ? ' chap' : (k.ost || []).indexOf(n) >= 0 ? ' ost' : '') + (k.zarba === n ? ' zarba' : ''), p[0], p[1], '<i></i><span>' + qoch(tipo(JOY[n][til === 'uz' ? 0 : 1])) + '</span>');
         el.setAttribute('aria-hidden', 'true');
       });
+    }
+    if (k.tasvir === 'xarita' || k.tasvir === 'sxema') {
       [].forEach.call(document.querySelectorAll('.yol'), function (p) { p.classList.remove('bor'); void p.getBoundingClientRect(); p.classList.toggle('bor', (k.yol || []).indexOf(p.getAttribute('data-yol')) >= 0); });
     }
     if (k.tasvir === 'sxema') {
-      SX.forEach(function (s) { belgi('div', 'joy ' + s[4], s[2], s[3], '<span>' + qoch(tipo(s[til === 'uz' ? 0 : 1])) + '</span>').setAttribute('aria-hidden', 'true'); });
+      (D.tasvirlar.sxema.shahar ? (k.nishon || []).map(function (n) { return SAM[n].slice(0, 4).concat((SAM[n][4] || '') + (k.zarba === n ? ' zarba' : '')); }) : SX).forEach(function (s) { belgi('div', 'joy ' + s[4], s[2], s[3], '<span>' + qoch(tipo(s[til === 'uz' ? 0 : 1])) + '</span>').setAttribute('aria-hidden', 'true'); });
     }
     if (otliq) { otliq.style.display = k.otliq ? '' : 'none'; }
     if (k.otliq) {
@@ -152,7 +193,7 @@
         el.onclick = function () { nuqtaOch(k, i); };
       });
     }
-    $('#rasm-izoh').innerHTML = k.tasvir === 'sxema' ? u('shartli') : T((D.tasvirlar[k.tasvir] || {}).izoh || IZOH);
+    $('#rasm-izoh').innerHTML = k.tasvir === 'sxema' && !D.tasvirlar.sxema.izoh ? u('shartli') : T((D.tasvirlar[k.tasvir] || {}).izoh || IZOH) + ((D.tasvirlar[k.tasvir] || {}).havolalar || []).map(function (h) { return ' <a href="' + h[1] + '" target="_blank" rel="noopener">' + qoch(h[0]) + '</a>'; }).join('');
     kameraQoy(k.tasvir, k.kamera, k.butun);
   }
   function nuqtaOch(k, i) {
@@ -348,7 +389,7 @@
         for (var n in D.tasvirlar) {
           var t = D.tasvirlar[n];
           if (t.tur === 'xarita') { qatlam(n, X.eni, X.boyi, xarita(X), X.zaxira); }
-          else if (t.tur === 'sxema') { qatlam(n, 1000, 800, sxema()).erkin = true; }
+          else if (t.tur === 'sxema') { qatlam(n, 1000, 800, t.shahar === 'samarqand' ? samarqand(t) : sxema()).erkin = true; }
           else { qatlam(n, t.eni, t.boyi, rasm(t.fayl)); }
         }
         var ok = D.kadrlar.filter(function (k) { return k.otliq; })[0]; if (ok) { otliqYasa(ok.tasvir); }

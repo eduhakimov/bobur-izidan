@@ -33,10 +33,10 @@ Varaqlar [MANBALAR.md](MANBALAR.md) da.
 | 2 | Andijon qo'ldan ketdi | Samarqandda qolish, hammani olib qaytish yoki askarni bo'lish | 1498 | **Tayyor** |
 | 3 | Andijonni qaytarish | Marg'ilonga borish, orqaga qaytish yoki avval elchi yuborish | 1499 | **Tayyor** |
 | **Samarqand** | | | | |
-| 4 | Yetti oylik qamal | Qishda turish yoki chekinish | 1497 | Reja |
-| 5 | Yuz kunlik podshoh | Och shaharda askarni qanday ushlash | 1497–98 | Reja |
-| 6 | Tungi narvonlar | Oz kishi bilan hujum yoki kutish | 1500 | Reja |
-| 7 | Tomdagi podshoh | Shaharni topshirish yoki turish | 1501 | Reja |
+| 4 | Yetti oylik qamal | Devor tagida qolish, yaqin qal'ada qishlash yoki uyga qaytish | 1497 | **Tayyor** |
+| 5 | Och shahar podshohi | Talashga ruxsat, orqasidan odam yuborish yoki sabr so'rash | 1497–98 | **Tayyor** |
+| 6 | Tungi narvonlar | Tunda hujum, bahorgacha kutish yoki xondan yordam | 1500 | **Tayyor** |
+| 7 | Tomdagi podshoh | Sulh qilib chiqish, oxirigacha turish yoki yorib chiqish | 1501 | **Tayyor** |
 
 Voqealar aralash yillarda, shuning uchun bosh sahifada yil bo'yicha yo'l chizig'i bor: 1, 4, 5, 2, 3, 6, 7.
 
@@ -71,7 +71,7 @@ malumot/<sahna>.json                 bitta sahna = bitta fayl
 rasm/, shrift/
 ```
 
-Yangi sahna qo'shish: JSON fayl va rasm, keyin `sahnalar.json` da `"tayyor": true`. Havolasi: `?sahna=<id>`. Shahar ichidagi sxema hozircha faqat Andijonniki, Samarqandniki 4-bosqichda chiziladi.
+Yangi sahna qo'shish: JSON fayl va rasm, keyin `sahnalar.json` da `"tayyor": true`. Havolasi: `?sahna=<id>`. Shahar ichidagi sxema ikkita: Andijonniki va Samarqandniki (`"shahar": "samarqand"`, yozuvlar kadrdagi `nishon` bilan tanlanadi).
 
 | Maydon | Ma'nosi |
 |---|---|
@@ -95,8 +95,8 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 
 1. **Namuna** (tayyor): 1-sahna, sxema, manbalar.
 2. **Andijon bobi** (tayyor): 2 va 3-sahna, bosh sahifa.
-3. **Sinfda sinash:** bitta guruh, 1-sahna. Qayerda to'xtab qolishadi, nimani tushunmaydi.
-4. **Samarqand bobi:** 4–7-sahnalar.
+3. **Samarqand bobi** (tayyor): 4–7-sahnalar.
+4. **Sinfda sinash:** bitta guruh, 1-sahna. Qayerda to'xtab qolishadi, nimani tushunmaydi.
 5. **O'qituvchi varag'i:** har sahnaga bir betlik dars rejasi va javoblar.
 
 ## 7. Xavflar
@@ -108,7 +108,7 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 | O'yin tarixni buzib ko'rsatishi | 4-bo'limdagi qoidalar |
 | Bobur o'zini oqlab yozgani | "Tarixchi shubhasi" bo'limi |
 | Sekin internet | Birinchi ochilish 410–480 KB, chegara 600 KB. 50 KB/s tezlikda matn 3–5, rasm 10–12 soniyada chiqdi |
-| Matn ko'payib ketishi | Bitta kadrda o'zbekcha 4 gapdan oshmaydi |
+| Matn ko'payib ketishi | Bitta kadrda o'zbekcha 4–6 qisqa gap |
 
 ## 8. Qachon sahna "tayyor" deyiladi
 
@@ -121,4 +121,4 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 - [ ] Haqiqiy telefonda ochilgan, ovoz eshitilgan
 - [ ] Tarixchi va ingliz tili o'qituvchisi ko'rgan
 
-**1, 2 va 3-sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.
+**Yettala sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.

@@ -1,0 +1,682 @@
+{
+ "id": "samarqand-tom",
+ "bob": "samarqand",
+ "joylar": [],
+ "nom": {
+  "uz": "Tomdagi podshoh",
+  "en": "The king on the roof"
+ },
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {
+   "nom": "A. S. Beveridge. The Bābur-nāma in English, 1922",
+   "havola": "https://www.gutenberg.org/ebooks/44608",
+   "litsenziya": "Jamoat mulki (AQSH)"
+  }
+ },
+ "tasvirlar": {
+  "xarita": {
+   "tur": "xarita",
+   "fayl": "xarita-samarqand",
+   "olcham": 0.75,
+   "yollar": [
+    {
+     "id": "yol",
+     "rang": "#e9b44c",
+     "qalin": 8,
+     "d": "M190 775C215 735 270 700 330 680"
+    }
+   ],
+   "izlar": {},
+   "chiziq": {}
+  },
+  "sxema": {
+   "tur": "sxema",
+   "shahar": "samarqand",
+   "izoh": {
+    "uz": "Shartli sxema: Feruza darvozasi, Xon Yurti va daryo tomoni kitobdan, qolgan joylar taxminiy.",
+    "en": "Simplified plan. The Turquoise Gate, Khan Yurti and the river side follow the book; other places are approximate."
+   },
+   "yollar": [
+    {
+     "id": "daryo",
+     "rang": "#e9b44c",
+     "d": "M-60 200C20 160 60 130 80 98C110 40 160 30 190 70C220 130 240 190 262 236"
+    },
+    {
+     "id": "narvon",
+     "rang": "#f0603a",
+     "d": "M250 760C260 700 285 650 306 604"
+    },
+    {
+     "id": "chalg",
+     "rang": "#f0603a",
+     "d": "M700 60C660 110 620 160 588 210"
+    }
+   ],
+   "izlar": {
+    "kel": "M150 40C190 120 230 190 264 243C310 300 370 320 430 352",
+    "topshir": "M430 352C370 320 310 300 264 243C225 190 150 150 40 170",
+    "tur": "M430 352C500 320 520 390 480 400C440 410 400 390 430 352",
+    "yor": "M430 352C520 370 600 398 648 398L1000 404"
+   },
+   "chiziq": {
+    "bor": "M430 352C370 320 310 300 264 243C225 190 150 150 40 170"
+   },
+   "chodir": true
+  },
+  "qamal": {
+   "tur": "rasm",
+   "fayl": "rasm/fathnoma-qamal.webp",
+   "eni": 1300,
+   "boyi": 889,
+   "izoh": {
+    "uz": "Shayboniyxon Samarqandni qamal qilmoqda. “Fathnoma” qo'lyozmasi, sanasi yozilmagan. Beruniy nomidagi institut, Toshkent.",
+    "en": "Shaybani Khan lays siege to Samarkand. Fathnama manuscript, undated. Biruni Institute, Tashkent."
+   }
+  },
+  "yiqilish": {
+   "tur": "rasm",
+   "fayl": "rasm/yiqilish-1598.webp",
+   "eni": 1000,
+   "boyi": 1683,
+   "izoh": {
+    "uz": "Bobur poygada otdan yiqildi. “Boburnoma” qo'lyozmasi, 1598. Milliy muzey, Dehli.",
+    "en": "Babur has fallen from his horse in a race. Baburnama manuscript, 1598. National Museum, New Delhi."
+   }
+  }
+ },
+ "lugat": {
+  "defeat": {
+   "uz": "mag'lubiyat",
+   "izoh": "when you lose a fight"
+  },
+  "flood": {
+   "uz": "toshqin",
+   "izoh": "when a river has too much water"
+  },
+  "roof": {
+   "uz": "tom",
+   "izoh": "the top of a building"
+  },
+  "tent": {
+   "uz": "chodir",
+   "izoh": "a house made of cloth"
+  },
+  "ambush": {
+   "uz": "pistirma",
+   "izoh": "a hidden attack"
+  },
+  "ladder": {
+   "uz": "narvon",
+   "izoh": "a thing that you climb to go up a wall"
+  },
+  "starve": {
+   "uz": "och qolmoq",
+   "izoh": "to be very ill because you have no food"
+  },
+  "leaf": {
+   "uz": "barg",
+   "izoh": "a flat green part of a tree"
+  },
+  "surrender": {
+   "uz": "taslim bo'lmoq",
+   "izoh": "to stop fighting and say that you lost"
+  },
+  "peace": {
+   "uz": "sulh",
+   "izoh": "when a war stops"
+  },
+  "saddle": {
+   "uz": "egar",
+   "izoh": "a seat on a horse"
+  },
+  "relief": {
+   "uz": "yengillik",
+   "izoh": "the good feeling when a bad thing ends"
+  }
+ },
+ "kadrlar": [
+  {
+   "id": "boshi",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    -60,
+    0,
+    520,
+    430
+   ],
+   "sarlavha": {
+    "uz": "Siz 18 yoshdasiz. Katta jangni yutqazdingiz",
+    "en": "You are 18. You lost a big battle"
+   },
+   "matn": {
+    "uz": "1501-yil bahori. Sari Pulda Shayboniyxon qo'shinni ikki tomondan o'rab oldi. Yoningizda 10–15 kishi qoldi. Sovut kiygan holda, ot bilan toshqin daryoga tushib, suzib o'tdingiz.",
+    "a2": "It is spring 1501. Shaybani Khan attacks you from the front and from behind. After the [[defeat]] you have only 10 or 15 men. The river is in [[flood]]. You swim across it on your horse, in heavy metal clothes.",
+    "b1": "It is spring 1501. At Sar-i Pul, Shaybani Khan strikes from the front and the rear at once. After the [[defeat]] only ten or fifteen men are with you. In full armour, you swim your horses across a river in [[flood]]."
+   },
+   "manba": "f. 90–90b",
+   "nishon": [
+    "daryo",
+    "shayxzoda"
+   ],
+   "yol": [
+    "daryo"
+   ],
+   "tugma": {
+    "uz": "Voqeani boshlash",
+    "en": "Start the story"
+   }
+  },
+  {
+   "id": "tom",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    300,
+    270,
+    280,
+    220
+   ],
+   "sarlavha": {
+    "uz": "Madrasa tomidagi chodir",
+    "en": "A tent on the roof"
+   },
+   "matn": {
+    "uz": "Ertasi kuni kengash bo'ldi: qal'ani mahkamlab, o'lguncha turamiz. Shaharning qoq o'rtasida, Ulug'bek madrasasining tomiga chodir tikdingiz. U yerdan har tomonga tez yetib borasiz.",
+    "a2": "The next day you and your lords decide to stay and fight. You put your [[tent|tents]] on the [[roof]] of Ulugh Beg's college, in the middle of the city. From here you can go quickly to every gate.",
+    "b1": "Next day the council resolves to hold the fort, for life or death. You pitch your [[tent|tents]] on the [[roof]] of Ulugh Beg's college, in the very middle of the town, so that you can hurry to any gate."
+   },
+   "iqtibos": {
+    "asl": "to look for life or death within it",
+    "uz": "O'lsak ham, qolsak ham shu yerda (mazmuni)"
+   },
+   "manba": "f. 91–91b",
+   "nishon": [
+    "madrasa"
+   ],
+   "zarba": "madrasa"
+  },
+  {
+   "id": "narvon",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    180,
+    120,
+    600,
+    660
+   ],
+   "sarlavha": {
+    "uz": "Endi narvon dushmanda",
+    "en": "Now the enemy has ladders"
+   },
+   "matn": {
+    "uz": "Shayboniyxon bir tomondan qattiq hujum qildi, hamma o'sha yoqqa yugurdi. Boshqa tomonda esa 700–800 kishi pistirmada edi. Ular 24–25 ta keng narvon qo'ydi. Devordagi to'rt yigit ularni urib tushirdi.",
+    "a2": "Shaybani Khan attacks one side, and everybody runs there. But on the other side 700 or 800 men wait in [[ambush]]. They bring 24 or 25 [[ladder|ladders]]. Four brave men run to the wall and push them down.",
+    "b1": "Shaybani Khan attacks near the Iron Gate, and everyone rushes there. On the far side of town, seven or eight hundred men are waiting in [[ambush]] with 24 or 25 [[ladder|ladders]]. Four men reach the wall in time and drive them back down."
+   },
+   "manba": "f. 92b–93",
+   "nishon": [
+    "ohanin",
+    "igna",
+    "gozur"
+   ],
+   "yol": [
+    "narvon",
+    "chalg"
+   ]
+  },
+  {
+   "id": "ikki",
+   "tur": "matn",
+   "tasvir": "qamal",
+   "kamera": [
+    690,
+    40,
+    560,
+    640
+   ],
+   "sarlavha": {
+    "uz": "Dushman kitobidagi rasm",
+    "en": "A picture from the enemy's book"
+   },
+   "matn": {
+    "uz": "Bu qamalni Shayboniyxon tomoni ham yozgan. “Fathnoma”ning bu sahifasida markazda oq otli suvoriy turibdi, ehtimol, xonning o'zi. Shahar qo'shni sahifada chizilgan. Kitobni kim yozsa, qahramon ham o'sha tomondan bo'ladi.",
+    "a2": "Shaybani Khan's side also has a book about its wars, the Fathnama. The man on the white horse is in the centre. He is probably the Khan. In Babur's book the hero is Babur. Who writes the story? Always ask!",
+    "b1": "Shaybani Khan's side told its own story in the Fathnama, the Book of Victory. The rider on the white horse, probably the Khan himself, fills the centre of this page; the city is painted on the facing page. Whoever writes the book chooses the hero, so it is always worth asking who wrote it."
+   },
+   "tarixchi": {
+    "uz": "Shayboniyxon Samarqandni ikki marta, 1500 va 1501-yillarda olgan. Rasm qaysi qamal haqida ekanini aniqlay olmadik.",
+    "a2": "Shaybani Khan took Samarkand twice, in 1500 and in 1501. We do not know which siege this picture shows.",
+    "b1": "Shaybani Khan took Samarkand twice, in 1500 and 1501. We could not establish which of the two sieges is shown."
+   }
+  },
+  {
+   "id": "ochlik",
+   "tur": "matn",
+   "tasvir": "sxema",
+   "kamera": [
+    180,
+    170,
+    500,
+    470
+   ],
+   "sarlavha": {
+    "uz": "Otlar daraxt bargini yeydi",
+    "en": "The horses eat leaves"
+   },
+   "matn": {
+    "uz": "Bug'doy pishdi, lekin shaharga hech kim olib kira olmadi. Kambag'allar it va eshak go'shtini yeyishga majbur bo'ldi. Otlarga tut va qayrag'och bargi berildi. Hamma tomonga elchi yubordingiz, hech kim kelmadi.",
+    "a2": "Nobody can bring food into the city. People [[starve]]. Poor people eat dogs and donkeys. The horses eat [[leaf|leaves]]. You ask everybody for help, but nobody comes.",
+    "b1": "The new corn is ripe, but none reaches the city. People [[starve]]; the poor eat dogs and donkeys, and the horses are fed mulberry and elm [[leaf|leaves]]. You send messengers in every direction, and nobody comes."
+   },
+   "iqtibos": {
+    "asl": "No-one had helped or reinforced me when I was in strength and power",
+    "uz": "Kuchli paytimda ham hech kim yordam bermagan edi (mazmuni)"
+   },
+   "manba": "f. 93b–94",
+   "nishon": [
+    "madrasa"
+   ]
+  },
+  {
+   "id": "tanlov",
+   "tur": "tanlov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Shaharni topshirasizmi?",
+    "en": "Do you give up the city?"
+   },
+   "matn": {
+    "uz": "Odamlar birin-ketin devordan tushib qochyapti. Eng yaqin beklar ham ketdi. Ovqat tugayapti. Shayboniyxon esa sulh haqida gap ochdi.",
+    "a2": "One by one, people climb down the wall and run away. Some of your best men are gone. The food is almost finished. Then Shaybani Khan talks about [[peace]].",
+    "b1": "By ones and twos people let themselves down from the walls and flee, even trusted lords. The food is nearly gone. Then Shaybani Khan begins to talk of [[peace]]."
+   },
+   "manba": "f. 94b–95",
+   "nishon": [
+    "madrasa",
+    "shayxzoda",
+    "feruza"
+   ],
+   "otliq": true,
+   "boshlanish": [
+    [
+     "kel",
+     0,
+     1500
+    ]
+   ],
+   "variantlar": [
+    {
+     "id": "topshir",
+     "nom": {
+      "uz": "Sulh qilib, shahardan chiqaman",
+      "en": "Make peace and leave"
+     },
+     "natija": {
+      "uz": "Odamlar ochlikdan qutuladi, siz ham tirik qolasiz. Lekin taxt ketadi, dushman so'zida turishiga kafolat yo'q.",
+      "a2": "The people can eat again, and you live. But you lose the city. And can you believe your enemy?",
+      "b1": "The hunger ends and you stay alive. But you lose the throne, and nothing guarantees that your enemy will keep his word."
+     }
+    },
+    {
+     "id": "tur",
+     "nom": {
+      "uz": "Oxirigacha turaman",
+      "en": "Stay until the end"
+     },
+     "natija": {
+      "uz": "Balki kimdir yordamga kelar. Lekin har kuni odamlar ochlikdan qiynalyapti, askarlar esa kamayib boryapti.",
+      "a2": "Maybe somebody will come to help. But every day people [[starve]], and every night you have fewer men.",
+      "b1": "Help may still come. But people [[starve]] every day that you wait, and every night there are fewer men on the walls."
+     }
+    },
+    {
+     "id": "yor",
+     "nom": {
+      "uz": "Tunda jang qilib yorib chiqaman",
+      "en": "Fight my way out at night"
+     },
+     "natija": {
+      "uz": "Taslim bo'lmaysiz. Lekin otlar holsiz, askar oz. Yoningizda onangiz va boshqa ayollar ham bor.",
+      "a2": "You do not [[surrender]]. But your horses are weak, and you have few men. Your mother is with you too.",
+      "b1": "You would not have to [[surrender]]. But the horses are weak, the men are few, and your mother and other women are with you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "tarix",
+   "tur": "tarix",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Bobur nima qilgan",
+    "en": "What Babur did"
+   },
+   "matn": {
+    "uz": "U sulhga ko'ndi. Yarim tunda onasi bilan Shayxzoda darvozasidan chiqib ketdi. Opasi Xonzoda begim esa Shayboniyxon qo'lida qoldi. Zim-ziyo kechada ariqlar orasida adashib yurishdi.",
+    "a2": "He agreed to the [[peace]]. At midnight he left with his mother by the Shaykhzada's Gate. But his older sister, Khanzada, stayed with Shaybani Khan. The night was very dark, and they lost their way.",
+    "b1": "He accepted a kind of [[peace]] and left at about midnight through the Shaykhzada's Gate with his mother. His elder sister, Khanzada, was left in Shaybani Khan's hands. In the darkness they lost their way among the canals."
+   },
+   "iqtibos": {
+    "asl": "It had to be!",
+    "uz": "Bo'lmasa bo'lmasdi! (mazmuni)"
+   },
+   "manba": "f. 95",
+   "nishon": [
+    "madrasa",
+    "shayxzoda"
+   ],
+   "otliq": true,
+   "yurish": [
+    [
+     "kel",
+     0,
+     0
+    ],
+    [
+     "bor",
+     0,
+     2800
+    ]
+   ],
+   "qizil": [
+    "bor"
+   ],
+   "tarixchi": {
+    "uz": "Bobur “opam uning qo'liga tushdi” deb qisqa yozadi. Tarjimonning izohicha, boshqa manbalarda bu asirlik emas, nikoh: u shahardan chiqishdan oldin, Xonzoda va onasining roziligi bilan bo'lgan. Bobur nega batafsil yozmagan?",
+    "a2": "Babur writes only that his sister “fell into” the Khan's hands. The translator says that other books tell more: Khanzada married the Khan before Babur left, and she and her mother agreed. Why did Babur not write this?",
+    "b1": "Babur says briefly that his sister “fell into” the Khan's hands. The translator calls this misleading: other sources say that she married him, with her own and her mother's consent, before Babur left. Why might he have left that out?"
+   }
+  },
+  {
+   "id": "rasm",
+   "tur": "nuqtalar",
+   "tasvir": "yiqilish",
+   "kamera": [
+    0,
+    60,
+    1000,
+    1560
+   ],
+   "sarlavha": {
+    "uz": "Poyga va yiqilish",
+    "en": "The race and the fall"
+   },
+   "matn": {
+    "uz": "Ertasi kuni yo'lda siz ikki bek bilan poyga o'ynadingiz. Shu rasmda nima bo'lganini toping: uchta belgini oching.",
+    "a2": "The next day, on the road, you race with two of your lords. What happens? Tap the three marks.",
+    "b1": "Next day, on the road, you race two of your lords. Tap the three marks to find out what happened."
+   },
+   "manba": "f. 95b",
+   "butun": true,
+   "nuqtalar": [
+    {
+     "joy": [
+      850,
+      690
+     ],
+     "kamera": [
+      480,
+      480,
+      500,
+      420
+     ],
+     "nom": {
+      "uz": "Egar",
+      "en": "The saddle"
+     },
+     "matn": {
+      "uz": "Boburning oti oldinda edi. U orqaga qaraganida egar ag'darilib ketdi. Rassom qiyshaygan egarni ham chizgan.",
+      "a2": "Babur's horse was first. He turned to look behind, and the [[saddle]] moved. The artist shows the [[saddle]] on its side.",
+      "b1": "Babur's horse was in the lead. As he twisted round to look back, the [[saddle]] turned over. The artist has painted it hanging sideways."
+     }
+    },
+    {
+     "joy": [
+      280,
+      590
+     ],
+     "kamera": [
+      20,
+      400,
+      540,
+      480
+     ],
+     "nom": {
+      "uz": "Bobur",
+      "en": "Babur"
+     },
+     "matn": {
+      "uz": "U boshi bilan yerga yiqildi. Darrov turib, otga mindi, lekin kechgacha hammasi tushdagidek tuyulgan.",
+      "a2": "He fell on his head. He got up and rode again, but until the evening everything was like a dream.",
+      "b1": "He fell on his head. He remounted at once, but until evening the world seemed to him like something seen in a dream."
+     }
+    },
+    {
+     "joy": [
+      680,
+      880
+     ],
+     "kamera": [
+      260,
+      780,
+      580,
+      420
+     ],
+     "nom": {
+      "uz": "Raqib",
+      "en": "The rival"
+     },
+     "matn": {
+      "uz": "Poygada ikki kishi bor edi: Qosimbek va Qambar Ali. Qaysi otliq kim ekani rasmda yozilmagan.",
+      "a2": "Two men were in the race with him: Qasim Beg and Qambar Ali. The picture does not say who is who.",
+      "b1": "Two men raced against him, Qasim Beg and Qambar Ali. The picture does not say which rider is which."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sinov",
+   "tur": "sinov",
+   "tasvir": "sxema",
+   "kamera": [
+    20,
+    20,
+    970,
+    740
+   ],
+   "sarlavha": {
+    "uz": "Nima esda qoldi?",
+    "en": "What do you remember?"
+   },
+   "savollar": [
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "Nega Bobur madrasa tomiga joylashdi?",
+      "en": "Why did Babur live on the roof of the college?"
+     },
+     "javob": 1,
+     "variant": [
+      {
+       "uz": "Yulduzlarni kuzatish uchun",
+       "en": "He wanted to see the stars"
+      },
+      {
+       "uz": "Shahar o'rtasidan har tomonga tez yetish uchun",
+       "en": "It was in the middle, near every gate"
+      },
+      {
+       "uz": "Boshqa joy yo'q edi",
+       "en": "There was no other place"
+      }
+     ],
+     "izoh": {
+      "uz": "U yordamchi kuch bilan kerakli joyga yetib borar edi.",
+      "en": "He could bring help quickly to every side."
+     }
+    },
+    {
+     "tur": "tartib",
+     "savol": {
+      "uz": "Voqealarni tartib bilan bosing",
+      "en": "Tap the events in the right order"
+     },
+     "variant": [
+      {
+       "uz": "Daryodan ot bilan suzib o'tdi",
+       "en": "He swam across the river"
+      },
+      {
+       "uz": "Tomga chodir tikildi",
+       "en": "The tents went up on the roof"
+      },
+      {
+       "uz": "Dushman narvon qo'ydi",
+       "en": "The enemy brought ladders"
+      },
+      {
+       "uz": "Yarim tunda shahardan chiqdi",
+       "en": "He left the city at midnight"
+      },
+      {
+       "uz": "Poygada otdan yiqildi",
+       "en": "He fell from his horse"
+      }
+     ],
+     "aralash": [
+      4,
+      1,
+      3,
+      0,
+      2
+     ],
+     "izoh": {
+      "uz": "Bahordagi mag'lubiyatdan yozdagi chiqishgacha shunday bo'lgan.",
+      "en": "This is the story from the battle to the road."
+     }
+    },
+    {
+     "tur": "saralash",
+     "savol": {
+      "uz": "Bu tarixiy manbada bormi yoki o'yindami?",
+      "en": "Is it in the source, or only in the game?"
+     },
+     "yorliq": [
+      {
+       "uz": "Manbada bor",
+       "en": "In the source"
+      },
+      {
+       "uz": "Faqat o'yinda",
+       "en": "Only in the game"
+      }
+     ],
+     "variant": [
+      {
+       "uz": "Otlarga daraxt bargi berildi",
+       "en": "The horses ate leaves",
+       "j": 0
+      },
+      {
+       "uz": "Bobur jang qilib yorib chiqdi",
+       "en": "Babur fought his way out",
+       "j": 1
+      },
+      {
+       "uz": "Opasi Samarqandda qoldi",
+       "en": "His sister stayed in Samarkand",
+       "j": 0
+      }
+     ],
+     "izoh": {
+      "uz": "Yorib chiqish bizning taxminimiz edi, u sulh bilan chiqqan.",
+      "en": "Fighting his way out was only our idea. He left after a peace."
+     }
+    },
+    {
+     "tur": "bitta",
+     "savol": {
+      "uz": "“Surrender” so'zining ma'nosi qaysi?",
+      "en": "What does “surrender” mean?"
+     },
+     "javob": 1,
+     "variant": [
+      {
+       "uz": "yordam so'ramoq",
+       "en": "to ask for help"
+      },
+      {
+       "uz": "taslim bo'lmoq",
+       "en": "to stop fighting and say that you lost"
+      },
+      {
+       "uz": "suzib o'tmoq",
+       "en": "to swim across a river"
+      }
+     ],
+     "izoh": {
+      "uz": "Surrender: taslim bo'lmoq.",
+      "en": "The city surrendered because there was no food."
+     }
+    }
+   ],
+   "nishon": [
+    "madrasa",
+    "shayxzoda"
+   ]
+  },
+  {
+   "id": "yakun",
+   "tur": "yakun",
+   "tasvir": "xarita",
+   "kamera": [
+    80,
+    560,
+    520,
+    340
+   ],
+   "sarlavha": {
+    "uz": "Qovun, uzum va issiq non",
+    "en": "Melons, grapes and fresh bread"
+   },
+   "matn": {
+    "uz": "Jizzaxga yetdingiz. U yerda yog'li go'sht, oq non, shirin qovun va uzum bor edi. Taxt ham, shahar ham yo'q, lekin tiriksiz. Hikoya shu yerda to'xtaydi: keyin Kobul, undan keyin Hindiston bo'ladi.",
+    "a2": "You come to Jizzakh. There is good meat, white bread, sweet melons and grapes. What a [[relief]]! You have no city and no throne, but you are alive. Our story stops here. Later there will be Kabul, and then India.",
+    "b1": "You reach Jizzakh, where there is rich meat, fine bread, sweet melons and grapes. What a [[relief]]! You have neither city nor throne, but you are alive. Our story stops here; Kabul and then India lie ahead."
+   },
+   "iqtibos": {
+    "asl": "Joy is best and more delightful when it follows sorrow, ease after toil.",
+    "uz": "G'amdan keyingi shodlik, mehnatdan keyingi rohat shirinroq (mazmuni)"
+   },
+   "manba": "f. 95b–96b",
+   "nishon": [
+    "samarqand",
+    "jizzax"
+   ],
+   "zarba": "jizzax",
+   "yol": [
+    "yol"
+   ],
+   "bahs": {
+    "uz": "Bahs uchun: Bobur o'z mag'lubiyatlarini ham yozgan. Bu uni zaifroq ko'rsatadimi yoki ishonchliroqmi? Siz o'z kundaligingizda xatoingizni yozarmidingiz?",
+    "en": "Discuss: Babur wrote about his defeats too. Does this make him look weaker, or can we trust him more? Would you write about your mistakes?"
+   }
+  }
+ ]
+}
