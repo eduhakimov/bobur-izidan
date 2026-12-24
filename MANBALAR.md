@@ -28,7 +28,12 @@
 | 1494, yoz | Sulton Ahmad Mirzo Quvada: ko'prik, otlar o'lati, sulh | f. 16b–17 |
 | 1494, yoz | Mahmudxon Axsini qamal qildi va qaytdi | f. 17–17b |
 | 1494, yoz | Abobakr Dug'lat O'zgand tomonda to'xtatildi | f. 17b |
-| 1498, fevral–mart | Andijon qo'ldan ketdi. Xo'ja Qozi ark darvozasida osildi | f. 52b–54 |
+| 1497–98, qish | Samarqandda askar tarqaldi, mingtacha odam qoldi | f. 51–52 |
+| 1498 boshi | Uzun Hasan va Tanbal Jahongir Mirzo nomidan Andijonni qamal qildi | f. 52–52b |
+| 1498 boshi | Xatlar, Boburning kasalligi, elchi uni ko'rib qoldi | f. 52b–53 |
+| 1498, fevral–mart (rajab), shanba | Bobur Samarqanddan chiqdi. Shu kuni Ali Do'st Andijonni topshirdi | f. 53–53b |
+| Keyingi shanba | Xo'jandda xabarni eshitdi. Xo'ja Qozi ark darvozasida osildi | f. 53b–54 |
+| 1498, bahor | 700–800 kishi ketdi, 200–300 kishi qoldi | f. 55 |
 | 1499, iyun (zulqa'da 904) | Andijon qaytarib olindi | f. 63–63b |
 
 ### Samarqand bobi
@@ -61,20 +66,22 @@
 |---|---|---|---|
 | `rasm/darvoza-1598.webp`, `rasm/bobur-belgi.webp` | Bobur Mirzo darvozasi oldida, 1598, Milliy muzey, Dehli | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babur_with_his_retainers_getting_near_the_Mirza%E2%80%99s_Gate_of_the_Andijan_Fort_(1493-94)._Baburnama_of_1598.jpg) | Public domain (PD-Art) |
 | `rasm/quva-1598.webp` | Quva ko'prigi, 1598, Milliy muzey, Dehli | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sultan_Ahmad_Mirza%E2%80%99s_men,_horses,_and_camels_crossing_the_bridge_over_the_Qaba_stream,_in_1493-94._Baburnama_of_1598,_Folio_16a.jpg) | Public domain (PD-Art) |
+| `rasm/xabar-1590.webp` | Andijon qo'ldan ketgani xabari, taxminan 1590. Saqlanish joyi Commons matnida yozilmagan (turkumi: British Library), tekshirilmagan | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:News_of_the_loss_of_Andijan_(p._81b)._Miniature_from_the_manuscript_Baburnama_of_1590.jpg) | Public domain (PD-Art) |
 
-**Diqqat.** Asar jamoat mulki, lekin nusxa 2016-yilgi kitobdan (S. P. Verma, Routledge) skaner qilingan. Commons ba'zi davlatlarda qayta ishlatish cheklangan bo'lishi mumkin deb ogohlantiradi. O'zbekiston bo'yicha: aniqlanmagan.
+**Diqqat.** Asar jamoat mulki, lekin birinchi ikki rasm nusxasi 2016-yilgi kitobdan (S. P. Verma, Routledge) skaner qilingan. Commons ba'zi davlatlarda qayta ishlatish cheklangan bo'lishi mumkin deb ogohlantiradi. O'zbekiston bo'yicha: aniqlanmagan.
 
-**Qaror (2026-yil 24-dekabr, Bahtiyorjon Hakimov):** ikkala miniatyura saytda qoladi. Huquq egasidan e'tiroz kelsa, almashtiriladi.
+**Qaror (2026-yil 24-dekabr, Bahtiyorjon Hakimov):** Dehli muzeyining ikkala miniatyurasi saytda qoladi. Huquq egasidan e'tiroz kelsa, almashtiriladi. Uchinchi rasm (`xabar-1590`) shu qarordan keyin, xuddi shunday litsenziya belgisi bilan qo'shildi.
 
 ### Keyingi sahnalarga nomzodlar (Wikimedia Commons, litsenziyasi har biri uchun qayta tekshiriladi)
 
 - Bobur taxtda, 1494 (Britaniya kutubxonasi, Or. 3714)
-- Andijon qo'ldan ketgani haqidagi xabar; 1499-yilgi Andijon qamali
+- 1499-yilgi Andijon qamali
 - Samarqandga kirish, 1497; Samarqandga hujum, 1497; Ko'hak bo'yidagi uchrashuv
 - Walters muzeyi, W.596 qo'lyozmasi: Digital Walters sahifasida CC BY 3.0, muallif ko'rsatilsa ochiq ishlatiladi
 
 ### Olinmagan
 
+- "Babur took seriously ill", 1498 (Britaniya kutubxonasi, Or. 3714): nusxada kutubxona belgisi bor va hajmi kichik (457 px).
 - "Bobur banner" va "Z.M.Bobur" papkalaridagi 7 portretda "@fitratmediagroup" belgisi bor, litsenziyasi noma'lum. Yana ikki manzara rasmining egasi noma'lum.
 
 ## 4. Xarita va shrift

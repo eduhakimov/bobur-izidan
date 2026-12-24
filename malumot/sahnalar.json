@@ -1,0 +1,11 @@
+{
+ "sahnalar": [
+  {"id": "andijon-darvoza", "yil": "1494", "tayyor": true, "nom": {"uz": "Mirzo darvozasi oldida", "en": "At the Mirza's Gate"}},
+  {"id": "samarqand-qamal", "yil": "1497", "nom": {"uz": "Yetti oylik qamal", "en": "Seven months of siege"}},
+  {"id": "samarqand-ochlik", "yil": "1497", "nom": {"uz": "Och shahar podshohi", "en": "King of a hungry city"}},
+  {"id": "andijon-ketdi", "yil": "1498", "tayyor": true, "nom": {"uz": "Andijon qo'ldan ketdi", "en": "Andijan is lost"}},
+  {"id": "andijon-qaytdi", "yil": "1499", "nom": {"uz": "Andijonni qaytarish", "en": "Taking Andijan back"}},
+  {"id": "samarqand-narvon", "yil": "1500", "nom": {"uz": "Tungi narvonlar", "en": "Ladders at night"}},
+  {"id": "samarqand-tom", "yil": "1501", "nom": {"uz": "Tomdagi podshoh", "en": "The king on the roof"}}
+ ]
+}

@@ -5,7 +5,15 @@
  "nom": {"uz": "Mirzo darvozasi oldida", "en": "At the Mirza's Gate"},
  "asosiy_manba": "beveridge",
  "manbalar": {
-  "beveridge": {"nom": "The Bābur-nāma in English, tarj. A. S. Beveridge, 1922", "havola": "https://www.gutenberg.org/ebooks/44608", "litsenziya": "Jamoat mulki (AQSH)"}
+  "beveridge": {"nom": "A. S. Beveridge. The Bābur-nāma in English, 1922", "havola": "https://www.gutenberg.org/ebooks/44608", "litsenziya": "Jamoat mulki (AQSH)"}
+ },
+ "tasvirlar": {
+  "xarita": {"tur": "xarita", "fayl": "xarita"},
+  "darvoza": {"tur": "rasm", "fayl": "rasm/darvoza-1598.webp", "eni": 1000, "boyi": 1563,
+   "izoh": {"uz": "Bobur Andijon qal'asi darvozasi oldida. \"Boburnoma\" qo'lyozmasi, 1598. Milliy muzey, Dehli.", "en": "Babur near the gate of Andijan. Baburnama manuscript, 1598. National Museum, New Delhi."}},
+  "quva": {"tur": "rasm", "fayl": "rasm/quva-1598.webp", "eni": 900, "boyi": 1457,
+   "izoh": {"uz": "Samarqand qo'shini Quva ko'prigida. \"Boburnoma\" qo'lyozmasi, 1598. Milliy muzey, Dehli.", "en": "The Samarkand army at the Quva bridge. Baburnama manuscript, 1598. National Museum, New Delhi."}},
+  "sxema": {"tur": "sxema"}
  },
  "lugat": {
   "ruler": {"uz": "hukmdor", "izoh": "a person who controls a country"},
@@ -77,7 +85,7 @@
       "b1": "This is how the artist imagined the Mirza's [[gate]]. It is not a reliable view of Andijan, because he worked at the Mughal court in India."}}],
    "manba": "f. 15b-16"},
 
-  {"id": "tanlov", "tur": "tanlov", "tasvir": "sxema", "kamera": [110, 40, 900, 760], "otliq": "darvoza",
+  {"id": "tanlov", "tur": "tanlov", "tasvir": "sxema", "kamera": [110, 40, 900, 760], "otliq": true, "boshlanish": [["kel", 0, 1700]],
    "sarlavha": {"uz": "Onangizning tog'asi otingiz jilovidan ushladi", "en": "Your mother's uncle takes the reins"},
    "matn": {
     "uz": "Sherim Tag'oyi shivirlaydi: \"Beklar sizni Ahmad Mirzoga topshirishi mumkin. O'zgand tog'lariga ketaylik.\" Siz nima qilasiz?",
@@ -99,7 +107,7 @@
       "b1": "You may find out what the men inside are planning. However, you lose precious time, and outside the walls you have no [[army]] to defend you."}}],
    "manba": "f. 15b-16"},
 
-  {"id": "tarix", "tur": "tarix", "tasvir": "sxema", "kamera": [110, 40, 900, 760], "otliq": "tarix",
+  {"id": "tarix", "tur": "tarix", "tasvir": "sxema", "kamera": [110, 40, 900, 760], "otliq": true, "yurish": [["kel", 0, 0], ["bor", 0, 2200], ["bor", 1, 1800], ["qala", 0, 2600]], "qizil": ["bor", "qala"],
    "sarlavha": {"uz": "Bobur nima qilgan", "en": "What Babur did"},
    "matn": {
     "uz": "U avval Sherim bilan ketdi. Namozgohga yetay deganda qal'adan Xo'ja Muhammad tikuvchi yetib keldi. U otasining eski xizmatkori edi. U qo'rquvni tarqatdi va Boburni arkka olib kirdi.",

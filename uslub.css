@@ -22,6 +22,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .joy i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:var(--oltin);box-shadow:0 0 0 4px #0d0a1c99}
 .joy span{position:absolute;left:14px;top:-11px;white-space:nowrap}
 @media(max-width:899px){.joy.ikki span{width:min-content;white-space:normal;line-height:1.1;top:-16px}}
+.joy.ost span{left:0;top:13px;transform:translateX(-50%)}
 .joy.chap span{left:auto;right:14px}
 .joy.asosiy i{background:var(--chopon)}
 .joy.zarba i{animation:zarba 1.6s ease-out 1s 3}
@@ -30,7 +31,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .nuqta[aria-pressed=true]{background:var(--oltin);color:var(--devor)}
 .nuqta.korildi:not([aria-pressed=true]){border-color:var(--maysa);color:var(--maysa)}
 #rasm-izoh{position:absolute;left:0;right:0;bottom:0;margin:0;padding:26px 20px 10px 84px;font-size:15px;line-height:1.3;color:#e2d6ee;background:linear-gradient(transparent,#130f24e6);z-index:3}
-.yol{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-dasharray:var(--u);stroke-dashoffset:var(--u);opacity:0}
+.yol{fill:none;stroke-width:3.2;stroke-linecap:round;stroke-dasharray:1300;stroke-dashoffset:1300;opacity:0}
 .yol.bor{opacity:1;animation:chiz 2.2s .9s ease-in-out forwards}
 @keyframes chiz{to{stroke-dashoffset:0}}
 
@@ -78,9 +79,26 @@ h1{font:700 39px/1.12 "Alegreya",serif;margin:0 0 14px;text-wrap:balance}
 .lugatcha li{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid var(--devor2);padding:4px 0}
 .lugatcha b{color:var(--oltin);min-width:88px}
 #boshqaruv{display:flex;gap:10px;align-items:center}
-#boshqaruv button{min-height:54px;border-radius:27px;padding:0 24px;font-weight:700;font-size:20px;border:2px solid var(--chiziq);background:none}
+#boshqaruv button,#boshqaruv a{min-height:54px;border-radius:27px;padding:0 24px;font-weight:700;font-size:20px;border:2px solid var(--chiziq);background:none}
+#boshqaruv a{display:flex;align-items:center;justify-content:center;text-decoration:none}
 #boshqaruv .oldinga{flex:1;border:0;background:linear-gradient(100deg,var(--chopon),var(--oltin));color:#24100a}
 #boshqaruv .oldinga:disabled{background:var(--devor2);color:var(--xira);cursor:default}
+/* Bosh sahifa: yillar bo'yicha yo'l */
+.yollar{list-style:none;margin:20px 0 0;padding:0;position:relative}
+.yollar::before{content:"";position:absolute;left:70px;top:20px;bottom:20px;width:3px;border-radius:2px;background:linear-gradient(var(--chopon),var(--oltin),var(--devor2))}
+.yollar li{color:var(--xira);padding:3px 0}
+.yollar li,.yollar a{position:relative;display:flex;align-items:center;min-height:50px}
+.yollar li::after{content:"";position:absolute;left:65px;top:50%;width:13px;height:13px;margin-top:-6.5px;border-radius:50%;background:var(--devor);border:3px solid var(--chiziq);box-sizing:border-box}
+.yollar .tayyor::after{background:var(--oltin);border-color:var(--oltin);box-shadow:0 0 0 5px #e9b44c33;pointer-events:none}
+.yollar b{flex:none;width:96px;font:700 22px/1 "Alegreya",serif}
+.yollar span{flex:1;line-height:1.2;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.yollar small{font-size:15px;white-space:nowrap}
+.yollar .tayyor{margin:5px 0}
+.yollar a{flex:1;color:var(--qogoz);text-decoration:none;font-weight:700}
+.yollar a b{color:var(--oltin)}
+.yollar a span{min-height:58px;padding:0 16px;margin-left:-4px;border:2px solid var(--chiziq);border-radius:14px;background:linear-gradient(100deg,#32265c,#241b42)}
+.yollar a small{color:var(--oltin)}
+.yollar a:hover span{border-color:var(--oltin)}
 #soz{position:fixed;z-index:9;width:min(320px,calc(100vw - 32px));background:#0f0b1f;border:2px solid var(--oltin);border-radius:14px;padding:14px 16px;box-shadow:0 14px 40px #000a}
 #soz b{font:700 25px/1.1 "Alegreya",serif;color:var(--oltin)}
 #soz p{margin:4px 0 0}

@@ -1,9 +1,9 @@
 /* Bobur izidan: sahna dvigateli. Sahnaning butun mazmuni malumot/<sahna>.json da, bu fayl faqat ko'rsatadi. */
 (function () {
   'use strict';
-  var SAHNA = 'andijon-darvoza', KALIT = 'bobur-izidan.' + SAHNA, TIL = 'eduhakimov.lang';
+  var SAHNA = (location.search.match(/[?&]sahna=([a-z-]+)/) || [])[1], KALIT = 'bobur-izidan.' + SAHNA, TIL = 'eduhakimov.lang';
   var $ = function (s) { return document.querySelector(s); };
-  var D, X, H = { kadr: 0, max: 0, tanlov: null, daraja: 'a2', javob: {} }, til = 'uz', kamera, korilgan = {}, ochiqNuqta = -1, tarjima = false, yurish = 0;
+  var D, X, R, H = { kadr: 0, max: 0, tanlov: null, daraja: 'a2', javob: {} }, til = 'uz', kamera, korilgan = {}, ochiqNuqta = -1, tarjima = false, yurish = 0;
   var TINCH = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
 
   /* ---------- xotira: maxfiy rejimda ham sahifa ishlayveradi ---------- */
@@ -12,15 +12,11 @@
   function saqla() { qoy(KALIT, JSON.stringify(H)); }
 
   var UI = {
-    uz: { orqaga: 'Orqaga', oldinga: 'Davom etish', natija: 'Tarixda nima bo\'lgan?', oyin: 'O\'yin: bizning taxminimiz', manbada: '"Boburnoma"da', varaq: 'varaq', manba: 'Manbani ochish', tarixchi: 'Tarixchi nimaga shubha qiladi', siz: 'Siz tanlagan yo\'l', boshqa: 'Boshqa yo\'lni sinash', yana: 'Boshidan boshlash', togri: 'To\'g\'ri.', xato: 'Unday emas.', bilasiz: 'Sinovda', dan: 'savoldan', tugri: 'tasi to\'g\'ri', qol: 'Avval javob bering', nuq: 'Uchala belgini oching', shartli: 'Shartli sxema: darvoza, Namozgoh va Chorbog\'ning aniq o\'rni manbada yozilmagan.', yakuniy: 'Sahna lug\'ati', mazmun: 'mazmuni', yop: 'Yopish', qayta: 'Sinovni qayta ishlash' },
-    en: { orqaga: 'Back', oldinga: 'Continue', natija: 'What really happened?', oyin: 'Game: our guess', manbada: 'In Babur\'s book', varaq: 'folio', manba: 'Open the source', tarixchi: 'What historians question', siz: 'Your choice', boshqa: 'Try another way', yana: 'Start again', togri: 'Correct.', xato: 'Not quite.', bilasiz: 'Your score:', dan: 'of', tugri: 'correct', qol: 'Answer first', nuq: 'Open all three marks', shartli: 'Not a real plan: the source does not say exactly where the gate, the praying place and the garden were.', yakuniy: 'Words from this scene', mazmun: 'meaning', yop: 'Close', qayta: 'Take the quiz again' }
+    uz: { orqaga: 'Orqaga', oldinga: 'Davom etish', natija: 'Tarixda nima bo\'lgan?', oyin: 'O\'yin: bizning taxminimiz', manbada: '"Boburnoma"da', varaq: 'varaq', manba: 'Manbani ochish', tarixchi: 'Tarixchi nimaga shubha qiladi', siz: 'Siz tanlagan yo\'l', boshqa: 'Boshqa yo\'lni sinash', yana: 'Boshidan boshlash', togri: 'To\'g\'ri.', xato: 'Unday emas.', bilasiz: 'Sinovda', dan: 'savoldan', tugri: 'tasi to\'g\'ri', qol: 'Avval javob bering', nuq: 'Uchala belgini oching', shartli: 'Shartli sxema: darvoza, Namozgoh va Chorbog\'ning aniq o\'rni manbada yozilmagan.', yakuniy: 'Sahna lug\'ati', mazmun: 'mazmuni', yop: 'Yopish', qayta: 'Sinovni qayta ishlash', keyingi: 'Keyingi sahna', hammasi: 'Hamma sahnalar', tez: 'tayyorlanmoqda', boshla: 'Boshlash', davom: 'Davom ettirish', bosh1: 'Bobur o\'rnida qaror qiling', bosh2: 'Har sahnada bitta tanlov bor. Avval siz tanlaysiz, keyin Bobur nima qilganini o\'z kitobidan ko\'rasiz.' },
+    en: { orqaga: 'Back', oldinga: 'Continue', natija: 'What really happened?', oyin: 'Game: our guess', manbada: 'In Babur\'s book', varaq: 'folio', manba: 'Open the source', tarixchi: 'What historians question', siz: 'Your choice', boshqa: 'Try another way', yana: 'Start again', togri: 'Correct.', xato: 'Not quite.', bilasiz: 'Your score:', dan: 'of', tugri: 'correct', qol: 'Answer first', nuq: 'Open all three marks', shartli: 'Not a real plan: the source does not say exactly where the gate, the praying place and the garden were.', yakuniy: 'Words from this scene', mazmun: 'meaning', yop: 'Close', qayta: 'Take the quiz again', keyingi: 'Next scene', hammasi: 'All scenes', tez: 'coming soon', boshla: 'Start', davom: 'Continue', bosh1: 'Decide in Babur\'s place', bosh2: 'Each scene has one choice. You choose first. Then you see what Babur did, from his own book.' }
   };
-  var IZOH = {
-    darvoza: { uz: 'Bobur Andijon qal\'asi darvozasi oldida. "Boburnoma" qo\'lyozmasi, 1598. Milliy muzey, Dehli.', en: 'Babur near the gate of Andijan. Baburnama manuscript, 1598. National Museum, New Delhi.' },
-    quva: { uz: 'Samarqand qo\'shini Quva ko\'prigida. "Boburnoma" qo\'lyozmasi, 1598. Milliy muzey, Dehli.', en: 'The Samarkand army at the Quva bridge. Baburnama manuscript, 1598. National Museum, New Delhi.' },
-    xarita: { uz: 'Bugungi relyef va daryo o\'zani. Balandlik: Mapzen Terrain Tiles. Daryo: Natural Earth.', en: 'Modern terrain and river course. Elevation: Mapzen Terrain Tiles. River: Natural Earth.' }
-  };
-  var JOY = { andijon: ['Andijon', 'Andijan'], axsi: ['Axsi', 'Akhsi'], margilon: ['Marg\'ilon', 'Margilan'], osh: ['O\'sh', 'Osh'], toshkent: ['Toshkent', 'Tashkent'], oratepa: ['O\'ratepa', 'Uratepa'], xojand: ['Xo\'jand', 'Khujand'] };
+  var IZOH = { uz: 'Bugungi relyef va daryo o\'zani. Balandlik: Mapzen Terrain Tiles. Daryo: Natural Earth.', en: 'Modern terrain and river course. Elevation: Mapzen Terrain Tiles. River: Natural Earth.' };   // xarita osti
+  var JOY = { andijon: ['Andijon', 'Andijan'], axsi: ['Axsi', 'Akhsi'], margilon: ['Marg\'ilon', 'Margilan'], osh: ['O\'sh', 'Osh'], toshkent: ['Toshkent', 'Tashkent'], oratepa: ['O\'ratepa', 'Uratepa'], xojand: ['Xo\'jand', 'Khujand'], samarqand: ['Samarqand', 'Samarkand'], jizzax: ['Jizzax', 'Jizzakh'] };
 
   function qoch(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '\u201d'); }
   function tipo(s, t) {   // to'g'ri tutuq belgilari va qo'shtirnoqlar
@@ -40,9 +36,19 @@
   var Q = {};   // qatlam: {el, eni, boyi}
   function qatlam(nom, eni, boyi, ich, zaxira) {   // zaxira: rasm yuqori va pastdan necha birlik davom etadi
     var d = document.createElement('div'); d.style.width = eni + 'px'; d.style.height = boyi + 'px'; d.innerHTML = ich;
-    $('#qatlam').appendChild(d); Q[nom] = { el: d, eni: eni, boyi: boyi, z: zaxira || 0 };
+    $('#qatlam').appendChild(d); return Q[nom] = { el: d, eni: eni, boyi: boyi, z: zaxira || 0 };
   }
   function rasm(src, uslub) { return '<img alt="" style="' + (uslub || '') + '" decoding="async" data-src="' + src + '">'; }
+  function izlar(tanlov, tarix) {   // 'kel' ko'rinmaydi, tanlov yo'llari nuqtali, tarix yo'li qizil
+    var h = '<g fill="none" stroke-linecap="round" stroke-linejoin="round">', n;
+    for (n in tanlov || {}) { h += '<path id="y-' + n + '"' + (n === 'kel' ? '' : ' class="iz-yol"') + ' d="' + tanlov[n] + '"/>'; }
+    for (n in tarix || {}) { h += '<path id="y-' + n + '" class="iz-tarix" d="' + tarix[n] + '"/>'; }
+    return h + '</g>';
+  }
+  function xarita(x) {
+    return x.rasmlar.map(function (r) { return rasm(r[0], r[1]); }).join('') + '<svg viewBox="0 0 ' + x.eni + ' ' + x.boyi + '"><path d="' + x.daryo + '" fill="none" stroke="#6cc4dd" stroke-width="2" stroke-linejoin="round"/>' +
+      x.yollar.map(function (y) { return '<path class="yol" data-yol="' + y.id + '"' + (y.qalin ? ' style="stroke-width:' + y.qalin + '"' : '') + ' stroke="' + y.rang + '" d="' + y.d + '"/>'; }).join('') + izlar(x.izlar, x.chiziq) + '</svg>';
+  }
   function sxema() {
     var uy = '', i, x, y, q = [[250, 260], [310, 225], [380, 200], [455, 215], [520, 245], [235, 330], [300, 305], [370, 285], [445, 300], [520, 325], [245, 410], [560, 400], [570, 470], [285, 465]];
     for (i = 0; i < q.length; i++) { x = q[i][0]; y = q[i][1]; uy += '<path d="M' + x + ' ' + y + 'h42v26h-42z" fill="#8a6a5c"/><path d="M' + (x - 3) + ' ' + y + 'l8 -11h32l8 11z" fill="#c29a78"/><path d="M' + (x + 17) + ' ' + (y + 11) + 'h8v15h-8z" fill="#3b2740"/>'; }
@@ -61,7 +67,7 @@
       '<path d="M632 295h40v84h-40z" fill="#5d4585"/><path d="M640 379v-46q12 -24 24 0v46z" fill="#1a1230"/><path d="M632 287h9v8h7v-8h9v8h6v-8h9v14h-40z" fill="#b79ad0"/>' +
       '<path d="M582 580h250v148h-250z" fill="#486b35" stroke="#c4aa7e" stroke-width="5"/><path d="M582 654h250M707 580v148" stroke="#5fb0bd" stroke-width="7"/>' + bog +
       '<path d="M802 470h108v-62h-108z" fill="#b99b6b"/><path d="M910 470v-74h-14v74z" fill="#e6c98f"/><path d="M896 450v-22q-13 -12 -13 11v11z" fill="#3f7f86"/>' +
-      '<g fill="none" stroke-linecap="round"><path id="y-kel" d="M707 580C700 510 735 440 708 372"/><path class="iz-yol" id="y-qala" d="M708 372C680 365 600 390 545 435S470 520 432 528"/><path class="iz-yol" id="y-tog" d="M708 372C760 390 800 390 830 360S850 270 885 228"/><path class="iz-yol" id="y-kut" d="M708 372C725 385 735 400 730 425"/><path id="y-bor" d="M708 372C740 395 760 420 792 432"/></g></svg>';
+      '' + izlar({ kel: 'M707 580C700 510 735 440 708 372', qala: 'M708 372C680 365 600 390 545 435S470 520 432 528', tog: 'M708 372C760 390 800 390 830 360S850 270 885 228', kut: 'M708 372C725 385 735 400 730 425' }, { bor: 'M708 372C740 395 760 420 792 432' }) + '</svg>';
   }
   function kamHolat(q, k, butun) {
     var m = $('#manzara'), sw = m.clientWidth, toliq = m.clientHeight, sh = toliq - (butun || q.erkin ? $('#rasm-izoh').offsetHeight * .75 : 0), bal = q.boyi + 2 * q.z, s = Math.min(sw / k[2], sh / k[3]);
@@ -90,8 +96,8 @@
   }
   /* otliq: sxema ustida yo'l bo'ylab yuradi */
   var NS = 'http://www.w3.org/2000/svg', otliq;
-  function otliqYasa() {
-    var s = Q.sxema.el.querySelector('svg');
+  function otliqYasa(nom) {
+    var s = Q[nom].el.querySelector('svg');
     otliq = document.createElementNS(NS, 'g');
     otliq.innerHTML = '<circle r="37" fill="#130f24" opacity=".5" cy="5"/><clipPath id="doira"><circle r="31"/></clipPath><image href="rasm/bobur-belgi.webp" x="-31" y="-31" width="62" height="62" clip-path="url(#doira)"/><circle r="32" fill="none" stroke="#e9b44c" stroke-width="5"/>';
     s.appendChild(otliq);
@@ -111,13 +117,13 @@
     }
     qadam();
   }
-  function yolBelgi(id) {
+  function yolBelgi(id, qizil) {
     [].forEach.call(document.querySelectorAll('.iz-yol'), function (p) {
       var men = p.id === 'y-' + id;
       p.setAttribute('stroke', id === '*' || men ? '#e9b44c' : 'none'); p.setAttribute('stroke-width', men ? 11 : 6); p.setAttribute('stroke-dasharray', '2 17');
     });
-    $('#y-bor').setAttribute('stroke', id === 'tarix' ? '#f0603a' : 'none'); $('#y-bor').setAttribute('stroke-width', 9);
-    if (id === 'tarix') { $('#y-qala').setAttribute('stroke', '#f0603a'); $('#y-qala').setAttribute('stroke-width', 9); $('#y-qala').removeAttribute('stroke-dasharray'); }
+    [].forEach.call(document.querySelectorAll('.iz-tarix'), function (p) { p.setAttribute('stroke', 'none'); });
+    (qizil || []).forEach(function (n) { var p = $('#y-' + n); p.setAttribute('stroke', '#f0603a'); p.setAttribute('stroke-width', 9); p.removeAttribute('stroke-dasharray'); });
   }
   var SX = [['Mirzo darvozasi', 'Mirza\'s Gate', 685, 318, 'ikki'], ['Ark', 'Citadel', 330, 480, 'chap'], ['Namozgoh', 'Praying place', 925, 500, 'chap'], ['Chorbog\'', 'Garden', 572, 690, 'chap'], ['O\'zgand tog\'lariga', 'To the Uzgen hills', 985, 92, 'chap']];
 
@@ -125,17 +131,20 @@
     var b = $('#belgilar'); b.innerHTML = ''; ochiqNuqta = -1;
     if (k.tasvir === 'xarita') {
       (k.nishon || []).forEach(function (n) {
-        var p = X.joy[n], el = belgi('div', 'joy' + (n === 'andijon' ? ' asosiy' : '') + (k.zarba === n ? ' zarba' : ''), p[0], p[1], '<i></i><span>' + qoch(tipo(JOY[n][til === 'uz' ? 0 : 1])) + '</span>');
+        var p = X.joy[n], el = belgi('div', 'joy' + (n === 'andijon' ? ' asosiy' : '') + ((k.chap || []).indexOf(n) >= 0 ? ' chap' : (k.ost || []).indexOf(n) >= 0 ? ' ost' : '') + (k.zarba === n ? ' zarba' : ''), p[0], p[1], '<i></i><span>' + qoch(tipo(JOY[n][til === 'uz' ? 0 : 1])) + '</span>');
         el.setAttribute('aria-hidden', 'true');
       });
       [].forEach.call(document.querySelectorAll('.yol'), function (p) { p.classList.remove('bor'); void p.getBoundingClientRect(); p.classList.toggle('bor', (k.yol || []).indexOf(p.getAttribute('data-yol')) >= 0); });
     }
     if (k.tasvir === 'sxema') {
       SX.forEach(function (s) { belgi('div', 'joy ' + s[4], s[2], s[3], '<span>' + qoch(tipo(s[til === 'uz' ? 0 : 1])) + '</span>').setAttribute('aria-hidden', 'true'); });
-      if (k.otliq === 'tarix') { yolBelgi('tarix'); yur([['kel', 0, 0], ['bor', 0, 2200], ['bor', 1, 1800], ['qala', 0, 2600]]); }
+    }
+    if (otliq) { otliq.style.display = k.otliq ? '' : 'none'; }
+    if (k.otliq) {
+      if (k.yurish) { yolBelgi('', k.qizil); yur(k.yurish); }
       else if (H.tanlov) { yolBelgi(H.tanlov); yur([['kel', 0, 0], [H.tanlov, 0, 0]]); }
-      else { yolBelgi('*'); yur([['kel', 0, 1700]]); }
-    } else { yurish++; }
+      else { yolBelgi('*'); yur(k.boshlanish); }
+    } else { yurish++; if (otliq) { yolBelgi(''); } }
     if (k.nuqtalar) {
       k.nuqtalar.forEach(function (n, i) {
         var el = belgi('button', 'nuqta' + (korilgan[i] ? ' korildi' : ''), n.joy[0], n.joy[1], i + 1);
@@ -143,7 +152,7 @@
         el.onclick = function () { nuqtaOch(k, i); };
       });
     }
-    $('#rasm-izoh').innerHTML = k.tasvir === 'sxema' ? u('shartli') : T(IZOH[k.tasvir]);
+    $('#rasm-izoh').innerHTML = k.tasvir === 'sxema' ? u('shartli') : T((D.tasvirlar[k.tasvir] || {}).izoh || IZOH);
     kameraQoy(k.tasvir, k.kamera, k.butun);
   }
   function nuqtaOch(k, i) {
@@ -169,9 +178,7 @@
   function chiz(yangi) {
     var k = D.kadrlar[H.kadr], h = '<h1>' + T(k.sarlavha) + '</h1>';
     document.documentElement.lang = til; document.title = tipo((til === 'uz' ? 'Bobur izidan: ' : 'In Babur\'s footsteps: ') + D.nom[til]);
-    $('#nom').textContent = til === 'uz' ? 'Bobur izidan' : 'In Babur\u2019s footsteps';
-    $('#daraja').hidden = til !== 'en';
-    [].forEach.call(document.querySelectorAll('[data-til]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-til') === til); });
+    boshi();
     [].forEach.call(document.querySelectorAll('[data-daraja]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-daraja') === H.daraja); });
     $('#iz').innerHTML = D.kadrlar.map(function (_, i) { return '<i' + (i <= H.kadr ? ' class="otdi"' : '') + '></i>'; }).join('');
     $('#iz').setAttribute('aria-valuemax', D.kadrlar.length); $('#iz').setAttribute('aria-valuenow', H.kadr + 1);
@@ -182,7 +189,7 @@
     } else {
       if (k.tur === 'tarix' && H.tanlov) {
         var t = D.kadrlar.filter(function (a) { return a.tur === 'tanlov'; })[0].variantlar.filter(function (a) { return a.id === H.tanlov; })[0];
-        h += '<p class="kichik">' + u('siz') + ': ' + T(t.nom).toLowerCase() + '.</p>';
+        h += '<p class="kichik">' + u('siz') + ': ' + T({ uz: '"' + t.nom.uz + '"', en: '"' + t.nom.en + '"' }) + '</p>';
       }
       if (k.matn) { h += '<p class="asosiy-matn">' + matnOl(k.matn) + '</p>' + yordam(k.matn); }
       if (k.tur === 'nuqtalar') {
@@ -211,7 +218,7 @@
     if (H.kadr) { n += '<button type="button" class="orqaga" data-ish="orqaga">' + u('orqaga') + '</button>'; }
     var s = k.tur === 'sinov' && !ok ? joriySavol(k) : -1;
     if (s >= 0 && H.javob[s] && H.javob[s].tugadi) { n += '<button type="button" class="oldinga" data-ish="keyingi" data-i="' + s + '">' + u('oldinga') + '</button>'; }
-    else if (k.tur === 'yakun') { n += '<button type="button" class="oldinga" data-ish="yana">' + u('yana') + '</button>'; }
+    else if (k.tur === 'yakun') { var ks = keyingiSahna(); n += '<a class="oldinga" href="' + havola(ks) + '">' + u(ks ? 'keyingi' : 'hammasi') + '</a>'; }
     else if (k.tur !== 'tanlov' || ok) {
       n += '<button type="button" class="oldinga" data-ish="oldinga"' + (ok ? '' : ' disabled') + '>' + (ok ? (k.tugma ? T(k.tugma) : k.tur === 'tanlov' ? u('natija') : u('oldinga')) : u(k.tur === 'nuqtalar' ? 'nuq' : 'qol')) + '</button>';
     }
@@ -261,7 +268,7 @@
   function yakun(k) {
     var n = 0, jami = 0; D.kadrlar.forEach(function (a) { if (a.tur === 'sinov') { a.savollar.forEach(function (_, i) { jami++; if (H.javob[i] && H.javob[i].ok) { n++; } }); } });
     var ball = til === 'uz' ? jami + ' ' + u('dan') + ' ' + n + ' ' + u('tugri') : n + ' ' + u('dan') + ' ' + jami + ' ' + u('tugri');
-    return '<div class="savolli">' + T(k.bahs) + '</div><p><strong>' + u('bilasiz') + ' ' + ball + '.</strong></p><div class="yordam"><button type="button" data-ish="qayta">' + u('qayta') + '</button></div><p class="belgi">' + u('yakuniy') + '</p><ul class="lugatcha">' +
+    return '<div class="savolli">' + T(k.bahs) + '</div><p><strong>' + u('bilasiz') + ' ' + ball + '.</strong></p><div class="yordam"><button type="button" data-ish="qayta">' + u('qayta') + '</button><button type="button" data-ish="yana">' + u('yana') + '</button></div><p class="belgi">' + u('yakuniy') + '</p><ul class="lugatcha">' +
       Object.keys(D.lugat).map(function (w) { return '<li><b lang="en">' + w + '</b><span>' + T(D.lugat[w], 'uz') + '</span></li>'; }).join('') + '</ul>';
   }
 
@@ -280,11 +287,11 @@
   function ot(n) { if (window.speechSynthesis) { speechSynthesis.cancel(); } H.kadr = Math.max(0, Math.min(D.kadrlar.length - 1, n)); H.max = Math.max(H.max, H.kadr); saqla(); chiz(); $('#matn').focus({ preventScroll: true }); }
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('button,a') : null;
+    if (b && b.getAttribute('data-til') && !SAHNA) { til = b.getAttribute('data-til'); qoy(TIL, til); boshSahifa(); return; }
     if (!b || !D) { if (!e.target.closest || !e.target.closest('#soz')) { sozYop(); } return; }
     var g = function (n) { return b.getAttribute(n); }, k = D.kadrlar[H.kadr], ish = g('data-ish');
     if (b.classList.contains('lugat')) { sozOch(b); return; }
-    if (g('data-kadr') !== null) { e.preventDefault(); ot(0); }
-    else if (g('data-til')) { til = g('data-til'); qoy(TIL, til); chiz(); }
+    if (g('data-til')) { til = g('data-til'); qoy(TIL, til); chiz(); }
     else if (g('data-daraja')) { H.daraja = g('data-daraja'); saqla(); chiz(false); }
     else if (g('data-nuqta') !== null) { nuqtaOch(k, +g('data-nuqta')); }
     else if (g('data-tanla')) { H.tanlov = g('data-tanla'); saqla(); chiz(false); yolBelgi(H.tanlov); yur([[H.tanlov, 0, 2300]]); if (window.innerWidth < 900) { window.scrollTo(0, 0); } $('#matn').focus({ preventScroll: true }); }
@@ -306,16 +313,48 @@
   window.addEventListener('resize', function () { if (kamera) { kameraQoy(kamera.nom, kamera.k, kamera.butun); } });
 
   function json(y) { return fetch(y).then(function (r) { if (!r.ok) { throw new Error(r.status); } return r.json(); }); }
-  Promise.all([json('malumot/' + SAHNA + '.json'), json('malumot/xarita.json')]).then(function (r) {
-    D = r[0]; X = r[1];
-    try { var o = JSON.parse(ol(KALIT)); if (o && o.javob && D.kadrlar[o.kadr]) { H = o; } } catch (e) { }
-    var so = (location.search.match(/[?&]lang=(uz|en)/) || [])[1]; til = so || (ol(TIL) === 'en' ? 'en' : 'uz');
-    qatlam('xarita', X.eni, X.boyi, rasm('rasm/xarita-keng.webp', 'top:-280px;height:1088px') + rasm('rasm/xarita.webp') + '<svg viewBox="0 0 ' + X.eni + ' ' + X.boyi + '"><path d="' + X.daryo + '" fill="none" stroke="#6cc4dd" stroke-width="2" stroke-linejoin="round"/>' +
-      '<path class="yol" data-yol="janub" style="--u:760" stroke="#f0603a" d="M-30 470C20 452 50 446 83 443C130 420 160 380 197 362C320 385 470 330 578 313L637 298"/>' +
-      '<path class="yol" data-yol="shimol" style="--u:760" stroke="#a9bf5a" d="M133 107C110 190 130 290 190 340C240 335 330 300 400 245C450 215 490 200 522 201"/></svg>', 280);
-    qatlam('darvoza', 1000, 1563, rasm('rasm/darvoza-1598.webp'));
-    qatlam('quva', 900, 1457, rasm('rasm/quva-1598.webp'));
-    qatlam('sxema', 1000, 800, sxema()); Q.sxema.erkin = true; otliqYasa(); chiz();
+  /* ---------- sahnalar ro'yxati va bosh sahifa ---------- */
+  var SO = (location.search.match(/[?&]lang=(uz|en)/) || [])[1];
+  function havola(id) { var q = (id ? ['sahna=' + id] : []).concat(SO ? ['lang=' + til] : []); return './' + (q.length ? '?' + q.join('&') : ''); }
+  function keyingiSahna() { var i = R.map(function (a) { return a.id; }).indexOf(SAHNA), t = R.slice(i + 1).filter(function (a) { return a.tayyor; })[0]; return t && t.id; }
+  function boshi() {
+    $('#nom').textContent = til === 'uz' ? 'Bobur izidan' : 'In Babur\u2019s footsteps'; $('#nom').href = havola();
+    $('#daraja').hidden = til !== 'en' || !SAHNA;
+    [].forEach.call(document.querySelectorAll('[data-til]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-til') === til); });
+  }
+  function boshSahifa() {
+    boshi(); $('#iz').hidden = true; document.documentElement.lang = til; document.title = $('#nom').textContent;
+    var bor = false;
+    $('#matn').innerHTML = '<h1>' + u('bosh1') + '</h1><p class="asosiy-matn">' + u('bosh2') + '</p><ol class="yollar">' + R.map(function (a) {
+      var o = null; try { o = JSON.parse(ol('bobur-izidan.' + a.id)); } catch (e) { }
+      var ich = '<b>' + a.yil + '</b><span>' + T(a.nom) + '<small>' + (a.tayyor ? u(o && o.kadr ? 'davom' : 'boshla') : u('tez')) + '</small></span>';
+      if (!a.tayyor) { return '<li>' + ich + '</li>'; }
+      return '<li class="tayyor"><a href="' + havola(a.id) + '">' + ich + '</a></li>';
+    }).join('') + '</ol>';
+    $('#boshqaruv').hidden = true;
+    var iz = { uz: 'Bobur Andijon qal\'asi darvozasi oldida. "Boburnoma" qo\'lyozmasi, 1598. Milliy muzey, Dehli.', en: 'Babur near the gate of Andijan. Baburnama manuscript, 1598. National Museum, New Delhi.' };
+    $('#rasm-izoh').innerHTML = T(iz); kameraQoy('darvoza', [60, 700, 900, 640]);
+  }
+
+  til = SO || (ol(TIL) === 'en' ? 'en' : 'uz');
+  json('malumot/sahnalar.json').then(function (r) {
+    R = r.sahnalar;
+    if (SAHNA && !R.some(function (a) { return a.id === SAHNA && a.tayyor; })) { SAHNA = null; }
+    if (!SAHNA) { qatlam('darvoza', 1000, 1563, rasm('rasm/darvoza-1598.webp')); boshSahifa(); return; }
+    return json('malumot/' + SAHNA + '.json').then(function (d) {
+      return json('malumot/' + d.tasvirlar.xarita.fayl + '.json').then(function (x) {
+        D = d; X = x;
+        try { var o = JSON.parse(ol(KALIT)); if (o && o.javob && D.kadrlar[o.kadr]) { H = o; } } catch (e) { }
+        for (var n in D.tasvirlar) {
+          var t = D.tasvirlar[n];
+          if (t.tur === 'xarita') { qatlam(n, X.eni, X.boyi, xarita(X), X.zaxira); }
+          else if (t.tur === 'sxema') { qatlam(n, 1000, 800, sxema()).erkin = true; }
+          else { qatlam(n, t.eni, t.boyi, rasm(t.fayl)); }
+        }
+        var ok = D.kadrlar.filter(function (k) { return k.otliq; })[0]; if (ok) { otliqYasa(ok.tasvir); }
+        chiz();
+      });
+    });
   }).catch(function (e) {
     $('#matn').innerHTML = '<h1>Sahna yuklanmadi</h1><p>Internetni tekshiring va sahifani yangilang.</p>'; if (window.console) { console.error(e); }
   });

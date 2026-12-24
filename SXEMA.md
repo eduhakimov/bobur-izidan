@@ -29,8 +29,8 @@ Varaqlar [MANBALAR.md](MANBALAR.md) da.
 | No | Sahna | Tanlov | Yil | Holat |
 |---|---|---|---|---|
 | **Andijon** | | | | |
-| 1 | Mirzo darvozasi oldida | Qal'aga, tog'ga yoki kutish | 1494 | **Namuna tayyor** |
-| 2 | Andijon qo'ldan ketdi | Samarqandda qolish yoki qaytish | 1498 | Reja |
+| 1 | Mirzo darvozasi oldida | Qal'aga, tog'ga yoki kutish | 1494 | **Tayyor** |
+| 2 | Andijon qo'ldan ketdi | Samarqandda qolish, hammani olib qaytish yoki askarni bo'lish | 1498 | **Tayyor** |
 | 3 | Andijonni qaytarish | Ali Do'stga ishonish yoki yo'q | 1499 | Reja |
 | **Samarqand** | | | | |
 | 4 | Yetti oylik qamal | Qishda turish yoki chekinish | 1497 | Reja |
@@ -38,7 +38,7 @@ Varaqlar [MANBALAR.md](MANBALAR.md) da.
 | 6 | Tungi narvonlar | Oz kishi bilan hujum yoki kutish | 1500 | Reja |
 | 7 | Tomdagi podshoh | Shaharni topshirish yoki turish | 1501 | Reja |
 
-Voqealar aralash yillarda, shuning uchun bosh sahifada yil bo'yicha yo'l chizig'i bo'ladi: 1, 4, 5, 2, 3, 6, 7.
+Voqealar aralash yillarda, shuning uchun bosh sahifada yil bo'yicha yo'l chizig'i bor: 1, 4, 5, 2, 3, 6, 7.
 
 ## 3. Tanlov qanday ishlaydi
 
@@ -65,12 +65,13 @@ Yana uch qoida:
 
 ```
 index.html, uslub.css, sahna.js      umumiy dvijok
-malumot/xarita.json                  shaharlar va daryolar
+malumot/sahnalar.json                sahnalar ro'yxati va tayyorligi
+malumot/xarita*.json                 shaharlar, daryolar, yo'llar
 malumot/<sahna>.json                 bitta sahna = bitta fayl
 rasm/, shrift/
 ```
 
-Yangi sahna asosan yangi JSON fayl va rasm. Hozir dvijok bitta sahnani ochadi, shahar sxemasi ham faqat Andijonniki. Bosh sahifa, sahna tanlash va Samarqand sxemasi 2-bosqichda qo'shiladi.
+Yangi sahna qo'shish: JSON fayl va rasm, keyin `sahnalar.json` da `"tayyor": true`. Havolasi: `?sahna=<id>`. Shahar ichidagi sxema hozircha faqat Andijonniki, Samarqandniki 4-bosqichda chiziladi.
 
 | Maydon | Ma'nosi |
 |---|---|
@@ -92,8 +93,8 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 
 ## 6. Bosqichlar
 
-1. **Namuna** (hozir): 1-sahna, sxema, manbalar.
-2. **Andijon bobi:** 2 va 3-sahna, bosh sahifa, yo'l chizig'i.
+1. **Namuna** (tayyor): 1-sahna, sxema, manbalar.
+2. **Andijon bobi** (hozir): 2-sahna va bosh sahifa tayyor, 3-sahna qoldi.
 3. **Sinfda sinash:** bitta guruh, 1-sahna. Qayerda to'xtab qolishadi, nimani tushunmaydi.
 4. **Samarqand bobi:** 4–7-sahnalar.
 5. **O'qituvchi varag'i:** har sahnaga bir betlik dars rejasi va javoblar.
@@ -106,7 +107,7 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 | Faqat Beveridge tarjimasiga tayanish | Muhim jumlalar chig'atoycha matn bilan solishtiriladi, tarixchi ko'radi |
 | O'yin tarixni buzib ko'rsatishi | 4-bo'limdagi qoidalar |
 | Bobur o'zini oqlab yozgani | "Tarixchi shubhasi" bo'limi |
-| Sekin internet | Birinchi ochilish hozir 440 KB atrofida, chegara 600 KB |
+| Sekin internet | Birinchi ochilish 410–480 KB, chegara 600 KB. 50 KB/s tezlikda matn 3–5, rasm 10–12 soniyada chiqdi |
 | Matn ko'payib ketishi | Bitta kadrda o'zbekcha 4 gapdan oshmaydi |
 
 ## 8. Qachon sahna "tayyor" deyiladi
@@ -120,4 +121,4 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 - [ ] Haqiqiy telefonda ochilgan, ovoz eshitilgan
 - [ ] Tarixchi va ingliz tili o'qituvchisi ko'rgan
 
-**1-sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.
+**1 va 2-sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.

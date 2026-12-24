@@ -1,0 +1,156 @@
+{
+ "id": "andijon-ketdi",
+ "bob": "andijon",
+ "joylar": ["andijon-arki"],
+ "nom": {"uz": "Andijon qo'ldan ketdi", "en": "Andijan is lost"},
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {"nom": "A. S. Beveridge. The Bābur-nāma in English, 1922", "havola": "https://www.gutenberg.org/ebooks/44608", "litsenziya": "Jamoat mulki (AQSH)"}
+ },
+ "tasvirlar": {
+  "xarita": {"tur": "xarita", "fayl": "xarita-samarqand"},
+  "xabar": {"tur": "rasm", "fayl": "rasm/xabar-1590.webp", "eni": 1000, "boyi": 1739,
+   "izoh": {"uz": "Andijon qo'ldan ketgani haqida xabar. \"Boburnoma\" miniatyurasi, taxminan 1590-yil.", "en": "News of the loss of Andijan. Baburnama miniature, about 1590."}}
+ },
+ "lugat": {
+  "siege": {"uz": "qamal", "izoh": "when an army stands around a city and nobody can leave"},
+  "surrender": {"uz": "taslim qilmoq", "izoh": "to stop fighting and give a place to the enemy"},
+  "rebel": {"uz": "isyonchi", "izoh": "a person who fights against their ruler"},
+  "messenger": {"uz": "elchi, chopar", "izoh": "a person who carries news"},
+  "ill": {"uz": "kasal", "izoh": "not well"},
+  "recover": {"uz": "sog'aymoq", "izoh": "to become well again"},
+  "hungry": {"uz": "och", "izoh": "needing food"},
+  "judge": {"uz": "qozi", "izoh": "a person who decides what is right by law"},
+  "coward": {"uz": "qo'rqoq", "izoh": "a person who is not brave"},
+  "oath": {"uz": "qasam", "izoh": "a serious promise that your words are true"},
+  "supplies": {"uz": "oziq-ovqat zaxirasi", "izoh": "food and other things you need for a long time"},
+  "citadel": {"uz": "ark, ichki qal'a", "izoh": "the strongest part of a fort"}
+ },
+ "kadrlar": [
+  {"id": "boshi", "tur": "matn", "tasvir": "xarita", "kamera": [10, 600, 470, 340], "nishon": ["samarqand", "jizzax"], "zarba": "samarqand",
+   "sarlavha": {"uz": "Siz 15 yoshdasiz. Samarqand sizniki.", "en": "You are 15. Samarkand is yours."},
+   "matn": {
+    "uz": "1498-yil, qish oxiri. Yetti oylik qamaldan keyin orzuyingizdagi shaharni oldingiz. Yuz kun ham o'tmay, uydan yomon xabar keladi.",
+    "a2": "It is the end of winter, 1498. After seven months of [[siege]], the city of your dreams is yours. But in less than 100 days, there is bad news from home.",
+    "b1": "It is late winter, 1498. After a seven-month [[siege]] you have finally taken the city you dreamed of. Less than a hundred days later, bad news arrives from home."},
+   "manba": "f. 44b, 53",
+   "tugma": {"uz": "Voqeani boshlash", "en": "Start the story"}},
+
+  {"id": "ochlik", "tur": "matn", "tasvir": "xarita", "kamera": [60, 640, 240, 220], "nishon": ["samarqand"],
+   "sarlavha": {"uz": "Shahar och, askarlar ketyapti", "en": "A hungry city, and the men are leaving"},
+   "matn": {
+    "uz": "Qamaldan chiqqan Samarqandda ekishga urug' ham qolmagan. Askarlarga beradigan narsangiz yo'q. Ular uyini sog'inib, birin-ketin qochyapti. Yoningizda mingtacha odam qoldi.",
+    "a2": "The people of Samarkand are [[hungry]]. You cannot give your men anything. They miss their homes and leave one by one. Now you have about 1,000 men.",
+    "b1": "After the [[siege]] Samarkand is so poor that it needs seed corn. You have nothing to give your men, who miss their homes and slip away in ones and twos. Only about a thousand are left."},
+   "manba": "f. 51-52"},
+
+  {"id": "isyon", "tur": "matn", "tasvir": "xarita", "kamera": [860, 380, 400, 260], "nishon": ["axsi", "andijon"], "chap": ["axsi"], "yol": ["isyon"],
+   "sarlavha": {"uz": "Ikki bek ukangiz nomidan Andijonni so'raydi", "en": "Two lords want Andijan for your brother"},
+   "matn": {
+    "uz": "Uzun Hasan va Sulton Ahmad Tanbal Andijon bilan Axsini ukangiz Jahongir Mirzoga berishni talab qildi. Rad javobini olgach, Axsidan Andijonga qo'shin tortdi.",
+    "a2": "Uzun Hasan and Ahmad Tambal want Andijan and Akhsi for your younger brother, Jahangir. You say no. Now they are [[rebel|rebels]]. They take an army from Akhsi to Andijan.",
+    "b1": "Uzun Hasan and Ahmad Tambal demanded Andijan and Akhsi for your younger brother, Jahangir. When you refused, they became open [[rebel|rebels]] and marched from Akhsi against Andijan."},
+   "manba": "f. 51b-52b"},
+
+  {"id": "xatlar", "tur": "matn", "tasvir": "xarita", "kamera": [60, 390, 1210, 520], "nishon": ["samarqand", "xojand", "axsi", "andijon"], "chap": ["axsi"], "ost": ["andijon"], "yol": ["xat"],
+   "sarlavha": {"uz": "Xat ketidan xat. Siz esa kasalsiz", "en": "Letter after letter, and you are ill"},
+   "matn": {
+    "uz": "Onangiz, buvingiz va ustozingiz Xo'ja Qozi yordam so'rab yozyapti. Siz esa og'ir kasalsiz. To'rt kun gapira olmadingiz, og'zingizga paxta bilan suv tomizishdi.",
+    "a2": "Your mother, your grandmother and your teacher, Khwaja Qazi, write to you: \"Come and help us!\" But you are very [[ill]]. For four days you cannot speak. People give you water with cotton.",
+    "b1": "Your mother, your grandmother and your teacher, Khwaja Qazi, keep writing for help. You, however, are seriously [[ill]]. For four days you can hardly speak, and water is dripped into your mouth from cotton."},
+   "iqtibos": {"asl": "if at our cry of distress you do not come, things will go all to ruin", "uz": "Faryodimizga yetib kelmasangiz, hammasi barbod bo'ladi (mazmuni)."},
+   "manba": "f. 52b-53"},
+
+  {"id": "tanlov", "tur": "tanlov", "tasvir": "xarita", "kamera": [60, 390, 1210, 520], "nishon": ["samarqand", "xojand", "axsi", "andijon"], "chap": ["axsi"], "ost": ["andijon"], "otliq": true, "boshlanish": [["kel", 0, 900]],
+   "sarlavha": {"uz": "Samarqandmi yoki Andijon?", "en": "Samarkand or Andijan?"},
+   "matn": {
+    "uz": "Siz sog'aydingiz. Ustozingiz yozadi: Samarqandni Andijon kuchi bilan olgansiz, Andijon qo'lingizda bo'lsa, uni yana olish mumkin. Nima qilasiz?",
+    "a2": "You [[recover]]. Your teacher writes: \"You took Samarkand with the help of Andijan. Keep Andijan, and you can take Samarkand again.\" What do you do?",
+    "b1": "You [[recover]] at last. Your teacher argues that Samarkand was won with the strength of Andijan, so if you keep Andijan you can win Samarkand again. What will you do?"},
+   "variantlar": [
+    {"id": "qol", "nom": {"uz": "Samarqandda qolaman", "en": "Stay in Samarkand"},
+     "natija": {"uz": "Poytaxt qo'lingizda. Lekin shahar och, askar kam. Andijondagi onangiz va ustozingiz isyonchilar bilan yolg'iz qoladi.",
+      "a2": "You keep the great city. But it is [[hungry]], and you have few men. Your mother and your teacher are alone with the [[rebel|rebels]].",
+      "b1": "You keep the capital, but it is starving and you have few men. Your family and your teacher must face the [[rebel|rebels]] without you."}},
+    {"id": "ket", "nom": {"uz": "Hammani olib Andijonga ketaman", "en": "Take everyone to Andijan"},
+     "natija": {"uz": "Kuchingiz bo'linmaydi. Lekin Samarqand egasiz qoladi, yo'l esa uzoq. Andijon siz yetib borguncha chidaydimi, bilmaysiz.",
+      "a2": "Your men stay together. But nobody holds Samarkand now, and the road is long. Can Andijan wait for you? You do not know.",
+      "b1": "Your small army stays together, but Samarkand is left without a ruler and the road is long. You cannot know whether Andijan will hold out until you arrive."}},
+    {"id": "bol", "nom": {"uz": "Askarning yarmini yuboraman", "en": "Send half of the men"},
+     "natija": {"uz": "Ikkala shahar uchun ham umid bor. Lekin mingtacha odam ikkiga bo'linsa, har ikki tomonda kuch juda oz qoladi.",
+      "a2": "There is hope for the two cities. But you have only about 1,000 men. Half of them is not enough for one city.",
+      "b1": "This keeps some hope alive for both cities. However, half of a thousand men may be too few to defend either of them."}}],
+   "manba": "f. 53"},
+
+  {"id": "tarix", "tur": "tarix", "tasvir": "xarita", "kamera": [60, 390, 1210, 520], "nishon": ["samarqand", "xojand", "axsi", "andijon"], "chap": ["axsi"], "ost": ["andijon"], "otliq": true, "yurish": [["kel", 0, 0], ["bor", 0, 4200]], "qizil": ["bor"],
+   "sarlavha": {"uz": "Bobur nima qilgan", "en": "What Babur did"},
+   "matn": {
+    "uz": "Shanba kuni Samarqanddan Andijonga yo'l oldi. Keyingi shanba Xo'jandga yetdi va xabarni eshitdi: Andijon taslim bo'lgan. U Samarqanddan chiqqan kunning o'zida.",
+    "a2": "He left Samarkand for Andijan on a Saturday. The next Saturday he was in Khujand. There he heard the news: Andijan was lost. It happened on the same day he left Samarkand!",
+    "b1": "He set out for Andijan on a Saturday and reached Khujand the following Saturday. There he learned that Andijan had been [[surrender|surrendered]] on the very day he left Samarkand. He had lost both cities."},
+   "izoh": {"uz": "Yo'l taxminiy: Bobur faqat Samarqand va Xo'jandni aytadi.", "en": "The route is approximate. Babur names only Samarkand and Khujand."},
+   "iqtibos": {"asl": "In anxiety for Andijān, we had given Samarkand out of our hands; then heard we had lost Andijān.", "uz": "Andijon tashvishida Samarqandni qo'ldan berdik, keyin eshitsak, Andijon ham ketibdi (mazmuni)."},
+   "manba": "f. 53-54"},
+
+  {"id": "rasm", "tur": "nuqtalar", "tasvir": "xabar", "kamera": [0, 95, 840, 1530], "butun": true,
+   "sarlavha": {"uz": "Xabar kelgan lahza. Rasmni o'rganing", "en": "The moment of the news. Look closely"},
+   "matn": {
+    "uz": "Bu miniatyura voqeadan taxminan 90 yil keyin ishlangan. Uchta belgini bosing.",
+    "a2": "An artist painted this about 90 years later. Tap the three marks.",
+    "b1": "This miniature was painted about ninety years after the event. Tap the three marks to study it."},
+   "nuqtalar": [
+    {"joy": [880, 440], "kamera": [480, 260, 340, 460], "nom": {"uz": "Taxtdagi yigit", "en": "The young man"},
+     "matn": {"uz": "Bu Bobur. U rasmda taxtda, xotirjam o'tiribdi. O'zi esa bunday qiyinchilikni hech ko'rmaganman deb yozgan.",
+      "a2": "This is Babur. He looks calm in the picture. But in his book he says it was the hardest time of his life so far.",
+      "b1": "This is Babur, calm on a throne. In his memoir, however, he says he had never known such hardship before."}},
+    {"joy": [130, 400], "kamera": [20, 380, 460, 460], "nom": {"uz": "Qo'li boshida", "en": "Hand on his head"},
+     "matn": {"uz": "Bir kishi qo'lini boshiga ko'targan, atrofdagilar unga yoki taxtga qaragan. Uning kimligi rasmda yozilmagan. Sizningcha, u nima deyapti?",
+      "a2": "One man has his hand up to his head. We do not know his name. What is he saying, do you think?",
+      "b1": "One man raises a hand to his head while the others watch. The picture does not tell us who he is. What do you think he is saying?"}},
+    {"joy": [240, 1090], "kamera": [20, 1040, 560, 540], "nom": {"uz": "Darvozadagilar", "en": "At the gate"},
+     "matn": {"uz": "Otliqlar darvozaga yetib kelgan. Rassom xabarning tashqaridan ichkariga kirishini bitta rasmda ko'rsatgan.",
+      "a2": "Men on horses are at the gate. The artist shows the outside and the inside in one picture.",
+      "b1": "Riders have reached the gate. The artist shows the news travelling from outside to the throne in a single picture."}}],
+   "manba": "f. 54"},
+
+  {"id": "nega", "tur": "matn", "tasvir": "xarita", "kamera": [1000, 380, 320, 260], "nishon": ["andijon"], "zarba": "andijon",
+   "sarlavha": {"uz": "Bitta gap shaharni oldi", "en": "One report took the city"},
+   "matn": {
+    "uz": "Isyonchilar elchisi kasal Boburni ko'rib qolgan edi. U Andijonda \"podshoh gapira olmayapti\" deb qasam ichdi. Ali Do'st Tag'oyi shunga ishonib, shaharni topshirdi. Zaxira ham, askar ham yetarli edi.",
+    "a2": "A [[messenger]] of the [[rebel|rebels]] saw Babur when he was [[ill]]. He went to Andijan and said: \"The king cannot speak.\" Ali Dost heard this and gave them the city. But the city had food and soldiers!",
+    "b1": "While Babur was [[ill]], his men let a [[messenger]] of the [[rebel|rebels]] see him. The man returned to Andijan and swore an [[oath]] that the king could not speak. Ali Dost then decided to [[surrender]], although there was no lack of [[supplies]] or soldiers."},
+   "manba": "f. 53-53b",
+   "tarixchi": {"uz": "Bobur Ali Do'stni qo'rqoq deydi. Lekin Ali Do'st podshoh o'lim yoqasida deb eshitgan edi. Bu kitobda voqeani faqat Bobur aytadi, Ali Do'stning o'z izohi yo'q.",
+    "a2": "Babur says Ali Dost was a [[coward]]. But Ali Dost heard that the king was dying. This book gives only Babur's side of the story.",
+    "b1": "Babur calls Ali Dost a [[coward]]. Yet Ali Dost had been told that his king was close to death. The memoir gives only Babur's side, not Ali Dost's own explanation."}},
+
+  {"id": "sinov", "tur": "sinov", "tasvir": "xabar", "kamera": [20, 240, 800, 620],
+   "sarlavha": {"uz": "Nima esda qoldi?", "en": "What do you remember?"},
+   "savollar": [
+    {"tur": "bitta", "savol": {"uz": "Andijon qachon taslim qilindi?", "en": "When was Andijan surrendered?"},
+     "javob": 0, "variant": [{"uz": "Bobur Samarqanddan chiqqan kuni", "en": "On the day Babur left Samarkand"}, {"uz": "Bobur Andijonga yetib kelganda", "en": "When Babur arrived in Andijan"}, {"uz": "Bobur Samarqandni olgan kuni", "en": "On the day Babur took Samarkand"}],
+     "izoh": {"uz": "Bobur buni bir haftadan keyin, Xo'jandda eshitdi.", "en": "Babur heard about it a week later, in Khujand."}},
+    {"tur": "tartib", "savol": {"uz": "Voqealarni tartib bilan bosing", "en": "Tap the events in the right order"},
+     "variant": [{"uz": "Bobur Samarqandni oldi", "en": "Babur took Samarkand"}, {"uz": "Isyonchilar Andijonni qamal qildi", "en": "The rebels attacked Andijan"}, {"uz": "Elchi kasal Boburni ko'rdi", "en": "A messenger saw Babur ill"}, {"uz": "Bobur Samarqanddan chiqdi", "en": "Babur left Samarkand"}, {"uz": "Xo'jandda xabarni eshitdi", "en": "He heard the news in Khujand"}],
+     "aralash": [2, 4, 0, 3, 1],
+     "izoh": {"uz": "Qamal boshlanganda Bobur hali Samarqandda edi.", "en": "Babur was still in Samarkand when the siege began."}},
+    {"tur": "saralash", "savol": {"uz": "Bu tarixiy manbada bormi yoki o'yindami?", "en": "Is it in the source, or only in the game?"},
+     "yorliq": [{"uz": "Manbada bor", "en": "In the source"}, {"uz": "Faqat o'yinda", "en": "Only in the game"}],
+     "variant": [{"uz": "Bobur askarning yarmini Andijonga yubordi", "en": "Babur sent half of his men to Andijan", "j": 1}, {"uz": "Ustozi unga xat yozdi", "en": "His teacher wrote to him", "j": 0}, {"uz": "Andijonda oziq-ovqat yetarli edi", "en": "Andijan had enough food", "j": 0}],
+     "izoh": {"uz": "Askarni ikkiga bo'lish bizning taxminimiz edi.", "en": "Sending half of the men was our idea."}},
+    {"tur": "bitta", "savol": {"uz": "\"Surrender\" so'zining ma'nosi qaysi?", "en": "What does \"surrender\" mean?"},
+     "javob": 1, "variant": [{"uz": "hujum qilmoq", "en": "to start a fight"}, {"uz": "taslim qilmoq", "en": "to give a place to the enemy"}, {"uz": "sog'aymoq", "en": "to become well again"}],
+     "izoh": {"uz": "Surrender: taslim qilmoq. Ali Do'st Andijonni taslim qildi.", "en": "Ali Dost surrendered Andijan to the rebels."}}
+   ]},
+
+  {"id": "yakun", "tur": "yakun", "tasvir": "xarita", "kamera": [480, 440, 520, 380], "nishon": ["xojand", "oratepa"], "zarba": "xojand",
+   "sarlavha": {"uz": "Ikki shahar ketdi. Yonida 200-300 kishi", "en": "Two cities lost, 200 to 300 men left"},
+   "matn": {
+    "uz": "Isyonchilar Xo'ja Qozini ark darvozasida osdi. Boburning 700-800 odami oilasi Andijonda bo'lgani uchun ketib qoldi. U Xo'jandda qayta boshlaydi.",
+    "a2": "The [[rebel|rebels]] killed Khwaja Qazi, Babur's teacher and a [[judge]]. Then 700 or 800 men left Babur, because their families were in Andijan. Now he must start again in Khujand.",
+    "b1": "The [[rebel|rebels]] hanged Khwaja Qazi, Babur's teacher and a [[judge]], at the gate of the [[citadel]]. Seven or eight hundred men, whose families were in Andijan, left Babur. He had to start again from Khujand."},
+   "iqtibos": {"asl": "It came very hard on me; I could not help crying a good deal.", "uz": "Menga juda og'ir bo'ldi, o'zimni tutolmay ko'p yig'ladim (mazmuni)."},
+   "bahs": {"uz": "Bahs uchun: Andijonni kim boy berdi? Bobur, uni elchiga ko'rsatgan beklar yoki Ali Do'st?", "en": "Discuss: who lost Andijan? Babur, the men who let the messenger see him, or Ali Dost?"},
+   "manba": "f. 53b-55b"}
+ ]
+}
