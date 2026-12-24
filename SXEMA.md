@@ -1,0 +1,123 @@
+# Bobur izidan: sxema
+
+**G'oya:** o'quvchi Bobur o'rnida qaror qiladi, keyin Bobur aslida nima qilganini manbasi bilan ko'radi.
+
+**Bitta sahna:** 5–8 daqiqa (mo'ljal, o'quvchida o'lchanmagan), 10 ta kadr.
+
+```mermaid
+flowchart LR
+  A[Xarita va rasm] --> B[Siz tanlaysiz]
+  B --> C[Taxmin: nima bo'lardi]
+  C --> D[Bobur nima qilgan + varaq]
+  D --> E[Tarixchi shubhasi]
+  E --> F[Sinov]
+  F --> G[Bahs savoli]
+```
+
+## 1. Kimga va qanday foyda
+
+| Kim | Qanday ishlatadi | Nima oladi |
+|---|---|---|
+| Tarix darsi | Ekranda birga o'tiladi, tanlovga sinf ovoz beradi, oxirida bahs | Sabab-oqibat, manbaga savol berish |
+| Ingliz tili darsi | Bitta voqea ikki darajada: A2 va B1. So'zni bossa, ma'nosi chiqadi | O'qish, 12 ta so'z, o'tgan zamonda hikoya |
+| Mustaqil o'rganuvchi | Telefonda, joyi saqlanadi | Andijon tarixini rasm va xarita orqali |
+
+## 2. Boblar va sahnalar
+
+Varaqlar [MANBALAR.md](MANBALAR.md) da.
+
+| No | Sahna | Tanlov | Yil | Holat |
+|---|---|---|---|---|
+| **Andijon** | | | | |
+| 1 | Mirzo darvozasi oldida | Qal'aga, tog'ga yoki kutish | 1494 | **Namuna tayyor** |
+| 2 | Andijon qo'ldan ketdi | Samarqandda qolish yoki qaytish | 1498 | Reja |
+| 3 | Andijonni qaytarish | Ali Do'stga ishonish yoki yo'q | 1499 | Reja |
+| **Samarqand** | | | | |
+| 4 | Yetti oylik qamal | Qishda turish yoki chekinish | 1497 | Reja |
+| 5 | Yuz kunlik podshoh | Och shaharda askarni qanday ushlash | 1497–98 | Reja |
+| 6 | Tungi narvonlar | Oz kishi bilan hujum yoki kutish | 1500 | Reja |
+| 7 | Tomdagi podshoh | Shaharni topshirish yoki turish | 1501 | Reja |
+
+Voqealar aralash yillarda, shuning uchun bosh sahifada yil bo'yicha yo'l chizig'i bo'ladi: 1, 4, 5, 2, 3, 6, 7.
+
+## 3. Tanlov qanday ishlaydi
+
+- Har sahnada bitta tanlov, 2–3 yo'l. Har birining foydasi ham, xavfi ham bor.
+- "Noto'g'ri tanlov" yo'q, ball berilmaydi. Ball faqat sinovda.
+- Tanlovdan keyin hikoya har doim haqiqiy tarixga qaytadi. Shu bilan sahnalar shoxlanib ketmaydi va tarix buzilmaydi.
+- "Boshqa yo'lni sinash" tugmasi bor.
+
+## 4. Fakt va o'yin qanday ajratiladi
+
+| | Fakt | O'yin |
+|---|---|---|
+| Ko'rinishi | Qog'oz rangli varaqcha | Yashil uzuq chiziqli ramka |
+| Yozuvi | "Boburnoma"da, varaq raqami, havola | "O'yin: bizning taxminimiz" |
+| Qoida | Varaq raqamisiz fakt chiqmaydi | Taxmin manbaga zid bo'lmaydi |
+
+Yana uch qoida:
+
+- Qayta aytilgan gap iqtibos deb ko'rsatilmaydi, ostida izohi bor.
+- Har sahnada "Tarixchi nimaga shubha qiladi" bo'limi bor.
+- Sinovda "Manbada bormi yoki faqat o'yindami?" savoli bor.
+
+## 5. Fayl va ma'lumot tuzilishi
+
+```
+index.html, uslub.css, sahna.js      umumiy dvijok
+malumot/xarita.json                  shaharlar va daryolar
+malumot/<sahna>.json                 bitta sahna = bitta fayl
+rasm/, shrift/
+```
+
+Yangi sahna asosan yangi JSON fayl va rasm. Hozir dvijok bitta sahnani ochadi, shahar sxemasi ham faqat Andijonniki. Bosh sahifa, sahna tanlash va Samarqand sxemasi 2-bosqichda qo'shiladi.
+
+| Maydon | Ma'nosi |
+|---|---|
+| `joylar` | Joy `id` lari |
+| `lugat` | So'z, o'zbekchasi, inglizcha izohi |
+| `kadrlar[].tur` | `matn`, `nuqtalar`, `tanlov`, `tarix`, `sinov`, `yakun` |
+| `kadrlar[].matn` | `uz`, `a2`, `b1` |
+| `kadrlar[].kamera` | Rasm yoki xaritaning ko'rinadigan qismi |
+| `kadrlar[].manba` | Varaq raqami |
+
+**"Tirik Andijon" bilan bog'lanish** (`tirik-andijon/malumot/obyektlar.json`, 24-dekabrda solishtirildi):
+
+| `id` | U yerda bormi |
+|---|---|
+| `andijon-arki` | Bor, bir xil |
+| `andijon-mirzo-darvozasi`, `andijon-namozgoh`, `andijon-chorbog`, `axsikent` | Yo'q, bizning taklif |
+
+U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta manbadan: Bobur "o'n ikkinchi yoshimda" deb yozgan, ya'ni 11 yosh to'lgan. Ikki saytda bir xil yozish kerak.
+
+## 6. Bosqichlar
+
+1. **Namuna** (hozir): 1-sahna, sxema, manbalar.
+2. **Andijon bobi:** 2 va 3-sahna, bosh sahifa, yo'l chizig'i.
+3. **Sinfda sinash:** bitta guruh, 1-sahna. Qayerda to'xtab qolishadi, nimani tushunmaydi.
+4. **Samarqand bobi:** 4–7-sahnalar.
+5. **O'qituvchi varag'i:** har sahnaga bir betlik dars rejasi va javoblar.
+
+## 7. Xavflar
+
+| Xavf | Chorasi |
+|---|---|
+| Rasm huquqi | Har rasmga havola va litsenziya; shubhali bo'lsa, almashtiriladi |
+| Faqat Beveridge tarjimasiga tayanish | Muhim jumlalar chig'atoycha matn bilan solishtiriladi, tarixchi ko'radi |
+| O'yin tarixni buzib ko'rsatishi | 4-bo'limdagi qoidalar |
+| Bobur o'zini oqlab yozgani | "Tarixchi shubhasi" bo'limi |
+| Sekin internet | Birinchi ochilish hozir 440 KB atrofida, chegara 600 KB |
+| Matn ko'payib ketishi | Bitta kadrda o'zbekcha 4 gapdan oshmaydi |
+
+## 8. Qachon sahna "tayyor" deyiladi
+
+- [ ] Har faktning varaq raqami bor va manbadan qayta o'qilgan
+- [ ] Har rasmning havolasi va litsenziyasi MANBALAR.md da
+- [ ] Uch matn bor: o'zbekcha, A2, B1
+- [ ] Taxmin va fakt ko'rinishidan ajraladi
+- [ ] 360, 390, 768, 1024, 1280, 1460 px da ko'rilgan, yozuv kesilmaydi
+- [ ] Boshidan oxirigacha o'tilgan, uchala tanlov va sinov ishlaydi
+- [ ] Haqiqiy telefonda ochilgan, ovoz eshitilgan
+- [ ] Tarixchi va ingliz tili o'qituvchisi ko'rgan
+
+**1-sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.

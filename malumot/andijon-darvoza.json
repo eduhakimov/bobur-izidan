@@ -1,0 +1,150 @@
+{
+ "id": "andijon-darvoza",
+ "bob": "andijon",
+ "joylar": ["andijon-arki", "andijon-mirzo-darvozasi", "andijon-namozgoh", "andijon-chorbog", "axsikent"],
+ "nom": {"uz": "Mirzo darvozasi oldida", "en": "At the Mirza's Gate"},
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {"nom": "The Bābur-nāma in English, tarj. A. S. Beveridge, 1922", "havola": "https://www.gutenberg.org/ebooks/44608", "litsenziya": "Jamoat mulki (AQSH)"}
+ },
+ "lugat": {
+  "ruler": {"uz": "hukmdor", "izoh": "a person who controls a country"},
+  "army": {"uz": "qo'shin", "izoh": "a large group of soldiers"},
+  "fort": {"uz": "qal'a", "izoh": "a strong place with high walls"},
+  "cliff": {"uz": "jar, tik qoya", "izoh": "a high place with a very steep side"},
+  "gate": {"uz": "darvoza", "izoh": "the door in a city wall"},
+  "reins": {"uz": "jilov", "izoh": "the straps you hold to control a horse"},
+  "tailor": {"uz": "tikuvchi", "izoh": "a person who makes clothes"},
+  "hills": {"uz": "tepaliklar, tog' etagi", "izoh": "high land, lower than mountains"},
+  "citadel": {"uz": "ark, ichki qal'a", "izoh": "the strongest part of a fort"},
+  "betray": {"uz": "xiyonat qilmoq", "izoh": "to help the enemy of a person who trusts you"},
+  "loyal": {"uz": "sodiq", "izoh": "always on somebody's side"},
+  "peace": {"uz": "sulh, tinchlik", "izoh": "the end of a war"}
+ },
+ "kadrlar": [
+  {"id": "boshi", "tur": "matn", "tasvir": "darvoza", "kamera": [60, 700, 900, 640],
+   "sarlavha": {"uz": "Siz 11 yoshdasiz. Endi mamlakat sizniki.", "en": "You are 11. The country is yours now."},
+   "matn": {
+    "uz": "1494-yil, iyun. Andijon. Otangiz halok bo'ldi, ikki qo'shin yaqinlashyapti. Saroy ahlining kimga sodiqligini bilmaysiz.",
+    "a2": "It is June 1494. You are in Andijan. Your father is dead. Two [[army|armies]] are coming. Who is your friend? You do not know.",
+    "b1": "It is June 1494, and you are in Andijan. Your father has just died and two [[army|armies]] are marching towards you. You cannot be sure which of his men are still [[loyal]]."},
+   "tugma": {"uz": "Voqeani boshlash", "en": "Start the story"}},
+
+  {"id": "vodiy", "tur": "matn", "tasvir": "xarita", "kamera": [420, 110, 480, 260], "nishon": ["andijon", "axsi", "margilon", "osh"],
+   "sarlavha": {"uz": "Farg'ona: kichik, ammo hammaga kerak", "en": "Farghana: small, but everyone wants it"},
+   "matn": {
+    "uz": "Umarshayx Mirzo Farg'onani Axsidan boshqarardi. O'g'li Bobur esa Andijonda edi. Vodiyni tog'lar o'raydi, faqat g'arb tomoni ochiq.",
+    "a2": "Babur's father, Umar Shaikh, is the [[ruler]] of Farghana. He lives in Akhsi. Babur lives in Andijan. There are mountains around the valley. Only the west is open.",
+    "b1": "Umar Shaikh, Babur's father, was the [[ruler]] of Farghana and governed it from Akhsi, while Babur stayed in Andijan. Mountains protect the valley on every side except the west."},
+   "manba": "f. 1b, 5"},
+
+  {"id": "qoshinlar", "tur": "matn", "tasvir": "xarita", "kamera": [40, 40, 880, 440], "nishon": ["andijon", "axsi", "toshkent", "oratepa", "xojand"], "yol": ["janub", "shimol"],
+   "sarlavha": {"uz": "Ikki qo'shin, ikkalasi ham qarindosh", "en": "Two armies, and both are family"},
+   "matn": {
+    "uz": "Samarqanddan amakisi Sulton Ahmad Mirzo, Toshkentdan tog'asi Sulton Mahmudxon yo'lga chiqdi. Ular Umarshayxdan ranjib, birga kelishgan edi.",
+    "a2": "One [[army]] comes from Samarkand. Babur's uncle Ahmad is its leader. One [[army]] comes from Tashkent. Babur's other uncle, Mahmud, is its leader. They are angry with his father.",
+    "b1": "Babur's uncle Sultan Ahmad was leading an [[army]] from Samarkand, and another uncle, Mahmud Khan, was coming from Tashkent. Both were angry with Umar Shaikh and had agreed to attack him together."},
+   "izoh": {"uz": "Yo'llar taxminiy: Bobur faqat \"daryoning janubi\" va \"shimoli\" deb yozgan.", "en": "The routes are approximate. Babur only says \"south\" and \"north\" of the river."},
+   "manba": "f. 6"},
+
+  {"id": "axsi", "tur": "matn", "tasvir": "xarita", "kamera": [408, 120, 240, 180], "nishon": ["axsi"], "zarba": "axsi",
+   "sarlavha": {"uz": "Jar yoqasidagi kaptarxona", "en": "The pigeon house on the cliff"},
+   "matn": {
+    "uz": "Axsi qal'asi chuqur jar ustida edi. Kaptarxona jarga quladi va Umarshayx u bilan birga halok bo'ldi. U hijriy hisobda 39 yoshda edi.",
+    "a2": "The [[fort]] of Akhsi is on a high [[cliff]]. Umar Shaikh is in his pigeon house. The house falls down the [[cliff]] and he dies. He is 39 years old.",
+    "b1": "The [[fort]] of Akhsi stood above a deep ravine. When the pigeon house on the edge of the [[cliff]] fell, Umar Shaikh fell with it and was killed. He was 39 by the lunar calendar."},
+   "iqtibos": {"asl": "Umar Shaikh Mīrzā flew, with his pigeons and their house, and became a falcon.", "uz": "Bobur otasining o'limini shunday yozadi: Umarshayx kaptarlari va kaptarxonasi bilan uchib, lochin bo'ldi."},
+   "manba": "f. 6b"},
+
+  {"id": "rasm", "tur": "nuqtalar", "tasvir": "darvoza", "kamera": [0, 0, 1000, 1563], "butun": true,
+   "sarlavha": {"uz": "Xabar yetib keldi. Rasmni o'rganing", "en": "The news arrives. Look at the picture"},
+   "matn": {
+    "uz": "Bobur Chorbog'da edi. Xabarni eshitib darhol otlandi va qal'aga yo'l oldi. Rasmdagi uch belgini bosing.",
+    "a2": "Babur is in a garden outside the [[fort]]. He hears the news and gets on his horse. He rides to the [[gate]]. Tap the three marks on the picture.",
+    "b1": "Babur was staying in a garden outside the walls. As soon as he heard the news, he mounted his horse and rode to the [[gate]]. Tap the three marks to study the picture."},
+   "nuqtalar": [
+    {"joy": [205, 760], "kamera": [150, 690, 560, 480], "nom": {"uz": "Otdagi odam", "en": "The rider"},
+     "matn": {"uz": "Bu Bobur. Rassom uni mo'ylovli katta odam qilib chizgan, aslida u 11 yoshda edi. Rasm voqeadan 104 yil keyin, 1598-yilda ishlangan.",
+      "a2": "This is Babur. In the picture he is a man. But he was only 11! The artist painted this in 1598, 104 years later.",
+      "b1": "This is Babur, shown as a grown man with a moustache, although he was only 11. The artist painted the scene in 1598, 104 years after it happened."}},
+    {"joy": [350, 520], "kamera": [30, 270, 700, 500], "nom": {"uz": "Yozuv", "en": "The writing"},
+     "matn": {"uz": "Bu \"Boburnoma\"ning forscha tarjimasi. Oxirgi qatorlarda aynan shu lahza bor: seshanba, ramazonning beshinchisi, xabar Andijonga yetdi.",
+      "a2": "This is Babur's book in Persian. The last lines tell this story: the news came to Andijan on a Tuesday.",
+      "b1": "This is a Persian translation of Babur's memoir. The last lines describe this very moment: the news reached Andijan on Tuesday, the fifth of Ramadan."}},
+    {"joy": [890, 170], "kamera": [520, 20, 480, 420], "nom": {"uz": "Darvoza", "en": "The gate"},
+     "matn": {"uz": "Mirzo darvozasi shunday tasvirlangan. Bu Andijonning aniq ko'rinishi emas: rassom Hindistonda, saroy ustaxonasida ishlagan.",
+      "a2": "This is the Mirza's [[gate]]. It is not a real picture of Andijan. The artist worked in India.",
+      "b1": "This is how the artist imagined the Mirza's [[gate]]. It is not a reliable view of Andijan, because he worked at the Mughal court in India."}}],
+   "manba": "f. 15b-16"},
+
+  {"id": "tanlov", "tur": "tanlov", "tasvir": "sxema", "kamera": [110, 40, 900, 760], "otliq": "darvoza",
+   "sarlavha": {"uz": "Onangizning tog'asi otingiz jilovidan ushladi", "en": "Your mother's uncle takes the reins"},
+   "matn": {
+    "uz": "Sherim Tag'oyi shivirlaydi: \"Beklar sizni Ahmad Mirzoga topshirishi mumkin. O'zgand tog'lariga ketaylik.\" Siz nima qilasiz?",
+    "a2": "Sherim Taghai takes the [[reins]]. He is afraid. \"The men in the [[fort]] can give you to Ahmad. Come with me to the [[hills]].\" What do you do?",
+    "b1": "Sherim Taghai seizes the [[reins]] of your horse. He fears that the men in the [[fort]] will [[betray]] you to Sultan Ahmad, and he wants to take you to the [[hills]] near Uzgen. What will you do?"},
+   "izoh": {"uz": "Sherimning so'zlari qayta hikoya qilingan. Bobur uning gapini emas, o'yini yozgan.", "en": "These are not Sherim's real words. Babur wrote down what Sherim thought, not what he said."},
+   "variantlar": [
+    {"id": "qala", "yol": "qala", "nom": {"uz": "Qal'aga kiraman", "en": "Enter the fort"},
+     "natija": {"uz": "Poytaxt siz bilan qoladi. Lekin ichkarida kim sodiq ekanini hali bilmaysiz. Beklar chindan qo'rqib qolgan bo'lsa, qochishga yo'l yo'q.",
+      "a2": "You are in your capital. That is good. But who is [[loyal]]? You do not know. If the men are bad, you cannot run away.",
+      "b1": "You keep your capital, but you still do not know who is [[loyal]]. If the men inside decide to [[betray]] you, there will be no way out."}},
+    {"id": "tog", "yol": "tog", "nom": {"uz": "Tog'larga ketaman", "en": "Ride to the hills"},
+     "natija": {"uz": "Hozircha xavfsizsiz. Lekin Andijon hukmdorsiz qoldi. Sherim panoh deb bilgan tog'alardan biri Mahmudxon esa ayni damda sizga qarshi kelyapti.",
+      "a2": "You are safe today. But Andijan has no [[ruler]] now. And there is a problem: your uncle Mahmud is not a friend. His [[army]] is coming too.",
+      "b1": "You are safe for now, but Andijan has been left without a [[ruler]]. There is another problem: Mahmud Khan, one of the uncles who might protect you, is attacking your country himself."}},
+    {"id": "kut", "yol": "kut", "nom": {"uz": "Kutaman, avval odam yuboraman", "en": "Wait and send a messenger"},
+     "natija": {"uz": "Beklarning niyatini bilib olasiz. Lekin vaqt ketadi, devor tashqarisida esa sizni himoya qiladigan qo'shin yo'q.",
+      "a2": "Now you can learn what the men in the [[fort]] think. But you lose time. And you are outside, without an [[army]].",
+      "b1": "You may find out what the men inside are planning. However, you lose precious time, and outside the walls you have no [[army]] to defend you."}}],
+   "manba": "f. 15b-16"},
+
+  {"id": "tarix", "tur": "tarix", "tasvir": "sxema", "kamera": [110, 40, 900, 760], "otliq": "tarix",
+   "sarlavha": {"uz": "Bobur nima qilgan", "en": "What Babur did"},
+   "matn": {
+    "uz": "U avval Sherim bilan ketdi. Namozgohga yetay deganda qal'adan Xo'ja Muhammad tikuvchi yetib keldi. U otasining eski xizmatkori edi. U qo'rquvni tarqatdi va Boburni arkka olib kirdi.",
+    "a2": "First, Babur went with Sherim. They were near the praying place. Then a man came from the [[fort]]. He was Khwaja Muhammad, a [[tailor]] and an old servant of Babur's father. He said there was no danger. Babur went back to the [[citadel]].",
+    "b1": "At first Babur let Sherim lead him away. Near the praying place they were stopped by Khwaja Muhammad, a [[tailor]] who had served Babur's father for years. The men in the [[fort]] had sent him. He calmed their fears and brought Babur back to the [[citadel]]."},
+   "iqtibos": {"asl": "He dispelled our fears and … took me with him into the citadel", "uz": "U ko'nglimizdagi qo'rquvni tarqatdi va meni o'zi bilan arkka olib kirdi (mazmuni)."},
+   "manba": "f. 16-16b",
+   "tarixchi": {"uz": "Bu voqeani faqat Boburning o'zi hikoya qiladi va u buni ancha keyin yozgan. Sherim keyinroq, 1501-yilda uni tashlab ketgan. Shuning uchun Bobur uni xolis eslaganmi, aniq ayta olmaymiz.",
+     "a2": "We know this story only from Babur. He wrote it many years later. In 1501 Sherim left him in a hard time. So is Babur fair to Sherim? We cannot be sure.",
+     "b1": "In this scene we rely on Babur alone, and he was writing many years later. In 1501 Sherim abandoned him, so we cannot be sure that Babur's picture of him is completely fair."}},
+
+  {"id": "keyin", "tur": "matn", "tasvir": "quva", "kamera": [0, 640, 900, 700],
+   "sarlavha": {"uz": "Quva ko'prigida qo'shin to'xtadi", "en": "The army stops at the Quva bridge"},
+   "matn": {
+    "uz": "Beklar devorlarni mustahkamladi. Samarqand qo'shini Quvada torayib qolgan ko'prikda ot va tuyalarini yo'qotdi, so'ng otlarga o'lat tegdi. Andijonliklar ham taslim bo'lmadi. Oxirida sulh tuzildi.",
+    "a2": "The men in Andijan made the walls strong. The [[army]] from Samarkand came to Quva. There was only one bridge. Many horses and camels fell into the water. Then other horses became ill and died. The two sides made [[peace]].",
+    "b1": "Babur's men strengthened the walls and prepared to fight. At Quva, the Samarkand [[army]] crowded onto a single bridge, and many horses and camels were lost in the water. Disease then killed more horses. In the end the two sides agreed on [[peace]]."},
+   "manba": "f. 16b-17"},
+
+  {"id": "sinov", "tur": "sinov", "tasvir": "darvoza", "kamera": [0, 640, 1000, 760],
+   "sarlavha": {"uz": "Nima esda qoldi?", "en": "What do you remember?"},
+   "savollar": [
+    {"tur": "bitta", "savol": {"uz": "Bobur otining jilovidan kim ushladi?", "en": "Who took the reins of Babur's horse?"},
+     "javob": 1, "variant": [{"uz": "Xo'ja Muhammad tikuvchi", "en": "Khwaja Muhammad, the tailor"}, {"uz": "Sherim Tag'oyi", "en": "Sherim Taghai"}, {"uz": "Sulton Ahmad Mirzo", "en": "Sultan Ahmad"}],
+     "izoh": {"uz": "Sherim uni O'zgand tomonga olib ketmoqchi edi.", "en": "Sherim wanted to take him to the hills near Uzgen."}},
+    {"tur": "tartib", "savol": {"uz": "Voqealarni tartib bilan bosing", "en": "Tap the events in the right order"},
+     "variant": [{"uz": "Umarshayx Axsida halok bo'ldi", "en": "Umar Shaikh died in Akhsi"}, {"uz": "Xabar Andijonga yetdi", "en": "The news reached Andijan"}, {"uz": "Sherim otni Namozgohga burdi", "en": "Sherim turned the horse away"}, {"uz": "Tikuvchi yetib keldi", "en": "The tailor arrived"}, {"uz": "Bobur arkka kirdi", "en": "Babur entered the citadel"}],
+     "aralash": [3, 0, 4, 2, 1],
+     "izoh": {"uz": "Otasi dushanba kuni halok bo'lgan, xabar seshanba kuni yetib kelgan.", "en": "His father died on a Monday. The news came on Tuesday."}},
+    {"tur": "saralash", "savol": {"uz": "Bu tarixiy manbada bormi yoki o'yindami?", "en": "Is it in the source, or only in the game?"},
+     "yorliq": [{"uz": "Manbada bor", "en": "In the source"}, {"uz": "Faqat o'yinda", "en": "Only in the game"}],
+     "variant": [{"uz": "Bobur Namozgoh yaqinidan qaytdi", "en": "Babur turned back near the praying place", "j": 0}, {"uz": "Bobur o'zi qal'aga elchi yubordi", "en": "Babur sent a messenger to the fort", "j": 1}, {"uz": "Beklar qal'adan odam jo'natdi", "en": "The men in the fort sent a man to Babur", "j": 0}],
+     "izoh": {"uz": "Elchi yuborish bizning taxminimiz edi. Manbada odamni beklar yuborgan.", "en": "Sending a messenger was our idea. In the source, the men in the fort sent the tailor."}},
+    {"tur": "bitta", "savol": {"uz": "\"Loyal\" so'zining ma'nosi qaysi?", "en": "What does \"loyal\" mean?"},
+     "javob": 2, "variant": [{"uz": "qo'rqoq", "en": "afraid of everything"}, {"uz": "boy", "en": "very rich"}, {"uz": "sodiq", "en": "always on somebody's side"}],
+     "izoh": {"uz": "Loyal: sodiq. Tikuvchi Boburning otasiga sodiq edi.", "en": "The tailor was loyal to Babur's father."}}
+   ]},
+
+  {"id": "yakun", "tur": "yakun", "tasvir": "xarita", "kamera": [420, 110, 480, 260], "nishon": ["andijon"],
+   "sarlavha": {"uz": "Andijon saqlab qolindi. Hozircha.", "en": "Andijan is safe. For now."},
+   "matn": {
+    "uz": "To'rt yil o'tib Bobur Andijonni boy beradi, uni qal'aga chaqirgan Xo'ja Qozi esa ark darvozasida osiladi. Bu keyingi sahnada.",
+    "a2": "Four years later Babur loses Andijan. The enemy kills Khwaja Qazi, the man who helped him. That is the next story.",
+    "b1": "Four years later Babur will lose Andijan, and Khwaja Qazi, who had called him back to the [[fort]], will be hanged at the [[gate]] of the [[citadel]]. That is the next scene."},
+   "bahs": {"uz": "Bahs uchun: Sherim xato qildimi yoki o'sha paytdagi ma'lumotga ko'ra to'g'ri ish tutdimi?", "en": "Discuss: was Sherim wrong, or was his plan sensible with the information he had?"},
+   "manba": "f. 53b-54"}
+ ]
+}
