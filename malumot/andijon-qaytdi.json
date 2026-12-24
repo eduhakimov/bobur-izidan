@@ -1,0 +1,169 @@
+{
+ "id": "andijon-qaytdi",
+ "bob": "andijon",
+ "joylar": ["andijon-arki"],
+ "nom": {"uz": "Andijonni qaytarish", "en": "Taking Andijan back"},
+ "asosiy_manba": "beveridge",
+ "manbalar": {
+  "beveridge": {"nom": "A. S. Beveridge. The Bābur-nāma in English, 1922", "havola": "https://www.gutenberg.org/ebooks/44608", "litsenziya": "Jamoat mulki (AQSH)"}
+ },
+ "tasvirlar": {
+  "xarita": {"tur": "xarita", "fayl": "xarita", "olcham": 0.5,
+   "yollar": [
+    {"id": "kecha", "rang": "#e9b44c", "d": "M84 462C130 452 170 412 222 398C330 402 440 368 508 344"},
+    {"id": "isyon", "rang": "#f0603a", "d": "M684 240C664 272 634 296 602 304"}],
+   "izlar": {
+    "kel": "M84 462C130 452 170 412 222 398C330 402 440 368 508 344",
+    "kir": "M508 344C525 338 542 331 556 323",
+    "qayt": "M508 344C480 356 455 370 422 380",
+    "elchi": "M508 344C530 352 558 342 562 326C545 318 520 328 508 344"},
+   "chiziq": {"bor": "M508 344C525 338 542 331 556 323"}},
+  "darvoza": {"tur": "rasm", "fayl": "rasm/margilon-1590.webp", "eni": 1000, "boyi": 1739,
+   "izoh": {"uz": "Bobur Marg'ilon qal'asida Ali Do'stni qabul qilyapti. \"Boburnoma\" miniatyurasi, taxminan 1590-yil.", "en": "Babur receives Ali Dost at the fort of Margilan. Baburnama miniature, about 1590."}},
+  "nosirbek": {"tur": "rasm", "fayl": "rasm/nosirbek-1590.webp", "eni": 596, "boyi": 1024,
+   "izoh": {"uz": "Oldinda Bobur Nosirbek bilan ko'rishyapti. \"Boburnoma\" miniatyurasi, taxminan 1590-yil.", "en": "In front, Babur greets Nasir Beg. Baburnama miniature, about 1590."}}
+ },
+ "lugat": {
+  "homeless": {"uz": "boshpanasiz", "izoh": "with no place to live"},
+  "betray": {"uz": "xiyonat qilmoq", "izoh": "to hurt a person who trusted you"},
+  "offer": {"uz": "taklif qilmoq", "izoh": "to say that you will give something"},
+  "trust": {"uz": "ishonmoq", "izoh": "to believe that a person is honest"},
+  "forgive": {"uz": "kechirmoq", "izoh": "to stop being angry with a person"},
+  "terms": {"uz": "shartlar", "izoh": "the things two sides agree on"},
+  "bow": {"uz": "ta'zim qilmoq", "izoh": "to show respect with your head or body"},
+  "rebel": {"uz": "isyonchi", "izoh": "a person who fights against their ruler"},
+  "cruel": {"uz": "zolim", "izoh": "very unkind, happy to hurt people"},
+  "ferry": {"uz": "kechuv qayig'i", "izoh": "a boat that takes people across a river"},
+  "regain": {"uz": "qaytarib olmoq", "izoh": "to get something back"},
+  "belongings": {"uz": "mol-mulk, buyumlar", "izoh": "the things that you own"}
+ },
+ "kadrlar": [
+  {"id": "boshi", "tur": "matn", "tasvir": "xarita", "kamera": [0, 290, 290, 220], "nishon": ["oratepa", "xojand"], "zarba": "oratepa",
+   "sarlavha": {"uz": "Siz 16 yoshdasiz. Boradigan joyingiz yo'q.", "en": "You are 16. You have nowhere to go."},
+   "matn": {
+    "uz": "1499-yil yozi. Samarqand ham, Andijon ham qo'ldan ketgan. Xo'jandliklar sizni yarim yil boqdi, u yerga yana borishga yuzingiz chidamaydi. O'ratepa janubidagi yaylovda nima qilishni bilmay turibsiz.",
+    "a2": "It is the summer of 1499. You lost Samarkand and Andijan. The people of Khujand fed you for half a year, and you do not want to ask them again. You are [[homeless]] in the hills south of Uratepa.",
+    "b1": "It is the summer of 1499. Both Samarkand and Andijan are gone. The people of Khujand supported you for half a year, and you are ashamed to go back. Now you are [[homeless]] in the summer pastures south of Uratepa."},
+   "iqtibos": {"asl": "To what home to go? For what gain to stay?", "uz": "Qaysi uyga boray? Nima ilinjida qolay? (mazmuni)"},
+   "manba": "f. 59b-60",
+   "tugma": {"uz": "Voqeani boshlash", "en": "Start the story"}},
+
+  {"id": "xat", "tur": "matn", "tasvir": "xarita", "kamera": [0, 210, 700, 290], "nishon": ["oratepa", "xojand", "margilon"], "ost": ["margilon"], "zarba": "margilon",
+   "sarlavha": {"uz": "Xat keldi. Sizni sotgan odamdan", "en": "A letter from the man who gave up your city"},
+   "matn": {
+    "uz": "Kechga yaqin vodiyda bir otliq ko'rindi. U Ali Do'stdan xat keltirdi. Andijonni isyonchilarga topshirgan o'sha Ali Do'st endi kechirim so'rayapti va Marg'ilonni bermoqchi.",
+    "a2": "In the afternoon a man on a horse brings a letter. It is from Ali Dost. Last year he gave Andijan to your enemies. Now he says sorry. He [[offer|offers]] you the town of Margilan.",
+    "b1": "Late in the afternoon a rider brings a letter from Ali Dost, the man who [[betray|betrayed]] you by surrendering Andijan. He asks you to [[forgive]] him, and [[offer|offers]] you Margilan."},
+   "iqtibos": {"asl": "Although many great misdeeds have had their rise in me", "uz": "Mendan ko'p katta gunohlar o'tgan bo'lsa ham (mazmuni)"},
+   "manba": "f. 60-60b"},
+
+  {"id": "yol", "tur": "matn", "tasvir": "xarita", "kamera": [0, 210, 700, 290], "nishon": ["oratepa", "xojand", "margilon"], "ost": ["margilon"], "yol": ["kecha"],
+   "sarlavha": {"uz": "Uch kecha, ikki kun ot ustida", "en": "Three nights and two days on horseback"},
+   "matn": {
+    "uz": "O'ylab o'tirmadingiz. Quyosh botayotgan edi, shu zahoti yo'lga chiqdingiz. Yo'l taxminan 200 km. Faqat bir marta, Tangob qishlog'ida to'xtab, otlarga yem berdingiz.",
+    "a2": "You do not stop to think. The sun is going down, but you leave at once. The road is about 200 kilometres long. You stop only once, to give the horses food and rest.",
+    "b1": "You leave at sunset without stopping to think. The road is about 200 kilometres long, and you make only one real stop, at a village called Tang-ab, to rest and feed the horses."},
+   "izoh": {"uz": "Yo'l taxminiy: kitobda faqat Tangob nomi aytilgan, uning aniq o'rni noma'lum.", "en": "The route is approximate. The book names only Tang-ab, and we do not know exactly where it was."},
+   "manba": "f. 60b"},
+
+  {"id": "tanlov", "tur": "tanlov", "tasvir": "xarita", "kamera": [385, 140, 375, 280], "nishon": ["margilon", "andijon", "axsi"], "chap": ["andijon"], "otliq": true, "boshlanish": [["kel", 0, 1500]],
+   "sarlavha": {"uz": "Ali Do'stga ishonasizmi?", "en": "Do you trust Ali Dost?"},
+   "matn": {
+    "uz": "Tong otmoqda, Marg'ilonga oz qoldi. Beklaringiz xavotirda: \"Oramizda na elchi yurdi, na shart tuzildi. Nimaga ishonib ketyapmiz?\" Bu tuzoq bo'lishi mumkin. Nima qilasiz?",
+    "a2": "It is almost morning. Margilan is near. Your men are afraid: \"We have no [[terms]] with Ali Dost. Why do we [[trust]] him?\" It may be a trap. What do you do?",
+    "b1": "Dawn is near and Margilan is only a few kilometres away. Your men are worried: no messengers have gone between you, and no [[terms]] have been agreed. Why should you [[trust]] him? It could be a trap."},
+   "variantlar": [
+    {"id": "kir", "nom": {"uz": "Marg'ilonga boraman", "en": "Go on to Margilan"},
+     "natija": {"uz": "Tezlik siz tomonda: dushman hali sizni kutmayapti. Lekin Ali Do'st yolg'on yozgan bo'lsa, 240 kishi bilan begona devor tagida qolasiz.",
+      "a2": "You are fast, and your enemies do not know that you are here. But if the letter is a lie, you are under a strong wall with only 240 men.",
+      "b1": "Speed is on your side, because your enemies do not expect you. But if the letter is a lie, you will be trapped under a strong wall with only 240 men."}},
+    {"id": "qayt", "nom": {"uz": "Orqaga qaytaman", "en": "Turn back"},
+     "natija": {"uz": "Tuzoqqa tushmaysiz. Lekin otlar ham, odamlar ham holdan toygan. Qaytadigan uyingiz esa yo'q.",
+      "a2": "Nobody can catch you in Margilan now. But your horses and your men are very tired. And you have no home to go to.",
+      "b1": "You avoid a possible trap. However, your men and horses are exhausted, and there is no home waiting for you behind."}},
+    {"id": "elchi", "nom": {"uz": "Avval elchi yuboraman", "en": "Send a messenger first"},
+     "natija": {"uz": "Shartni oldindan bilib olasiz. Lekin elchi borib kelguncha kun yorishadi, sizni ko'rib qolishadi. Dushman ham xabar topishi mumkin.",
+      "a2": "First you want to know the [[terms]]. That is careful. But soon it is day, and people can see you. Your enemies may hear about you.",
+      "b1": "You will know the [[terms]] before you risk anything. But the sun will be up by then, and news of you may reach your enemies."}}],
+   "manba": "f. 60b-61"},
+
+  {"id": "tarix", "tur": "tarix", "tasvir": "xarita", "kamera": [385, 140, 375, 280], "nishon": ["margilon", "andijon", "axsi"], "chap": ["andijon"], "otliq": true, "yurish": [["kel", 0, 0], ["bor", 0, 2600]], "qizil": ["bor"],
+   "sarlavha": {"uz": "Bobur nima qilgan", "en": "What Babur did"},
+   "matn": {
+    "uz": "U beklar haq deb bildi, lekin kech edi: qaytishga na kuch, na joy bor. Yo'lida davom etdi. Ali Do'st yopiq darvoza ortidan shart so'radi, kelishgach ochdi. Bobur 240 kishi bilan ichkariga kirdi.",
+    "a2": "He thought his men were right. But it was too late: they were tired and had nowhere to go. He went on. Ali Dost stood behind the closed gate and asked for [[terms]]. Babur said yes, and the gate opened. He had 240 men.",
+    "b1": "He agreed that the fear was reasonable, but it had come too late: nobody had the strength to go back, and there was nowhere to go. He rode on. Ali Dost asked for [[terms]] from behind the closed gate, and opened it when they were agreed. Babur entered with 240 men."},
+   "iqtibos": {"asl": "how could return be made? and, if made, where were we to go?", "uz": "Qanday qaytamiz? Qaytsak ham, qayerga boramiz? (mazmuni)"},
+   "manba": "f. 61"},
+
+  {"id": "rasm", "tur": "nuqtalar", "tasvir": "darvoza", "kamera": [0, 95, 840, 1530], "butun": true,
+   "sarlavha": {"uz": "Rassom bu uchrashuvni qanday ko'rgan?", "en": "How did an artist see this meeting?"},
+   "matn": {
+    "uz": "Bu miniatyura voqeadan taxminan 90 yil keyin ishlangan. Uchta belgini bosib, rasmni kitob bilan solishtiring.",
+    "a2": "An artist painted this about 90 years later. Tap the three marks. Is the picture the same as the book?",
+    "b1": "This miniature was painted about ninety years after the event. Tap the three marks and compare the picture with the book."},
+   "nuqtalar": [
+    {"joy": [240, 1090], "kamera": [20, 1040, 560, 540], "nom": {"uz": "Darvoza", "en": "The gate"},
+     "matn": {"uz": "Otliqlar darvozaga yetgan, eshik ochiq. Kitobda esa Ali Do'st avval darvozani yopiq tutib, shart so'ragan.",
+      "a2": "Men on horses are at the gate, and the door is open. In the book the gate was closed first, and Ali Dost asked for [[terms]].",
+      "b1": "Riders have reached the gate, and the door stands open. In the book, Ali Dost first kept it closed and asked for [[terms]]."}},
+    {"joy": [130, 400], "kamera": [20, 380, 460, 460], "nom": {"uz": "Qo'li boshida", "en": "Hand on his head"},
+     "matn": {"uz": "Bu odam taxt oldida qo'lini boshiga qo'ygan. Kitobda Ali Do'st Boburga ta'zim qilgani yozilgan, balki bu o'shadir. Rasmda ismi yozilmagan.",
+      "a2": "This man has his hand on his head in front of the king. In the book Ali Dost [[bow|bows]] to Babur. Maybe this is Ali Dost, but there is no name in the picture.",
+      "b1": "This man raises a hand to his head before the king. The book says that Ali Dost [[bow|bowed]] to Babur, so this may be him, but the picture gives no name."}},
+    {"joy": [880, 440], "kamera": [480, 260, 340, 460], "nom": {"uz": "Taxt", "en": "The throne"},
+     "matn": {"uz": "Bobur oltin taxtda o'tiribdi. Kitobda esa ta'zim ikki darvoza orasida bo'lgan, Bobur uch kecha yo'l yurib kelgan edi. Taxtni rassom o'zi qo'shgan bo'lsa kerak.",
+      "a2": "Babur sits on a gold throne. But in the book they met between two gates, after three nights on the road. The artist probably added the throne.",
+      "b1": "Babur sits on a golden throne. In the book, however, they met between two gates after three nights on the road. The throne was probably the artist's own idea."}}],
+   "manba": "f. 61"},
+
+  {"id": "qozgolon", "tur": "matn", "tasvir": "xarita", "kamera": [450, 130, 330, 260], "nishon": ["margilon", "axsi", "andijon"], "yol": ["isyon"],
+   "sarlavha": {"uz": "Odamlar isyonchilarga qarshi turdi", "en": "The people turn against the rebels"},
+   "matn": {
+    "uz": "Uzun Hasan va Tanbal Marg'ilonga qo'shin tortdi, lekin qal'aga yaqinlasha olmadi. Zulmdan charchagan qishloq va tog' aholisi Bobur tomonga o'tdi. Axsida odamlar tayoq ko'tarib, isyonchilarni arkka qamab qo'ydi.",
+    "a2": "The [[rebel|rebels]] came to Margilan, but they could not take it. They were [[cruel]], so people in the villages and hills came to help Babur. In Akhsi people took sticks and fought the [[rebel|rebels]]. Men who came to help them by [[ferry]] were caught on the river.",
+    "b1": "The [[rebel|rebels]] marched on Margilan but could not get near the fort. Their rule had been [[cruel]], so villagers and hill people joined Babur. In Akhsi a crowd with clubs drove them into the citadel, and the men sent to help by [[ferry]] were caught on the river."},
+   "manba": "f. 61-63"},
+
+  {"id": "andijon", "tur": "matn", "tasvir": "nosirbek", "kamera": [48, 480, 490, 500],
+   "sarlavha": {"uz": "Andijon yana sizniki", "en": "Andijan is yours again"},
+   "matn": {
+    "uz": "Andijondagi Nosirbek isyonchilar yutqazganini tushundi. Darvozani ularga yopib, Boburga odam yubordi. Bobur quyosh chiqqanda Marg'ilondan yo'lga chiqib, tushda Andijonga kirdi.",
+    "a2": "Nasir Beg was in Andijan. He understood that the [[rebel|rebels]] had lost. He closed the gates to them and sent a man to Babur. Babur left Margilan in the morning. At midday he was in Andijan!",
+    "b1": "Nasir Beg, who held Andijan for the [[rebel|rebels]], saw that their cause was lost. He shut the gates against them and sent for Babur, who left Margilan at sunrise and had [[regain|regained]] Andijan by midday."},
+   "iqtibos": {"asl": "my father's country, lost to me for two years, was regained", "uz": "Ikki yildan beri qo'ldan ketgan otam mulki qaytdi (mazmuni)."},
+   "manba": "f. 63-63b",
+   "tarixchi": {"uz": "Bobur \"ikki yil\" deydi. Tarjimonning hisobicha, u Andijonda ikki yilcha bo'lmagan, lekin shahar undan 16 oydan kamroq ketgan. Yil ham chalkash: tarjimada 1498 deb bosilgan, kitobdagi hijriy sana (904-yil zulqa'da) esa 1499-yil yoziga to'g'ri keladi.",
+    "a2": "Babur says \"two years\". The translator counted again: he was away for about two years, but he lost the city for less than 16 months. The year is also a problem. The translation says 1498, but the Islamic date in the book is the summer of 1499.",
+    "b1": "Babur says \"two years\". According to the translator, he had been away for about two years, but had lost power for less than sixteen months. The printed year, 1498, is also doubtful: the Islamic date in the text falls in the summer of 1499."}},
+
+  {"id": "sinov", "tur": "sinov", "tasvir": "nosirbek", "kamera": [48, 480, 490, 500],
+   "sarlavha": {"uz": "Nima esda qoldi?", "en": "What do you remember?"},
+   "savollar": [
+    {"tur": "bitta", "savol": {"uz": "Nega Bobur orqaga qaytmadi?", "en": "Why did Babur not turn back?"},
+     "javob": 1, "variant": [{"uz": "Ali Do'stga to'liq ishongan edi", "en": "He fully trusted Ali Dost"}, {"uz": "Kuch qolmagan, boradigan joy ham yo'q edi", "en": "They were tired and had nowhere to go"}, {"uz": "Marg'ilonni ko'p askar kutayotgan edi", "en": "A big army was waiting for him in Margilan"}],
+     "izoh": {"uz": "U beklarning xavotirini o'rinli deb yozgan, faqat kech aytildi degan.", "en": "He wrote that his men were right to worry, but too late."}},
+    {"tur": "tartib", "savol": {"uz": "Voqealarni tartib bilan bosing", "en": "Tap the events in the right order"},
+     "variant": [{"uz": "Ali Do'st xat yubordi", "en": "Ali Dost sent a letter"}, {"uz": "Bobur uch kecha yo'l yurdi", "en": "Babur rode for three nights"}, {"uz": "Marg'ilon darvozasi ochildi", "en": "The gate of Margilan opened"}, {"uz": "Axsida xalq qo'zg'oldi", "en": "The people of Akhsi fought the rebels"}, {"uz": "Bobur Andijonga kirdi", "en": "Babur entered Andijan"}],
+     "aralash": [3, 1, 4, 0, 2],
+     "izoh": {"uz": "Avval Marg'ilon, keyin xalq yordami, oxirida Andijon.", "en": "First Margilan, then help from the people, and then Andijan."}},
+    {"tur": "saralash", "savol": {"uz": "Bu tarixiy manbada bormi yoki o'yindami?", "en": "Is it in the source, or only in the game?"},
+     "yorliq": [{"uz": "Manbada bor", "en": "In the source"}, {"uz": "Faqat o'yinda", "en": "Only in the game"}],
+     "variant": [{"uz": "Ali Do'st yopiq darvoza ortidan shart so'radi", "en": "Ali Dost asked for terms behind a closed gate", "j": 0}, {"uz": "Bobur avval elchi yubordi", "en": "Babur sent a messenger first", "j": 1}, {"uz": "Nosirbek isyonchilarga darvozani yopdi", "en": "Nasir Beg closed the gates to the rebels", "j": 0}],
+     "izoh": {"uz": "Elchi yuborish bizning taxminimiz edi.", "en": "Sending a messenger first was our idea."}},
+    {"tur": "bitta", "savol": {"uz": "\"Trust\" so'zining ma'nosi qaysi?", "en": "What does \"trust\" mean?"},
+     "javob": 2, "variant": [{"uz": "kechirmoq", "en": "to stop being angry with a person"}, {"uz": "ta'zim qilmoq", "en": "to show respect with your body"}, {"uz": "ishonmoq", "en": "to believe that a person is honest"}],
+     "izoh": {"uz": "Trust: ishonmoq. Beklar Ali Do'stga ishonmagan edi.", "en": "Babur's men did not trust Ali Dost."}}
+   ]},
+
+  {"id": "yakun", "tur": "yakun", "tasvir": "xarita", "kamera": [560, 130, 380, 260], "nishon": ["andijon", "ozgand", "osh"], "chap": ["ozgand"], "zarba": "andijon",
+   "sarlavha": {"uz": "Bitta shoshqaloq buyruq", "en": "One order, given too fast"},
+   "matn": {
+    "uz": "Taslim bo'lgan askarlar oldin Bobur odamlarini talagan edi. Bobur \"kim o'z molini tanisa, qaytarib olsin\" deb buyurdi. Askarlar qo'rqib, O'zgandga, Tanbal tomonga ketdi. Keyin u bu buyruq Andijonni ikkinchi marta yo'qotishiga sabab bo'lganini yozgan.",
+    "a2": "Some soldiers were with the [[rebel|rebels]] before. They had taken [[belongings]] from Babur's people. Babur said: \"Take back your things!\" The soldiers were afraid. They went to Uzgen and joined his enemy, Tambal. Later Babur wrote that because of this order he lost Andijan again.",
+    "b1": "Soldiers who had served the [[rebel|rebels]] had robbed Babur's followers. He ordered that people could take back their own [[belongings]]. Afraid, the soldiers left for Uzgen and joined his enemy, Tambal. Babur later wrote that this order caused him to lose Andijan a second time."},
+   "iqtibos": {"asl": "it was a little hasty", "uz": "Biroz shoshqaloqlik bo'ldi (mazmuni)."},
+   "bahs": {"uz": "Bahs uchun: sizni sotgan odam kechirim so'rasa, unga yana ishonarmidingiz? Buyruq adolatli edimi yoki shoshqaloqmi?", "en": "Discuss: would you trust a person who betrayed you and then said sorry? Was Babur's order fair, or too fast?"},
+   "manba": "f. 64-64b"}
+ ]
+}

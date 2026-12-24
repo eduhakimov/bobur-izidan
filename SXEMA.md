@@ -31,7 +31,7 @@ Varaqlar [MANBALAR.md](MANBALAR.md) da.
 | **Andijon** | | | | |
 | 1 | Mirzo darvozasi oldida | Qal'aga, tog'ga yoki kutish | 1494 | **Tayyor** |
 | 2 | Andijon qo'ldan ketdi | Samarqandda qolish, hammani olib qaytish yoki askarni bo'lish | 1498 | **Tayyor** |
-| 3 | Andijonni qaytarish | Ali Do'stga ishonish yoki yo'q | 1499 | Reja |
+| 3 | Andijonni qaytarish | Marg'ilonga borish, orqaga qaytish yoki avval elchi yuborish | 1499 | **Tayyor** |
 | **Samarqand** | | | | |
 | 4 | Yetti oylik qamal | Qishda turish yoki chekinish | 1497 | Reja |
 | 5 | Yuz kunlik podshoh | Och shaharda askarni qanday ushlash | 1497–98 | Reja |
@@ -94,7 +94,7 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 ## 6. Bosqichlar
 
 1. **Namuna** (tayyor): 1-sahna, sxema, manbalar.
-2. **Andijon bobi** (hozir): 2-sahna va bosh sahifa tayyor, 3-sahna qoldi.
+2. **Andijon bobi** (tayyor): 2 va 3-sahna, bosh sahifa.
 3. **Sinfda sinash:** bitta guruh, 1-sahna. Qayerda to'xtab qolishadi, nimani tushunmaydi.
 4. **Samarqand bobi:** 4–7-sahnalar.
 5. **O'qituvchi varag'i:** har sahnaga bir betlik dars rejasi va javoblar.
@@ -121,4 +121,4 @@ U yerda Bobur "o'n ikki yoshli" deyilgan, bu yerda "11 yosh". Ikkalasi bitta man
 - [ ] Haqiqiy telefonda ochilgan, ovoz eshitilgan
 - [ ] Tarixchi va ingliz tili o'qituvchisi ko'rgan
 
-**1 va 2-sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.
+**1, 2 va 3-sahna bo'yicha:** oxirgi ikki band bajarilmagan, qolganlari bajarilgan.

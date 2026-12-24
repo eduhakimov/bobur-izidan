@@ -34,7 +34,13 @@
 | 1498, fevral–mart (rajab), shanba | Bobur Samarqanddan chiqdi. Shu kuni Ali Do'st Andijonni topshirdi | f. 53–53b |
 | Keyingi shanba | Xo'jandda xabarni eshitdi. Xo'ja Qozi ark darvozasida osildi | f. 53b–54 |
 | 1498, bahor | 700–800 kishi ketdi, 200–300 kishi qoldi | f. 55 |
+| 1498–99, qish–bahor | Samarqand atrofidagi urinishlar, 200–300 askar, sulh | f. 59b–60 |
+| 1499, yoz boshi | O'ratepa janubidagi yaylov. Ali Do'stning xati | f. 60–60b |
+| Uch kecha, ikki kun | 24–25 yig'och yo'l (taxminan 200 km), Tangobda to'xtash, beklarning xavotiri | f. 60b–61 |
+| Tongda | Yopiq darvoza, shart, ta'zim, 240 kishi | f. 61 |
+| Keyingi kunlar | Marg'ilonga hujum, Axsi qo'zg'oloni, daryodagi qayiq | f. 61–63 |
 | 1499, iyun (zulqa'da 904) | Andijon qaytarib olindi | f. 63–63b |
+| Undan keyin | Mol-mulkni qaytarish buyrug'i, askarlarning ketishi | f. 64–64b |
 
 ### Samarqand bobi
 
@@ -54,7 +60,7 @@
 ### Ziddiyatli joylar
 
 - **8 yoki 9-iyun.** Beveridge 8-iyun deydi. Lekin Bobur "dushanba" deb yozgan, yulian taqvimida dushanba 9-iyunga to'g'ri keladi (hisob meniki).
-- **1498 yoki 1499.** Andijon qaytarilgan yil matnda "June 1498" deb bosilgan, zulqa'da 904 esa 1499-yil iyuni. Bosma xato bo'lsa kerak.
+- **1498 yoki 1499.** Andijon qaytarilgan yil matnda "June 1498" deb bosilgan, zulqa'da 904 esa 1499-yil iyun–iyuli (jadval hisobi: 10-iyundan). Bosma xato bo'lsa kerak.
 - **Darvoza, Namozgoh, Chorbog' o'rni.** Manbada aniq aytilmagan. Bobur faqat uch darvoza, janubdagi ark va to'qqiz ariqni yozadi (f. 2). Shu sabab saytda "shartli sxema" deb yozilgan.
 - **Bobur uyi va muzeyi o'rni.** Manbalar ikki xil joy ko'rsatadi: aniqlanmagan.
 
@@ -66,16 +72,18 @@
 |---|---|---|---|
 | `rasm/darvoza-1598.webp`, `rasm/bobur-belgi.webp` | Bobur Mirzo darvozasi oldida, 1598, Milliy muzey, Dehli | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babur_with_his_retainers_getting_near_the_Mirza%E2%80%99s_Gate_of_the_Andijan_Fort_(1493-94)._Baburnama_of_1598.jpg) | Public domain (PD-Art) |
 | `rasm/quva-1598.webp` | Quva ko'prigi, 1598, Milliy muzey, Dehli | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sultan_Ahmad_Mirza%E2%80%99s_men,_horses,_and_camels_crossing_the_bridge_over_the_Qaba_stream,_in_1493-94._Baburnama_of_1598,_Folio_16a.jpg) | Public domain (PD-Art) |
-| `rasm/xabar-1590.webp` | Andijon qo'ldan ketgani xabari, taxminan 1590. Saqlanish joyi Commons matnida yozilmagan (turkumi: British Library), tekshirilmagan | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:News_of_the_loss_of_Andijan_(p._81b)._Miniature_from_the_manuscript_Baburnama_of_1590.jpg) | Public domain (PD-Art) |
+| `rasm/margilon-1590.webp` | Bobur Marg'ilonda Ali Do'stni qabul qilyapti, rassom Nanha deb ko'rsatilgan, taxminan 1590. British Library, Or. 3714 (Commons turkumi bo'yicha) | [Skaner nusxasi](https://commons.wikimedia.org/wiki/File:News_of_the_loss_of_Andijan_(p._81b)._Miniature_from_the_manuscript_Baburnama_of_1590.jpg), [izohi to'g'ri nusxa](https://commons.wikimedia.org/wiki/File:Babur_receiving_%E2%80%98Alidust_Tagha%E2%80%99i_at_Fort_Marghinan_(1498)_(Nanha).jpg) | Public domain (PD-Art) |
+| `rasm/nosirbek-1590.webp` | Oldinda Bobur Nosirbek bilan ko'rishyapti, orqada Tanbal va Jahongir Mirzo O'shga ketyapti, taxminan 1590 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foreground,_Babur_greeting_Nasir_Beg._Background,_Sultan_Ahmad_Tambal_and_Jahangir_Mirza_on_their_way_to_Aush_(1498)_(Shivdas).jpg) | Public domain (PD-Art) |
+
+**Tuzatish (2026-yil 24-dekabr).** `margilon-1590` rasmi avval 2-sahnada "Andijon qo'ldan ketgani xabari" deb berilgan edi (Commons'dagi bir nusxaning nomi shunday). Xuddi shu rasmning British Library'ga havola qilingan nusxasi uni Marg'ilondagi uchrashuv deydi. Tasvir ham 61-varaqqa mos: darvoza, ta'zim. Shu sabab rasm 3-sahnaga ko'chirildi, 2-sahnadan olib tashlandi. British Library saytining o'zi ochilmadi (bot himoyasi), izoh Commons orqali olindi.
 
 **Diqqat.** Asar jamoat mulki, lekin birinchi ikki rasm nusxasi 2016-yilgi kitobdan (S. P. Verma, Routledge) skaner qilingan. Commons ba'zi davlatlarda qayta ishlatish cheklangan bo'lishi mumkin deb ogohlantiradi. O'zbekiston bo'yicha: aniqlanmagan.
 
-**Qaror (2026-yil 24-dekabr, Bahtiyorjon Hakimov):** Dehli muzeyining ikkala miniatyurasi saytda qoladi. Huquq egasidan e'tiroz kelsa, almashtiriladi. Uchinchi rasm (`xabar-1590`) shu qarordan keyin, xuddi shunday litsenziya belgisi bilan qo'shildi.
+**Qaror (2026-yil 24-dekabr, Bahtiyorjon Hakimov):** Dehli muzeyining ikkala miniatyurasi saytda qoladi. Huquq egasidan e'tiroz kelsa, almashtiriladi. Uchinchi va to'rtinchi rasm (`margilon-1590`, `nosirbek-1590`) shu qarordan keyin, xuddi shunday litsenziya belgisi bilan qo'shildi.
 
 ### Keyingi sahnalarga nomzodlar (Wikimedia Commons, litsenziyasi har biri uchun qayta tekshiriladi)
 
 - Bobur taxtda, 1494 (Britaniya kutubxonasi, Or. 3714)
-- 1499-yilgi Andijon qamali
 - Samarqandga kirish, 1497; Samarqandga hujum, 1497; Ko'hak bo'yidagi uchrashuv
 - Walters muzeyi, W.596 qo'lyozmasi: Digital Walters sahifasida CC BY 3.0, muallif ko'rsatilsa ochiq ishlatiladi
 
