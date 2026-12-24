@@ -64,6 +64,8 @@
 
 **Diqqat.** Asar jamoat mulki, lekin nusxa 2016-yilgi kitobdan (S. P. Verma, Routledge) skaner qilingan. Commons ba'zi davlatlarda qayta ishlatish cheklangan bo'lishi mumkin deb ogohlantiradi. O'zbekiston bo'yicha: aniqlanmagan.
 
+**Qaror (2026-yil 24-dekabr, Bahtiyorjon Hakimov):** ikkala miniatyura saytda qoladi. Huquq egasidan e'tiroz kelsa, almashtiriladi.
+
 ### Keyingi sahnalarga nomzodlar (Wikimedia Commons, litsenziyasi har biri uchun qayta tekshiriladi)
 
 - Bobur taxtda, 1494 (Britaniya kutubxonasi, Or. 3714)
